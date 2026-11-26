@@ -136293,12 +136293,12 @@
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"SIGNIEL BUSAN\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"SIGNIEL BUSAN Lotte Hotels & Resorts Hotel\", \"SIGNIEL BUSAN Lotte Hotels & Resorts Resort\", \"SIGNIEL BUSAN Lotte Hotels & Resorts\", \"SIGNIEL BUSAN Lotte Hotels & Resorts Busan, South Korea Hotel\", \"SIGNIEL BUSAN Lotte Hotels & Resorts Busan, South Korea Resort\", \"SIGNIEL BUSAN Lotte Hotels & Resorts Busan, South Korea\", \"SIGNIEL BUSAN Hilton Hotel\", \"SIGNIEL BUSAN Hilton Resort\", \"SIGNIEL BUSAN Hilton\", \"SIGNIEL BUSAN Hilton Busan, South Korea Hotel\", \"SIGNIEL BUSAN Hilton Busan, South Korea Resort\", \"SIGNIEL BUSAN Hilton Busan, South Korea\", \"Signiel Busan Lotte Hotels & Resorts Hotel\", \"Signiel Busan Lotte Hotels & Resorts Resort\", \"Signiel Busan Lotte Hotels & Resorts\", \"Signiel Busan Lotte Hotels & Resorts Busan, South Korea Hotel\", \"Signiel Busan Lotte Hotels & Resorts Busan, South Korea Resort\", \"Signiel Busan Lotte Hotels & Resorts Busan, South Korea\", \"Signiel Busan Hilton Hotel\", \"Signiel Busan Hilton Resort\", \"Signiel Busan Hilton\", \"Signiel Busan Hilton Busan, South Korea Hotel\", \"Signiel Busan Hilton Busan, South Korea Resort\", \"Signiel Busan Hilton Busan, South Korea\", \"SIGNIEL BUSAN Hotel\", \"SIGNIEL BUSAN Resort\", \"SIGNIEL BUSAN\", \"SIGNIEL BUSAN Busan, South Korea Hotel\", \"SIGNIEL BUSAN Busan, South Korea Resort\", \"SIGNIEL BUSAN Busan, South Korea\"], \"v\": 3}": {
-    "lat": 35.156766,
-    "lon": 129.05587,
-    "formatted_address": "772 Gaya-daero, Busanjin District, Busan, South Korea",
+    "lat": 35.1599375,
+    "lon": 129.1698125,
+    "formatted_address": "30 Dalmaji-gil, Haeundae, Busan, South Korea",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJzZl9PXLraDURpgeBSXYqYSQ",
+    "place_id": "ChIJSSysvS6NaDURhr99N981zfQ",
     "types": [
       "establishment",
       "lodging",
@@ -136307,31 +136307,31 @@
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "772 Gaya-daero, Busanjin District, Busan, South Korea",
+      "formatted_address": "30 Dalmaji-gil, Haeundae, Busan, South Korea",
       "geometry": {
         "location": {
-          "lat": 35.156766,
-          "lng": 129.05587
+          "lat": 35.1599375,
+          "lng": 129.1698125
         },
         "viewport": {
           "northeast": {
-            "lat": 35.1581149802915,
-            "lng": 129.0572189802915
+            "lat": 35.16128648029149,
+            "lng": 129.1711614802915
           },
           "southwest": {
-            "lat": 35.1554170197085,
-            "lng": 129.0545210197085
+            "lat": 35.15858851970849,
+            "lng": 129.1684635197085
           }
         }
       },
-      "name": "LOTTE HOTEL BUSAN",
-      "place_id": "ChIJzZl9PXLraDURpgeBSXYqYSQ",
+      "name": "SIGNIEL BUSAN",
+      "place_id": "ChIJSSysvS6NaDURhr99N981zfQ",
       "types": [
         "establishment",
         "lodging",
         "point_of_interest"
       ],
-      "website": "https://www.lottehotel.com/busan-hotel/ko"
+      "website": "https://www.lottehotel.com/busan-signiel/ko"
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"The Towers at Lotte New York Palace\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Towers at Lotte New York Palace Lotte Hotels & Resorts Hotel\", \"The Towers at Lotte New York Palace Lotte Hotels & Resorts Resort\", \"The Towers at Lotte New York Palace Lotte Hotels & Resorts\", \"The Towers at Lotte New York Palace Lotte Hotels & Resorts New York, New York US Hotel\", \"The Towers at Lotte New York Palace Lotte Hotels & Resorts New York, New York US Resort\", \"The Towers at Lotte New York Palace Lotte Hotels & Resorts New York, New York US\", \"The Towers at Lotte New York Palace Hilton Hotel\", \"The Towers at Lotte New York Palace Hilton Resort\", \"The Towers at Lotte New York Palace Hilton\", \"The Towers at Lotte New York Palace Hilton New York, New York US Hotel\", \"The Towers at Lotte New York Palace Hilton New York, New York US Resort\", \"The Towers at Lotte New York Palace Hilton New York, New York US\", \"Towers Lotte New York Palace Lotte Hotels & Resorts Hotel\", \"Towers Lotte New York Palace Lotte Hotels & Resorts Resort\", \"Towers Lotte New York Palace Lotte Hotels & Resorts\", \"Towers Lotte New York Palace Lotte Hotels & Resorts New York, New York US Hotel\", \"Towers Lotte New York Palace Lotte Hotels & Resorts New York, New York US Resort\", \"Towers Lotte New York Palace Lotte Hotels & Resorts New York, New York US\", \"Towers Lotte New York Palace Hilton Hotel\", \"Towers Lotte New York Palace Hilton Resort\", \"Towers Lotte New York Palace Hilton\", \"Towers Lotte New York Palace Hilton New York, New York US Hotel\", \"Towers Lotte New York Palace Hilton New York, New York US Resort\", \"Towers Lotte New York Palace Hilton New York, New York US\", \"The Towers at Lotte New York Palace Hotel\", \"The Towers at Lotte New York Palace Resort\", \"The Towers at Lotte New York Palace\", \"The Towers at Lotte New York Palace New York, New York US Hotel\", \"The Towers at Lotte New York Palace New York, New York US Resort\", \"The Towers at Lotte New York Palace New York, New York US\"], \"v\": 3}": {
@@ -143845,12 +143845,12 @@
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"The Charleston Place\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Charleston Place Preferred Hotels & Resorts Hotel\", \"The Charleston Place Preferred Hotels & Resorts Resort\", \"The Charleston Place Preferred Hotels & Resorts\", \"The Charleston Place Preferred Hotels & Resorts Charleston, South Carolina US Hotel\", \"The Charleston Place Preferred Hotels & Resorts Charleston, South Carolina US Resort\", \"The Charleston Place Preferred Hotels & Resorts Charleston, South Carolina US\", \"The Charleston Place Hilton Hotel\", \"The Charleston Place Hilton Resort\", \"The Charleston Place Hilton\", \"The Charleston Place Hilton Charleston, South Carolina US Hotel\", \"The Charleston Place Hilton Charleston, South Carolina US Resort\", \"The Charleston Place Hilton Charleston, South Carolina US\", \"The Charleston Place Hotel\", \"The Charleston Place Resort\", \"The Charleston Place\", \"The Charleston Place Charleston, South Carolina US Hotel\", \"The Charleston Place Charleston, South Carolina US Resort\", \"The Charleston Place Charleston, South Carolina US\"], \"v\": 3}": {
-    "lat": 32.7778205,
-    "lon": -79.9315443,
-    "formatted_address": "115 Meeting St, Charleston, SC 29401, USA",
+    "lat": 32.7813221,
+    "lon": -79.9323869,
+    "formatted_address": "205 Meeting St, Charleston, SC 29401, USA",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJw6nAxBF6_ogRpNBGzKwGGz4",
+    "place_id": "ChIJTYmoaxJ6_ogR2ulErRQ_2O0",
     "types": [
       "establishment",
       "lodging",
@@ -143859,31 +143859,31 @@
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "115 Meeting St, Charleston, SC 29401, USA",
+      "formatted_address": "205 Meeting St, Charleston, SC 29401, USA",
       "geometry": {
         "location": {
-          "lat": 32.7778205,
-          "lng": -79.9315443
+          "lat": 32.7813221,
+          "lng": -79.9323869
         },
         "viewport": {
           "northeast": {
-            "lat": 32.7791712802915,
-            "lng": -79.93007201970848
+            "lat": 32.7823320302915,
+            "lng": -79.9310810197085
           },
           "southwest": {
-            "lat": 32.7764733197085,
-            "lng": -79.9327699802915
+            "lat": 32.7796340697085,
+            "lng": -79.9337789802915
           }
         }
       },
-      "name": "Mills House Charleston, Curio Collection by Hilton",
-      "place_id": "ChIJw6nAxBF6_ogRpNBGzKwGGz4",
+      "name": "The Charleston Place",
+      "place_id": "ChIJTYmoaxJ6_ogR2ulErRQ_2O0",
       "types": [
         "establishment",
         "lodging",
         "point_of_interest"
       ],
-      "website": "https://www.hilton.com/en/hotels/chsonqq-mills-house-charleston/?SEO_id=GMB-AMER-QQ-CHSONQQ&y_source=1_NDAxNTI1NzYtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+      "website": "https://charlestonplace.com/?utm_source=google-gbp&utm_medium=organic&utm_campaign=none"
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Chatham Bars Inn Resort & Spa\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Chatham Bars Inn Resort & Spa Preferred Hotels & Resorts Hotel\", \"Chatham Bars Inn Resort & Spa Preferred Hotels & Resorts Resort\", \"Chatham Bars Inn Resort & Spa Preferred Hotels & Resorts\", \"Chatham Bars Inn Resort & Spa Preferred Hotels & Resorts Chatham, Massachusetts US Hotel\", \"Chatham Bars Inn Resort & Spa Preferred Hotels & Resorts Chatham, Massachusetts US Resort\", \"Chatham Bars Inn Resort & Spa Preferred Hotels & Resorts Chatham, Massachusetts US\", \"Chatham Bars Inn Resort & Spa Hilton Hotel\", \"Chatham Bars Inn Resort & Spa Hilton Resort\", \"Chatham Bars Inn Resort & Spa Hilton\", \"Chatham Bars Inn Resort & Spa Hilton Chatham, Massachusetts US Hotel\", \"Chatham Bars Inn Resort & Spa Hilton Chatham, Massachusetts US Resort\", \"Chatham Bars Inn Resort & Spa Hilton Chatham, Massachusetts US\", \"Chatham Bars Inn Resort Spa Preferred Hotels & Resorts Hotel\", \"Chatham Bars Inn Resort Spa Preferred Hotels & Resorts Resort\", \"Chatham Bars Inn Resort Spa Preferred Hotels & Resorts\", \"Chatham Bars Inn Resort Spa Preferred Hotels & Resorts Chatham, Massachusetts US Hotel\", \"Chatham Bars Inn Resort Spa Preferred Hotels & Resorts Chatham, Massachusetts US Resort\", \"Chatham Bars Inn Resort Spa Preferred Hotels & Resorts Chatham, Massachusetts US\", \"Chatham Bars Inn Resort Spa Hilton Hotel\", \"Chatham Bars Inn Resort Spa Hilton Resort\", \"Chatham Bars Inn Resort Spa Hilton\", \"Chatham Bars Inn Resort Spa Hilton Chatham, Massachusetts US Hotel\", \"Chatham Bars Inn Resort Spa Hilton Chatham, Massachusetts US Resort\", \"Chatham Bars Inn Resort Spa Hilton Chatham, Massachusetts US\", \"Chatham Bars Inn Resort & Spa Hotel\", \"Chatham Bars Inn Resort & Spa Resort\", \"Chatham Bars Inn Resort & Spa\", \"Chatham Bars Inn Resort & Spa Chatham, Massachusetts US Hotel\", \"Chatham Bars Inn Resort & Spa Chatham, Massachusetts US Resort\", \"Chatham Bars Inn Resort & Spa Chatham, Massachusetts US\"], \"v\": 3}": {
@@ -162377,45 +162377,47 @@
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Sun Gardens Dubrovnik\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Sun Gardens Dubrovnik The Leading Hotels of the World Hotel\", \"Sun Gardens Dubrovnik The Leading Hotels of the World Resort\", \"Sun Gardens Dubrovnik The Leading Hotels of the World\", \"Sun Gardens Dubrovnik The Leading Hotels of the World Dubrovnik, Croatia Hotel\", \"Sun Gardens Dubrovnik The Leading Hotels of the World Dubrovnik, Croatia Resort\", \"Sun Gardens Dubrovnik The Leading Hotels of the World Dubrovnik, Croatia\", \"Sun Gardens Dubrovnik Hilton Hotel\", \"Sun Gardens Dubrovnik Hilton Resort\", \"Sun Gardens Dubrovnik Hilton\", \"Sun Gardens Dubrovnik Hilton Dubrovnik, Croatia Hotel\", \"Sun Gardens Dubrovnik Hilton Dubrovnik, Croatia Resort\", \"Sun Gardens Dubrovnik Hilton Dubrovnik, Croatia\", \"Sun Gardens Dubrovnik Hotel\", \"Sun Gardens Dubrovnik Resort\", \"Sun Gardens Dubrovnik\", \"Sun Gardens Dubrovnik Dubrovnik, Croatia Hotel\", \"Sun Gardens Dubrovnik Dubrovnik, Croatia Resort\", \"Sun Gardens Dubrovnik Dubrovnik, Croatia\"], \"v\": 3}": {
-    "lat": 42.6383095,
-    "lon": 18.1272564,
-    "formatted_address": "Ul. Vlaha Bukovca 6, 20000, Dubrovnik, Croatia",
+    "lat": 42.6962122,
+    "lon": 18.0165713,
+    "formatted_address": "Na moru 1, 20235, Orašac, Croatia",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJ1y-a9kwLTBMRaNucgQdfvw8",
+    "place_id": "ChIJn3ClE_-KSxMRSniC0_EHMhQ",
     "types": [
       "establishment",
       "lodging",
-      "point_of_interest"
+      "point_of_interest",
+      "spa"
     ],
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "Ul. Vlaha Bukovca 6, 20000, Dubrovnik, Croatia",
+      "formatted_address": "Na moru 1, 20235, Orašac, Croatia",
       "geometry": {
         "location": {
-          "lat": 42.6383095,
-          "lng": 18.1272564
+          "lat": 42.6962122,
+          "lng": 18.0165713
         },
         "viewport": {
           "northeast": {
-            "lat": 42.63981028029151,
-            "lng": 18.1284881802915
+            "lat": 42.6975040802915,
+            "lng": 18.0179228302915
           },
           "southwest": {
-            "lat": 42.63711231970851,
-            "lng": 18.1257902197085
+            "lat": 42.6948061197085,
+            "lng": 18.0152248697085
           }
         }
       },
-      "name": "Villa Dubrovnik d.d.",
-      "place_id": "ChIJ1y-a9kwLTBMRaNucgQdfvw8",
+      "name": "Sun Gardens Dubrovnik",
+      "place_id": "ChIJn3ClE_-KSxMRSniC0_EHMhQ",
       "types": [
         "establishment",
         "lodging",
-        "point_of_interest"
+        "point_of_interest",
+        "spa"
       ],
-      "website": "http://www.villa-dubrovnik.hr/"
+      "website": "http://www.sungardensdubrovnik.com/"
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Villa Dubrovnik\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Villa Dubrovnik The Leading Hotels of the World Hotel\", \"Villa Dubrovnik The Leading Hotels of the World Resort\", \"Villa Dubrovnik The Leading Hotels of the World\", \"Villa Dubrovnik The Leading Hotels of the World Dubrovnik, Croatia Hotel\", \"Villa Dubrovnik The Leading Hotels of the World Dubrovnik, Croatia Resort\", \"Villa Dubrovnik The Leading Hotels of the World Dubrovnik, Croatia\", \"Villa Dubrovnik Hilton Hotel\", \"Villa Dubrovnik Hilton Resort\", \"Villa Dubrovnik Hilton\", \"Villa Dubrovnik Hilton Dubrovnik, Croatia Hotel\", \"Villa Dubrovnik Hilton Dubrovnik, Croatia Resort\", \"Villa Dubrovnik Hilton Dubrovnik, Croatia\", \"Villa Dubrovnik Hotel\", \"Villa Dubrovnik Resort\", \"Villa Dubrovnik\", \"Villa Dubrovnik Dubrovnik, Croatia Hotel\", \"Villa Dubrovnik Dubrovnik, Croatia Resort\", \"Villa Dubrovnik Dubrovnik, Croatia\"], \"v\": 3}": {
@@ -179388,12 +179390,12 @@
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Imperial Hotel, Kyoto\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Imperial Hotel, Kyoto The Leading Hotels of the World Hotel\", \"Imperial Hotel, Kyoto The Leading Hotels of the World Resort\", \"Imperial Hotel, Kyoto The Leading Hotels of the World\", \"Imperial Hotel, Kyoto The Leading Hotels of the World Kyoto, Japan Hotel\", \"Imperial Hotel, Kyoto The Leading Hotels of the World Kyoto, Japan Resort\", \"Imperial Hotel, Kyoto The Leading Hotels of the World Kyoto, Japan\", \"Imperial Hotel, Kyoto Hilton Hotel\", \"Imperial Hotel, Kyoto Hilton Resort\", \"Imperial Hotel, Kyoto Hilton\", \"Imperial Hotel, Kyoto Hilton Kyoto, Japan Hotel\", \"Imperial Hotel, Kyoto Hilton Kyoto, Japan Resort\", \"Imperial Hotel, Kyoto Hilton Kyoto, Japan\", \"Imperial Hotel Kyoto The Leading Hotels of the World Hotel\", \"Imperial Hotel Kyoto The Leading Hotels of the World Resort\", \"Imperial Hotel Kyoto The Leading Hotels of the World\", \"Imperial Hotel Kyoto The Leading Hotels of the World Kyoto, Japan Hotel\", \"Imperial Hotel Kyoto The Leading Hotels of the World Kyoto, Japan Resort\", \"Imperial Hotel Kyoto The Leading Hotels of the World Kyoto, Japan\", \"Imperial Hotel Kyoto Hilton Hotel\", \"Imperial Hotel Kyoto Hilton Resort\", \"Imperial Hotel Kyoto Hilton\", \"Imperial Hotel Kyoto Hilton Kyoto, Japan Hotel\", \"Imperial Hotel Kyoto Hilton Kyoto, Japan Resort\", \"Imperial Hotel Kyoto Hilton Kyoto, Japan\", \"Imperial Hotel, Kyoto Hotel\", \"Imperial Hotel, Kyoto Resort\", \"Imperial Hotel, Kyoto\", \"Imperial Hotel, Kyoto Kyoto, Japan Hotel\", \"Imperial Hotel, Kyoto Kyoto, Japan Resort\", \"Imperial Hotel, Kyoto Kyoto, Japan\"], \"v\": 3}": {
-    "lat": 34.9973327,
-    "lon": 135.7793717,
-    "formatted_address": "2-chōme-204-2 Kiyomizu, Higashiyama Ward, Kyoto, 605-0862, Japan",
+    "lat": 35.0017663,
+    "lon": 135.7754659,
+    "formatted_address": "289 570 Gionmachi Minamigawa, Higashiyama Ward, Kyoto, 605-0074, Japan",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJc9P9i3YJAWAR0qOfdNlUqxo",
+    "place_id": "ChIJtTCsUwAJAWAR7ExA7vCirns",
     "types": [
       "establishment",
       "lodging",
@@ -179402,31 +179404,31 @@
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "2-chōme-204-2 Kiyomizu, Higashiyama Ward, Kyoto, 605-0862, Japan",
+      "formatted_address": "289 570 Gionmachi Minamigawa, Higashiyama Ward, Kyoto, 605-0074, Japan",
       "geometry": {
         "location": {
-          "lat": 34.9973327,
-          "lng": 135.7793717
+          "lat": 35.0017663,
+          "lng": 135.7754659
         },
         "viewport": {
           "northeast": {
-            "lat": 34.9985371302915,
-            "lng": 135.7806522302915
+            "lat": 35.0030162802915,
+            "lng": 135.7767610302915
           },
           "southwest": {
-            "lat": 34.9958391697085,
-            "lng": 135.7779542697085
+            "lat": 35.0003183197085,
+            "lng": 135.7740630697085
           }
         }
       },
-      "name": "The Hotel Seiryu Kyoto Kiyomizu",
-      "place_id": "ChIJc9P9i3YJAWAR0qOfdNlUqxo",
+      "name": "Imperial Hotel Kyoto",
+      "place_id": "ChIJtTCsUwAJAWAR7ExA7vCirns",
       "types": [
         "establishment",
         "lodging",
         "point_of_interest"
       ],
-      "website": "https://www.princehotels.com/seiryu-kiyomizu/?utm_source=gbp&utm_medium=organic&utm_campaign=hotel_seiryu_kyoto_kiyomizu"
+      "website": "https://www.imperialhotel.co.jp/kyoto?utm_source=gmap&utm_medium=gmap&utm_campaign=gmap-kyoto"
     }
   },
   "{\"brand\": \"FHR\", \"hotel_name\": \"The Inn at Mattei's Tavern, Auberge Collection\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Inn at Mattei's Tavern, Auberge Collection\"], \"v\": 3}": null,
@@ -184014,12 +184016,12 @@
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"RiverPlace Hotel\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"RiverPlace Hotel CoralTree Hospitality Hotel\", \"RiverPlace Hotel CoralTree Hospitality Resort\", \"RiverPlace Hotel CoralTree Hospitality\", \"RiverPlace Hotel CoralTree Hospitality Portland, Oregon US Hotel\", \"RiverPlace Hotel CoralTree Hospitality Portland, Oregon US Resort\", \"RiverPlace Hotel CoralTree Hospitality Portland, Oregon US\", \"RiverPlace Hotel Hilton Hotel\", \"RiverPlace Hotel Hilton Resort\", \"RiverPlace Hotel Hilton\", \"RiverPlace Hotel Hilton Portland, Oregon US Hotel\", \"RiverPlace Hotel Hilton Portland, Oregon US Resort\", \"RiverPlace Hotel Hilton Portland, Oregon US\", \"Riverplace Hotel CoralTree Hospitality Hotel\", \"Riverplace Hotel CoralTree Hospitality Resort\", \"Riverplace Hotel CoralTree Hospitality\", \"Riverplace Hotel CoralTree Hospitality Portland, Oregon US Hotel\", \"Riverplace Hotel CoralTree Hospitality Portland, Oregon US Resort\", \"Riverplace Hotel CoralTree Hospitality Portland, Oregon US\", \"Riverplace Hotel Hilton Hotel\", \"Riverplace Hotel Hilton Resort\", \"Riverplace Hotel Hilton\", \"Riverplace Hotel Hilton Portland, Oregon US Hotel\", \"Riverplace Hotel Hilton Portland, Oregon US Resort\", \"Riverplace Hotel Hilton Portland, Oregon US\", \"RiverPlace Hotel Hotel\", \"RiverPlace Hotel Resort\", \"RiverPlace Hotel\", \"RiverPlace Hotel Portland, Oregon US Hotel\", \"RiverPlace Hotel Portland, Oregon US Resort\", \"RiverPlace Hotel Portland, Oregon US\"], \"v\": 3}": {
-    "lat": 45.5207857,
-    "lon": -122.6785139,
-    "formatted_address": "422 SW Broadway, Portland, OR 97205, USA",
+    "lat": 45.5111111,
+    "lon": -122.6741667,
+    "formatted_address": "1510 S Harbor Way, Portland, OR 97201, USA",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJRWPybAQKlVQR5n-bbuHT3FM",
+    "place_id": "ChIJiWLkchIKlVQRgykot-YqD2Q",
     "types": [
       "establishment",
       "lodging",
@@ -184028,31 +184030,31 @@
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "422 SW Broadway, Portland, OR 97205, USA",
+      "formatted_address": "1510 S Harbor Way, Portland, OR 97201, USA",
       "geometry": {
         "location": {
-          "lat": 45.5207857,
-          "lng": -122.6785139
+          "lat": 45.5111111,
+          "lng": -122.6741667
         },
         "viewport": {
           "northeast": {
-            "lat": 45.5221790302915,
-            "lng": -122.6773169197085
+            "lat": 45.5127084802915,
+            "lng": -122.6729412697085
           },
           "southwest": {
-            "lat": 45.5194810697085,
-            "lng": -122.6800148802915
+            "lat": 45.5100105197085,
+            "lng": -122.6756392302915
           }
         }
       },
-      "name": "Kimpton Hotel Vintage Portland",
-      "place_id": "ChIJRWPybAQKlVQR5n-bbuHT3FM",
+      "name": "RiverPlace Hotel",
+      "place_id": "ChIJiWLkchIKlVQRgykot-YqD2Q",
       "types": [
         "establishment",
         "lodging",
         "point_of_interest"
       ],
-      "website": "https://www.hotelvintage-portland.com/?&cm_mmc=WEB-_-KI-_-AMER-_-EN-_-EV-_-Google%20Business%20Profile-_-DD-_-vintage%20portland"
+      "website": "https://www.riverplacehotel.com/"
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Aliee Istanbul - A Paris Society Collection Hotel\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Aliee Istanbul - A Paris Society Collection Hotel Ennismore Hotel\", \"Aliee Istanbul - A Paris Society Collection Hotel Ennismore Resort\", \"Aliee Istanbul - A Paris Society Collection Hotel Ennismore\", \"Aliee Istanbul - A Paris Society Collection Hotel Ennismore Istanbul, Turkey Hotel\", \"Aliee Istanbul - A Paris Society Collection Hotel Ennismore Istanbul, Turkey Resort\", \"Aliee Istanbul - A Paris Society Collection Hotel Ennismore Istanbul, Turkey\", \"Aliee Istanbul - A Paris Society Collection Hotel Hilton Hotel\", \"Aliee Istanbul - A Paris Society Collection Hotel Hilton Resort\", \"Aliee Istanbul - A Paris Society Collection Hotel Hilton\", \"Aliee Istanbul - A Paris Society Collection Hotel Hilton Istanbul, Turkey Hotel\", \"Aliee Istanbul - A Paris Society Collection Hotel Hilton Istanbul, Turkey Resort\", \"Aliee Istanbul - A Paris Society Collection Hotel Hilton Istanbul, Turkey\", \"Aliee Istanbul A Paris Society Collection Hotel Ennismore Hotel\", \"Aliee Istanbul A Paris Society Collection Hotel Ennismore Resort\", \"Aliee Istanbul A Paris Society Collection Hotel Ennismore\", \"Aliee Istanbul A Paris Society Collection Hotel Ennismore Istanbul, Turkey Hotel\", \"Aliee Istanbul A Paris Society Collection Hotel Ennismore Istanbul, Turkey Resort\", \"Aliee Istanbul A Paris Society Collection Hotel Ennismore Istanbul, Turkey\", \"Aliee Istanbul A Paris Society Collection Hotel Hilton Hotel\", \"Aliee Istanbul A Paris Society Collection Hotel Hilton Resort\", \"Aliee Istanbul A Paris Society Collection Hotel Hilton\", \"Aliee Istanbul A Paris Society Collection Hotel Hilton Istanbul, Turkey Hotel\", \"Aliee Istanbul A Paris Society Collection Hotel Hilton Istanbul, Turkey Resort\", \"Aliee Istanbul A Paris Society Collection Hotel Hilton Istanbul, Turkey\", \"Aliee Istanbul - A Paris Society Collection Hotel Hotel\", \"Aliee Istanbul - A Paris Society Collection Hotel Resort\", \"Aliee Istanbul - A Paris Society Collection Hotel\", \"Aliee Istanbul - A Paris Society Collection Hotel Istanbul, Turkey Hotel\", \"Aliee Istanbul - A Paris Society Collection Hotel Istanbul, Turkey Resort\", \"Aliee Istanbul - A Paris Society Collection Hotel Istanbul, Turkey\"], \"v\": 3}": {
@@ -184315,12 +184317,12 @@
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Waldorf Astoria Kuala Lumpur\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Waldorf Astoria Kuala Lumpur Hilton Hotels & Resorts Hotel\", \"Waldorf Astoria Kuala Lumpur Hilton Hotels & Resorts Resort\", \"Waldorf Astoria Kuala Lumpur Hilton Hotels & Resorts\", \"Waldorf Astoria Kuala Lumpur Hilton Hotels & Resorts Kuala Lumpur, Malaysia Hotel\", \"Waldorf Astoria Kuala Lumpur Hilton Hotels & Resorts Kuala Lumpur, Malaysia Resort\", \"Waldorf Astoria Kuala Lumpur Hilton Hotels & Resorts Kuala Lumpur, Malaysia\", \"Waldorf Astoria Kuala Lumpur Hilton Hotel\", \"Waldorf Astoria Kuala Lumpur Hilton Resort\", \"Waldorf Astoria Kuala Lumpur Hilton\", \"Waldorf Astoria Kuala Lumpur Hilton Kuala Lumpur, Malaysia Hotel\", \"Waldorf Astoria Kuala Lumpur Hilton Kuala Lumpur, Malaysia Resort\", \"Waldorf Astoria Kuala Lumpur Hilton Kuala Lumpur, Malaysia\", \"Waldorf Astoria Kuala Lumpur Hotel\", \"Waldorf Astoria Kuala Lumpur Resort\", \"Waldorf Astoria Kuala Lumpur\", \"Waldorf Astoria Kuala Lumpur Kuala Lumpur, Malaysia Hotel\", \"Waldorf Astoria Kuala Lumpur Kuala Lumpur, Malaysia Resort\", \"Waldorf Astoria Kuala Lumpur Kuala Lumpur, Malaysia\"], \"v\": 3}": {
-    "lat": 3.1352691,
-    "lon": 101.6862387,
-    "formatted_address": "3, Jalan Stesen Sentral, Kuala Lumpur Sentral, 50470 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+    "lat": 3.1498231,
+    "lon": 101.7099334,
+    "formatted_address": "73, Jalan Raja Chulan, Bukit Bintang, 50200 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJS1D268BJzDER2E5IN5pdsO8",
+    "place_id": "ChIJH2K9rxE3zDER0t_gBsImHMg",
     "types": [
       "establishment",
       "lodging",
@@ -184330,32 +184332,32 @@
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "3, Jalan Stesen Sentral, Kuala Lumpur Sentral, 50470 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+      "formatted_address": "73, Jalan Raja Chulan, Bukit Bintang, 50200 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
       "geometry": {
         "location": {
-          "lat": 3.1352691,
-          "lng": 101.6862387
+          "lat": 3.1498231,
+          "lng": 101.7099334
         },
         "viewport": {
           "northeast": {
-            "lat": 3.136563480291501,
-            "lng": 101.6875508802915
+            "lat": 3.151297680291502,
+            "lng": 101.7113054302915
           },
           "southwest": {
-            "lat": 3.133865519708498,
-            "lng": 101.6848529197085
+            "lat": 3.148599719708498,
+            "lng": 101.7086074697085
           }
         }
       },
-      "name": "Hilton Kuala Lumpur",
-      "place_id": "ChIJS1D268BJzDER2E5IN5pdsO8",
+      "name": "Waldorf Astoria Kuala Lumpur",
+      "place_id": "ChIJH2K9rxE3zDER0t_gBsImHMg",
       "types": [
         "establishment",
         "lodging",
         "point_of_interest",
         "spa"
       ],
-      "website": "https://www.hilton.com/en/hotels/kulhihi-hilton-kuala-lumpur/?SEO_id=GMB-APAC-HI-KULHIHI"
+      "website": "https://www.hilton.com/en/hotels/kulwawa-waldorf-astoria-kuala-lumpur/?SEO_id=GMB-APAC-WA-KULWAWA"
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"InterContinental Amstel Amsterdam\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"InterContinental Amstel Amsterdam IHG Hotels & Resorts Hotel\", \"InterContinental Amstel Amsterdam IHG Hotels & Resorts Resort\", \"InterContinental Amstel Amsterdam IHG Hotels & Resorts\", \"InterContinental Amstel Amsterdam IHG Hotels & Resorts Amsterdam, Netherlands Hotel\", \"InterContinental Amstel Amsterdam IHG Hotels & Resorts Amsterdam, Netherlands Resort\", \"InterContinental Amstel Amsterdam IHG Hotels & Resorts Amsterdam, Netherlands\", \"InterContinental Amstel Amsterdam Hilton Hotel\", \"InterContinental Amstel Amsterdam Hilton Resort\", \"InterContinental Amstel Amsterdam Hilton\", \"InterContinental Amstel Amsterdam Hilton Amsterdam, Netherlands Hotel\", \"InterContinental Amstel Amsterdam Hilton Amsterdam, Netherlands Resort\", \"InterContinental Amstel Amsterdam Hilton Amsterdam, Netherlands\", \"Intercontinental Amstel Amsterdam IHG Hotels & Resorts Hotel\", \"Intercontinental Amstel Amsterdam IHG Hotels & Resorts Resort\", \"Intercontinental Amstel Amsterdam IHG Hotels & Resorts\", \"Intercontinental Amstel Amsterdam IHG Hotels & Resorts Amsterdam, Netherlands Hotel\", \"Intercontinental Amstel Amsterdam IHG Hotels & Resorts Amsterdam, Netherlands Resort\", \"Intercontinental Amstel Amsterdam IHG Hotels & Resorts Amsterdam, Netherlands\", \"Intercontinental Amstel Amsterdam Hilton Hotel\", \"Intercontinental Amstel Amsterdam Hilton Resort\", \"Intercontinental Amstel Amsterdam Hilton\", \"Intercontinental Amstel Amsterdam Hilton Amsterdam, Netherlands Hotel\", \"Intercontinental Amstel Amsterdam Hilton Amsterdam, Netherlands Resort\", \"Intercontinental Amstel Amsterdam Hilton Amsterdam, Netherlands\", \"InterContinental Amstel Amsterdam Hotel\", \"InterContinental Amstel Amsterdam Resort\", \"InterContinental Amstel Amsterdam\", \"InterContinental Amstel Amsterdam Amsterdam, Netherlands Hotel\", \"InterContinental Amstel Amsterdam Amsterdam, Netherlands Resort\", \"InterContinental Amstel Amsterdam Amsterdam, Netherlands\"], \"v\": 3}": {
