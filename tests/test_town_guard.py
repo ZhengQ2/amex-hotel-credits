@@ -325,5 +325,116 @@ class GeocodingFallbackIdentityTests(unittest.TestCase):
         places_details.assert_not_called()
 
 
+BANGKOK = "Bangkok, Thailand"
+IC_BANGKOK = (
+    "InterContinental Bangkok by IHG",
+    "973 Thanon Phloen Chit, Khwaeng Lumphini, Pathum Wan, Krung Thep Maha Nakhon 10330, Thailand",
+)
+# The only result of the 26 Nov 2026 Text Search for InterContinental Bangkok.
+IC_SUKHUMVIT = (
+    "InterContinental Bangkok Sukhumvit by IHG",
+    "10 Sukhumvit 59, Khwaeng Khlong Tan Nuea, Watthana, Krung Thep Maha Nakhon 10110, Thailand",
+)
+TORONTO = "Toronto, Ontario CA"
+# AMEX's "Le Germain Hotel Toronto" is this hotel: its page gives 30 Mercer Street.
+LE_GERMAIN_MERCER = ("Le Germain Hotel Toronto Mercer", "30 Mercer St, Toronto, ON M5V 1H3, Canada")
+LE_GERMAIN_MAPLE_LEAF = (
+    "Le Germain Hotel Toronto Maple Leaf Square", "75 Bremner Blvd, Toronto, ON M5J 0A1, Canada",
+)
+
+
+class SiblingDistrictWordTests(unittest.TestCase):
+    def test_flags_a_brand_and_town_name_plus_a_word_from_its_own_street(self):
+        word = cache_utils.sibling_district_word
+        self.assertEqual(word(*IC_SUKHUMVIT, IC_BANGKOK[0], BANGKOK), "sukhumvit")
+        # Same shape, but the right hotel: why the word only holds a match.
+        self.assertEqual(word(*LE_GERMAIN_MERCER, "Le Germain Hotel Toronto", TORONTO), "mercer")
+
+    def test_ignores_other_names(self):
+        cases = [
+            (*IC_BANGKOK, IC_BANGKOK[0], BANGKOK),
+            ("Mr. C Coconut Grove", "2988 McFarlane Rd, Coconut Grove, FL 33133, USA",
+             "Mr. C Miami Coconut Grove", "Miami, Florida US"),
+            ("Crown Towers Melbourne", "8 Whiteman St, Southbank VIC 3006, Australia",
+             "Crown Towers Melbourne", "Melbourne, Australia"),
+            # "DC" is the state segment, not a district.
+            ("Park Hyatt Washington D.C.", "1201 24th St NW, Washington, DC 20037, USA",
+             "Park Hyatt Washington", "Washington, District of Columbia US"),
+            # The hotel's name does not include its town (Lahaina, Glasgow).
+            ("The Westin Maui Resort & Spa, Ka'anapali", "2365 Kaanapali Pkwy, Lahaina, HI 96761, USA",
+             "The Westin Maui Resort & Spa", "Lahaina, Hawaii US"),
+            ("Kimpton Blythswood Square Hotel & Spa", "11 Blythswood Square, Glasgow G2 4AD, UK",
+             "Kimpton Blythswood Hotel & Spa by IHG", "Glasgow, Scotland"),
+        ]
+        for place_name, address, hotel_name, location in cases:
+            with self.subTest(place_name):
+                self.assertEqual(
+                    cache_utils.sibling_district_word(place_name, address, hotel_name, location), ""
+                )
+
+
+class HeldDistrictSiblingTests(unittest.TestCase):
+    """A district-named match is held while later queries look for the exact name."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.gc = _load_google_convert()
+
+    @staticmethod
+    def _details(name, address, place_id):
+        return {
+            "name": name, "formatted_address": address, "place_id": place_id,
+            "geometry": {"location": {"lat": 13.7, "lng": 100.5}},
+            "types": ["establishment", "lodging", "point_of_interest"],
+            "business_status": "OPERATIONAL",
+        }
+
+    def _lookup(self, pages, places, hotel_name, location):
+        """pages: query -> Text Search results; places: place_id -> (name, address)."""
+        gc = self.gc
+        with mock.patch.object(gc, "API_KEY", "test-key"), mock.patch.object(
+            gc, "places_text_search", side_effect=lambda q, key: {"results": pages[q]}
+        ), mock.patch.object(
+            gc, "places_details",
+            side_effect=lambda pid, key: self._details(*places[pid], pid),
+        ) as places_details, mock.patch.object(
+            gc, "geocode_google", return_value=None
+        ) as geocode_google:
+            result, status = gc.geocode_places_first(list(pages), "", hotel_name, 0, location)
+        return result, status, places_details, geocode_google
+
+    def test_a_later_exact_name_replaces_the_held_sibling(self):
+        place = ChooseBestPlaceTownTests._place
+        pages = {
+            "InterContinental Bangkok by IHG Hotel": [place(*IC_SUKHUMVIT, "pid_sukhumvit", 3000)],
+            "InterContinental Bangkok by IHG Bangkok, Thailand": [place(*IC_BANGKOK, "pid_ic", 7459)],
+        }
+        places = {"pid_sukhumvit": IC_SUKHUMVIT, "pid_ic": IC_BANGKOK}
+        result, status, _, geocode_google = self._lookup(pages, places, IC_BANGKOK[0], BANGKOK)
+        self.assertEqual(result["place_id"], "pid_ic")
+        self.assertEqual(status, "PLACES:InterContinental Bangkok by IHG Bangkok, Thailand")
+        geocode_google.assert_not_called()
+
+    def test_the_held_match_is_used_when_no_exact_name_turns_up(self):
+        place = ChooseBestPlaceTownTests._place
+        mercer = place(*LE_GERMAIN_MERCER, "pid_mercer", 1500)
+        maple_leaf = place(*LE_GERMAIN_MAPLE_LEAF, "pid_maple", 2500)
+        hotel = "Le Germain Hotel Toronto"
+        # On its own, the other Le Germain would be accepted.
+        self.assertEqual(self.gc.choose_best_place([maple_leaf], "", hotel, TORONTO)["place_id"], "pid_maple")
+        pages = {
+            "Le Germain Hotel Toronto Hotel": [mercer],
+            "Le Germain Hotel Toronto Toronto, Ontario CA Hotel": [maple_leaf],
+            "Le Germain Hotel Toronto Toronto, Ontario CA": [mercer],
+        }
+        places = {"pid_mercer": LE_GERMAIN_MERCER, "pid_maple": LE_GERMAIN_MAPLE_LEAF}
+        result, status, places_details, geocode_google = self._lookup(pages, places, hotel, TORONTO)
+        self.assertEqual(result["place_id"], "pid_mercer")
+        self.assertEqual(status, "PLACES:Le Germain Hotel Toronto Hotel")
+        # Neither the other Le Germain nor the held place again needs Place Details.
+        places_details.assert_called_once_with("pid_mercer", "test-key")
+        geocode_google.assert_not_called()
+
+
 if __name__ == "__main__":
     unittest.main()

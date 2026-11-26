@@ -998,6 +998,47 @@ def fresh_candidate_conflicts(
     return conflicts
 
 
+def sibling_district_word(
+    place_name: str,
+    formatted_address: str,
+    hotel_name: str,
+    hotel_location: str,
+) -> str:
+    """The street or district word a candidate adds to a "Brand Town" hotel name.
+
+    "InterContinental Bangkok Sukhumvit" at 10 Sukhumvit 59 is a different
+    hotel from "InterContinental Bangkok" on Phloen Chit Road. But
+    "Le Germain Hotel Toronto Mercer" at 30 Mercer St is the hotel AMEX calls
+    "Le Germain Hotel Toronto", and nothing in the names or address tells the
+    two apart. So this is not a reason to reject the candidate, only to keep
+    looking for one with the hotel's exact name (see google-convert's
+    geocode_places_first).
+
+    Returns "" unless the candidate's name has every identifying word of the
+    hotel's name, the hotel's name includes a word of its town, and the
+    candidate adds a word from its own address that is not in the hotel's
+    location. Country, state and postal-code segments do not count, so "Park
+    Hyatt Washington D.C." is not flagged.
+    """
+    if not place_name or not hotel_name or not formatted_address:
+        return ""
+    hotel_tokens, place_tokens = align_compound_tokens(
+        core_name_tokens(hotel_name), core_name_tokens(place_name)
+    )
+    ignorable = _place_words(hotel_location, formatted_address) | _SETTING_TOKENS
+    if hotel_tokens - place_tokens - ignorable or not hotel_tokens & (ignorable - _SETTING_TOKENS):
+        return ""
+    parts = [p for p in re.split(r"\s*[,،]\s*|\s+-\s+", formatted_address) if p.strip()]
+    address_words: Set[str] = set()
+    for seg in parts[:-1]:
+        m = _STATE_POSTAL_SEGMENT_RE.match(seg)
+        if m and m.group(1).lower() in _VALID_SUBREGION_CODES:
+            continue
+        address_words.update(normalize_name(seg).split())
+    added = sorted((place_tokens - hotel_tokens - ignorable) & address_words)
+    return added[0] if added else ""
+
+
 def _names_match(
     name1: str,
     name2: str,

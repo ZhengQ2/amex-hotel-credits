@@ -42,6 +42,7 @@ from cache_utils import (
     is_lodging_type,
     is_strict_lodging_type,
     normalize_name,
+    sibling_district_word,
 )
 
 load_dotenv()
@@ -519,10 +520,22 @@ def geocode_places_first(
             key=lambda q: 0 if loc_needle and loc_needle in q.lower() else 1,
         )
 
+    # A match whose name is the hotel's plus a word from its own street or
+    # district may be a sibling ("InterContinental Bangkok Sukhumvit" for
+    # "InterContinental Bangkok") or the hotel itself ("Le Germain Hotel
+    # Toronto Mercer"). Hold it and try the remaining queries: only a place
+    # with the hotel's exact name replaces it, and if none turns up it is used.
+    held: Optional[Tuple[Dict[str, Any], str]] = None
+
     for q in queries:
         try:
             ts = places_text_search(q, API_KEY)
             cand = choose_best_place(ts.get("results", []), brand, hotel_name, hotel_location)
+            if cand and held and (
+                cand.get("place_id") == held[0]["place_id"]
+                or _name_similarity(cand.get("name", ""), hotel_name) < 1.0
+            ):
+                cand = None
             if cand:
                 det = places_details(cand["place_id"], API_KEY)
                 if (
@@ -534,7 +547,7 @@ def geocode_places_first(
                     )
                 ):
                     loc = det["geometry"]["location"]
-                    return {
+                    found = {
                         "lat": float(loc["lat"]),
                         "lon": float(loc["lng"]),
                         "formatted_address": det.get("formatted_address"),
@@ -545,6 +558,15 @@ def geocode_places_first(
                         "partial_match": False,
                         "raw": det,
                     }, f"PLACES:{q}"
+                    if held or not sibling_district_word(
+                        det.get("name", ""), det.get("formatted_address", ""),
+                        hotel_name, hotel_location,
+                    ):
+                        return found
+                    held = found
+            if held:
+                # A Geocoding result has no name to beat the held place with.
+                continue
             # limited fallback to classic geocoder for this query
             geo = geocode_google(q + " Hotel", API_KEY, REGION_BIAS)
             if (
@@ -566,6 +588,8 @@ def geocode_places_first(
         finally:
             if base_delay > 0:
                 time.sleep(base_delay + random.uniform(0, base_delay * 0.25))
+    if held:
+        return held
     # A query that could not run might have been the one to find the hotel, so
     # any such failure outranks the empty results of the others. Every query
     # being rejected points at the API rather than at this hotel.
