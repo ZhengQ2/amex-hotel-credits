@@ -86792,45 +86792,51 @@
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Mountain Shadows Resort Scottsdale\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Mountain Shadows Resort Scottsdale Benchmark Resorts and Hotels Hotel\", \"Mountain Shadows Resort Scottsdale Benchmark Resorts and Hotels Resort\", \"Mountain Shadows Resort Scottsdale Benchmark Resorts and Hotels\", \"Mountain Shadows Resort Scottsdale Benchmark Resorts and Hotels Paradise Valley, Arizona US Hotel\", \"Mountain Shadows Resort Scottsdale Benchmark Resorts and Hotels Paradise Valley, Arizona US Resort\", \"Mountain Shadows Resort Scottsdale Benchmark Resorts and Hotels Paradise Valley, Arizona US\", \"Mountain Shadows Resort Scottsdale Hilton Hotel\", \"Mountain Shadows Resort Scottsdale Hilton Resort\", \"Mountain Shadows Resort Scottsdale Hilton\", \"Mountain Shadows Resort Scottsdale Hilton Paradise Valley, Arizona US Hotel\", \"Mountain Shadows Resort Scottsdale Hilton Paradise Valley, Arizona US Resort\", \"Mountain Shadows Resort Scottsdale Hilton Paradise Valley, Arizona US\", \"Mountain Shadows Resort Scottsdale Hotel\", \"Mountain Shadows Resort Scottsdale Resort\", \"Mountain Shadows Resort Scottsdale\", \"Mountain Shadows Resort Scottsdale Paradise Valley, Arizona US Hotel\", \"Mountain Shadows Resort Scottsdale Paradise Valley, Arizona US Resort\", \"Mountain Shadows Resort Scottsdale Paradise Valley, Arizona US\"], \"v\": 3}": {
-    "lat": 33.647456,
-    "lon": -111.9117074,
-    "formatted_address": "7887 E Princess Blvd, Scottsdale, AZ 85255, USA",
+    "lat": 33.5305784,
+    "lon": -111.9638173,
+    "formatted_address": "5445 E Lincoln Dr, Paradise Valley, AZ 85253, USA",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJ9SzgyIN2K4cRTQ1AaTT-a3k",
+    "place_id": "ChIJO_3Uw6IMK4cROrZu4ffUOR0",
     "types": [
+      "bar",
       "establishment",
+      "food",
       "lodging",
-      "point_of_interest"
+      "point_of_interest",
+      "restaurant"
     ],
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "7887 E Princess Blvd, Scottsdale, AZ 85255, USA",
+      "formatted_address": "5445 E Lincoln Dr, Paradise Valley, AZ 85253, USA",
       "geometry": {
         "location": {
-          "lat": 33.647456,
-          "lng": -111.9117074
+          "lat": 33.5305784,
+          "lng": -111.9638173
         },
         "viewport": {
           "northeast": {
-            "lat": 33.6490005802915,
-            "lng": -111.9107102197085
+            "lat": 33.5319373802915,
+            "lng": -111.9624290697085
           },
           "southwest": {
-            "lat": 33.6463026197085,
-            "lng": -111.9134081802915
+            "lat": 33.5292394197085,
+            "lng": -111.9651270302915
           }
         }
       },
-      "name": "Hilton Vacation Club Scottsdale Villa Mirage",
-      "place_id": "ChIJ9SzgyIN2K4cRTQ1AaTT-a3k",
+      "name": "Mountain Shadows Resort Scottsdale",
+      "place_id": "ChIJO_3Uw6IMK4cROrZu4ffUOR0",
       "types": [
+        "bar",
         "establishment",
+        "food",
         "lodging",
-        "point_of_interest"
+        "point_of_interest",
+        "restaurant"
       ],
-      "website": "https://www.hilton.com/en/hotels/phxmrgv-hilton-vacation-club-scottsdale-villa-mirage/?SEO_id=GMB-AMER-HH-PHXMRGV&y_source=1_MjkyMzgyMjAtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+      "website": "https://mountainshadows.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp_listing"
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Cambridge Beaches Resort & Spa\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Cambridge Beaches Resort & Spa Benchmark Resorts and Hotels Hotel\", \"Cambridge Beaches Resort & Spa Benchmark Resorts and Hotels Resort\", \"Cambridge Beaches Resort & Spa Benchmark Resorts and Hotels\", \"Cambridge Beaches Resort & Spa Benchmark Resorts and Hotels Sandys, Bermuda Hotel\", \"Cambridge Beaches Resort & Spa Benchmark Resorts and Hotels Sandys, Bermuda Resort\", \"Cambridge Beaches Resort & Spa Benchmark Resorts and Hotels Sandys, Bermuda\", \"Cambridge Beaches Resort & Spa Hilton Hotel\", \"Cambridge Beaches Resort & Spa Hilton Resort\", \"Cambridge Beaches Resort & Spa Hilton\", \"Cambridge Beaches Resort & Spa Hilton Sandys, Bermuda Hotel\", \"Cambridge Beaches Resort & Spa Hilton Sandys, Bermuda Resort\", \"Cambridge Beaches Resort & Spa Hilton Sandys, Bermuda\", \"Cambridge Beaches Resort Spa Benchmark Resorts and Hotels Hotel\", \"Cambridge Beaches Resort Spa Benchmark Resorts and Hotels Resort\", \"Cambridge Beaches Resort Spa Benchmark Resorts and Hotels\", \"Cambridge Beaches Resort Spa Benchmark Resorts and Hotels Sandys, Bermuda Hotel\", \"Cambridge Beaches Resort Spa Benchmark Resorts and Hotels Sandys, Bermuda Resort\", \"Cambridge Beaches Resort Spa Benchmark Resorts and Hotels Sandys, Bermuda\", \"Cambridge Beaches Resort Spa Hilton Hotel\", \"Cambridge Beaches Resort Spa Hilton Resort\", \"Cambridge Beaches Resort Spa Hilton\", \"Cambridge Beaches Resort Spa Hilton Sandys, Bermuda Hotel\", \"Cambridge Beaches Resort Spa Hilton Sandys, Bermuda Resort\", \"Cambridge Beaches Resort Spa Hilton Sandys, Bermuda\", \"Cambridge Beaches Resort & Spa Hotel\", \"Cambridge Beaches Resort & Spa Resort\", \"Cambridge Beaches Resort & Spa\", \"Cambridge Beaches Resort & Spa Sandys, Bermuda Hotel\", \"Cambridge Beaches Resort & Spa Sandys, Bermuda Resort\", \"Cambridge Beaches Resort & Spa Sandys, Bermuda\"], \"v\": 3}": {
@@ -126314,12 +126320,12 @@
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"W Xian\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"W Xian W Hotels Hotel\", \"W Xian W Hotels Resort\", \"W Xian W Hotels\", \"W Xian W Hotels Xi'an, China Hotel\", \"W Xian W Hotels Xi'an, China Resort\", \"W Xian W Hotels Xi'an, China\", \"W Xian Hilton Hotel\", \"W Xian Hilton Resort\", \"W Xian Hilton\", \"W Xian Hilton Xi'an, China Hotel\", \"W Xian Hilton Xi'an, China Resort\", \"W Xian Hilton Xi'an, China\", \"W Xian Hotel\", \"W Xian Resort\", \"W Xian\", \"W Xian Xi'an, China Hotel\", \"W Xian Xi'an, China Resort\", \"W Xian Xi'an, China\"], \"v\": 3}": {
-    "lat": 34.216908,
-    "lon": 108.958405,
-    "formatted_address": "66 Ci En Road, 雁塔区西安市 SA, China, 710063",
+    "lat": 34.1971891,
+    "lon": 108.9892655,
+    "formatted_address": "333 Qujiang Chi East Road, 雁塔区 Xi'an, Shaanxi Province, China, 710061",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJ1ZGrol1wYzYRkh8SgRi1XvM",
+    "place_id": "ChIJ4XuydGV8YzYRe7_GUKoazRY",
     "types": [
       "establishment",
       "lodging",
@@ -126328,31 +126334,31 @@
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "66 Ci En Road, 雁塔区西安市 SA, China, 710063",
+      "formatted_address": "333 Qujiang Chi East Road, 雁塔区 Xi'an, Shaanxi Province, China, 710061",
       "geometry": {
         "location": {
-          "lat": 34.216908,
-          "lng": 108.958405
+          "lat": 34.1971891,
+          "lng": 108.9892655
         },
         "viewport": {
           "northeast": {
-            "lat": 34.2182564802915,
-            "lng": 108.9597351302915
+            "lat": 34.19853808029149,
+            "lng": 108.9906144802915
           },
           "southwest": {
-            "lat": 34.2155585197085,
-            "lng": 108.9570371697085
+            "lat": 34.19584011970849,
+            "lng": 108.9879165197085
           }
         }
       },
-      "name": "The Westin Xian",
-      "place_id": "ChIJ1ZGrol1wYzYRkh8SgRi1XvM",
+      "name": "W Xi'an",
+      "place_id": "ChIJ4XuydGV8YzYRe7_GUKoazRY",
       "types": [
         "establishment",
         "lodging",
         "point_of_interest"
       ],
-      "website": "https://www.marriott.com/hotels/travel/xiywi-the-westin-xian/"
+      "website": "https://www.marriott.com/hotels/travel/xiywh-w-xian/"
     }
   },
   "{\"brand\": \"THC\", \"hotel_name\": \"Les Roches Rouges\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Les Roches Rouges\"], \"v\": 3}": null,
@@ -141435,45 +141441,114 @@
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Signia Hilton Naples Grande Beach Resort\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Signia Hilton Naples Grande Beach Resort Benchmark Resorts and Hotels Hotel\", \"Signia Hilton Naples Grande Beach Resort Benchmark Resorts and Hotels Resort\", \"Signia Hilton Naples Grande Beach Resort Benchmark Resorts and Hotels\", \"Signia Hilton Naples Grande Beach Resort Benchmark Resorts and Hotels Naples, Florida US Hotel\", \"Signia Hilton Naples Grande Beach Resort Benchmark Resorts and Hotels Naples, Florida US Resort\", \"Signia Hilton Naples Grande Beach Resort Benchmark Resorts and Hotels Naples, Florida US\", \"Signia Hilton Naples Grande Beach Resort Hilton Hotel\", \"Signia Hilton Naples Grande Beach Resort Hilton Resort\", \"Signia Hilton Naples Grande Beach Resort Hilton\", \"Signia Hilton Naples Grande Beach Resort Hilton Naples, Florida US Hotel\", \"Signia Hilton Naples Grande Beach Resort Hilton Naples, Florida US Resort\", \"Signia Hilton Naples Grande Beach Resort Hilton Naples, Florida US\", \"Signia Hilton Naples Grande Beach Resort Hotel\", \"Signia Hilton Naples Grande Beach Resort Resort\", \"Signia Hilton Naples Grande Beach Resort\", \"Signia Hilton Naples Grande Beach Resort Naples, Florida US Hotel\", \"Signia Hilton Naples Grande Beach Resort Naples, Florida US Resort\", \"Signia Hilton Naples Grande Beach Resort Naples, Florida US\"], \"v\": 3}": {
-    "lat": 25.9216044,
-    "lon": -81.72800199999999,
-    "formatted_address": "560 S Collier Blvd, Marco Island, FL 34145, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJ8z0Id2fu2ogRhYNWWmIwV7o",
+    "lat": 26.2120853,
+    "lon": -81.809797,
+    "formatted_address": "475 Seagate Dr, Naples, FL 34103, USA",
+    "provider": "google_geocoding",
+    "confidence": "GEOMETRIC_CENTER",
+    "place_id": "ChIJz3F_tEce24gR3O3cj3EuCpQ",
     "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
+      "premise",
+      "street_address"
     ],
     "partial_match": false,
     "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "560 S Collier Blvd, Marco Island, FL 34145, USA",
-      "geometry": {
-        "location": {
-          "lat": 25.9216044,
-          "lng": -81.72800199999999
+      "address_components": [
+        {
+          "long_name": "475",
+          "short_name": "475",
+          "types": [
+            "street_number"
+          ]
         },
-        "viewport": {
+        {
+          "long_name": "Seagate Drive",
+          "short_name": "Seagate Dr",
+          "types": [
+            "route"
+          ]
+        },
+        {
+          "long_name": "North Naples",
+          "short_name": "North Naples",
+          "types": [
+            "neighborhood",
+            "political"
+          ]
+        },
+        {
+          "long_name": "Naples",
+          "short_name": "Naples",
+          "types": [
+            "locality",
+            "political"
+          ]
+        },
+        {
+          "long_name": "Collier County",
+          "short_name": "Collier County",
+          "types": [
+            "administrative_area_level_2",
+            "political"
+          ]
+        },
+        {
+          "long_name": "Florida",
+          "short_name": "FL",
+          "types": [
+            "administrative_area_level_1",
+            "political"
+          ]
+        },
+        {
+          "long_name": "United States",
+          "short_name": "US",
+          "types": [
+            "country",
+            "political"
+          ]
+        },
+        {
+          "long_name": "34103",
+          "short_name": "34103",
+          "types": [
+            "postal_code"
+          ]
+        }
+      ],
+      "formatted_address": "475 Seagate Dr, Naples, FL 34103, USA",
+      "geometry": {
+        "bounds": {
           "northeast": {
-            "lat": 25.9229373802915,
-            "lng": -81.7264169697085
+            "lat": 26.213356,
+            "lng": -81.8081546
           },
           "southwest": {
-            "lat": 25.9202394197085,
-            "lng": -81.7291149302915
+            "lat": 26.2111537,
+            "lng": -81.81138539999999
+          }
+        },
+        "location": {
+          "lat": 26.2120853,
+          "lng": -81.809797
+        },
+        "location_type": "GEOMETRIC_CENTER",
+        "viewport": {
+          "northeast": {
+            "lat": 26.2136038302915,
+            "lng": -81.8081546
+          },
+          "southwest": {
+            "lat": 26.2109058697085,
+            "lng": -81.81138539999999
           }
         }
       },
-      "name": "Hilton Marco Island Beach Resort and Spa",
-      "place_id": "ChIJ8z0Id2fu2ogRhYNWWmIwV7o",
+      "place_id": "ChIJz3F_tEce24gR3O3cj3EuCpQ",
       "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.hilton.com/en/hotels/mrkmhhf-hilton-marco-island-beach-resort-and-spa/?SEO_id=GMB-AMER-HH-MRKMHHF&y_source=1_MTIyMDkzMC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+        "premise",
+        "street_address"
+      ]
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Sentinel Hotel\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Sentinel Hotel Benchmark Resorts and Hotels Hotel\", \"Sentinel Hotel Benchmark Resorts and Hotels Resort\", \"Sentinel Hotel Benchmark Resorts and Hotels\", \"Sentinel Hotel Benchmark Resorts and Hotels Portland, Oregon US Hotel\", \"Sentinel Hotel Benchmark Resorts and Hotels Portland, Oregon US Resort\", \"Sentinel Hotel Benchmark Resorts and Hotels Portland, Oregon US\", \"Sentinel Hotel Hilton Hotel\", \"Sentinel Hotel Hilton Resort\", \"Sentinel Hotel Hilton\", \"Sentinel Hotel Hilton Portland, Oregon US Hotel\", \"Sentinel Hotel Hilton Portland, Oregon US Resort\", \"Sentinel Hotel Hilton Portland, Oregon US\", \"Sentinel Hotel Hotel\", \"Sentinel Hotel Resort\", \"Sentinel Hotel\", \"Sentinel Hotel Portland, Oregon US Hotel\", \"Sentinel Hotel Portland, Oregon US Resort\", \"Sentinel Hotel Portland, Oregon US\"], \"v\": 3}": {

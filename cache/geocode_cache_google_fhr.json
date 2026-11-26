@@ -114599,13 +114599,14 @@
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"The Estate Yountville\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Estate Yountville Hotel\", \"The Estate Yountville Resort\", \"The Estate Yountville\", \"The Estate Yountville Yountville, California US Hotel\", \"The Estate Yountville Yountville, California US Resort\", \"The Estate Yountville Yountville, California US\"], \"v\": 3}": {
-    "lat": 38.3491745,
-    "lon": -122.2656878,
-    "formatted_address": "1600 Atlas Peak Rd, Napa, CA 94558, USA",
+    "lat": 38.39947129999999,
+    "lon": -122.3595167,
+    "formatted_address": "6481 Washington St, Yountville, CA 94599, USA",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJk9P3twAEhYAROEgBxxmJIZU",
+    "place_id": "ChIJkadsYVRVhIARLypDNkoebLg",
     "types": [
+      "bar",
       "establishment",
       "lodging",
       "point_of_interest"
@@ -114613,31 +114614,32 @@
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "1600 Atlas Peak Rd, Napa, CA 94558, USA",
+      "formatted_address": "6481 Washington St, Yountville, CA 94599, USA",
       "geometry": {
         "location": {
-          "lat": 38.3491745,
-          "lng": -122.2656878
+          "lat": 38.39947129999999,
+          "lng": -122.3595167
         },
         "viewport": {
           "northeast": {
-            "lat": 38.3501082302915,
-            "lng": -122.2651577197085
+            "lat": 38.4007696302915,
+            "lng": -122.3581070197085
           },
           "southwest": {
-            "lat": 38.3474102697085,
-            "lng": -122.2678556802915
+            "lat": 38.3980716697085,
+            "lng": -122.3608049802915
           }
         }
       },
-      "name": "Silverado Resort",
-      "place_id": "ChIJk9P3twAEhYAROEgBxxmJIZU",
+      "name": "Hotel Villagio at The Estate Yountville",
+      "place_id": "ChIJkadsYVRVhIARLypDNkoebLg",
       "types": [
+        "bar",
         "establishment",
         "lodging",
         "point_of_interest"
       ],
-      "website": "https://www.silveradoresort.com/"
+      "website": "https://www.theestateyountville.com/stay/hotel-villagio/"
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Longitude 131\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Longitude 131 Hotel\", \"Longitude 131 Resort\", \"Longitude 131\", \"Longitude 131 Yulara, Australia Hotel\", \"Longitude 131 Yulara, Australia Resort\", \"Longitude 131 Yulara, Australia\"], \"v\": 3}": {
@@ -121353,45 +121355,101 @@
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Bvlgari Hotel Shanghai\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Bvlgari Hotel Shanghai Bvlgari Hotels & Resorts Hotel\", \"Bvlgari Hotel Shanghai Bvlgari Hotels & Resorts Resort\", \"Bvlgari Hotel Shanghai Bvlgari Hotels & Resorts\", \"Bvlgari Hotel Shanghai Bvlgari Hotels & Resorts Shanghai, China Hotel\", \"Bvlgari Hotel Shanghai Bvlgari Hotels & Resorts Shanghai, China Resort\", \"Bvlgari Hotel Shanghai Bvlgari Hotels & Resorts Shanghai, China\", \"Bvlgari Hotel Shanghai Hilton Hotel\", \"Bvlgari Hotel Shanghai Hilton Resort\", \"Bvlgari Hotel Shanghai Hilton\", \"Bvlgari Hotel Shanghai Hilton Shanghai, China Hotel\", \"Bvlgari Hotel Shanghai Hilton Shanghai, China Resort\", \"Bvlgari Hotel Shanghai Hilton Shanghai, China\", \"Bvlgari Hotel Shanghai Hotel\", \"Bvlgari Hotel Shanghai Resort\", \"Bvlgari Hotel Shanghai\", \"Bvlgari Hotel Shanghai Shanghai, China Hotel\", \"Bvlgari Hotel Shanghai Shanghai, China Resort\", \"Bvlgari Hotel Shanghai Shanghai, China\"], \"v\": 3}": {
-    "lat": 40.0069299,
-    "lon": 119.83865,
-    "formatted_address": "108 Shanxi North Road, Shan Hai Guan Qu, Qin Huang Dao Shi, China, 066206",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJ86uFal5wsjUR8zNDly9PIl0",
+    "lat": 31.2430075,
+    "lon": 121.481412,
+    "formatted_address": "Shang Hai Bao Ge Li Jiu Dian, 杨树浦 Jing An Qu, Shang Hai Shi, China, 200085",
+    "provider": "google_geocoding",
+    "confidence": "ROOFTOP",
+    "place_id": "ChIJvRtZtVFwsjURYqTlfzpPcAM",
     "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
+      "premise",
+      "street_address"
     ],
-    "partial_match": false,
+    "partial_match": true,
     "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "108 Shanxi North Road, Shan Hai Guan Qu, Qin Huang Dao Shi, China, 066206",
-      "geometry": {
-        "location": {
-          "lat": 40.0069299,
-          "lng": 119.83865
+      "address_components": [
+        {
+          "long_name": "Shang Hai Bao Ge Li Jiu Dian",
+          "short_name": "Shang Hai Bao Ge Li Jiu Dian",
+          "types": [
+            "premise"
+          ]
         },
-        "viewport": {
+        {
+          "long_name": "杨树浦",
+          "short_name": "杨树浦",
+          "types": [
+            "neighborhood",
+            "political"
+          ]
+        },
+        {
+          "long_name": "Jing An Qu",
+          "short_name": "Jing An Qu",
+          "types": [
+            "political",
+            "sublocality",
+            "sublocality_level_1"
+          ]
+        },
+        {
+          "long_name": "Shang Hai Shi",
+          "short_name": "Shang Hai Shi",
+          "types": [
+            "administrative_area_level_1",
+            "political"
+          ]
+        },
+        {
+          "long_name": "China",
+          "short_name": "CN",
+          "types": [
+            "country",
+            "political"
+          ]
+        },
+        {
+          "long_name": "200085",
+          "short_name": "200085",
+          "types": [
+            "postal_code"
+          ]
+        }
+      ],
+      "formatted_address": "Shang Hai Bao Ge Li Jiu Dian, 杨树浦 Jing An Qu, Shang Hai Shi, China, 200085",
+      "geometry": {
+        "bounds": {
           "northeast": {
-            "lat": 40.0082788802915,
-            "lng": 119.8399989802915
+            "lat": 31.2433129,
+            "lng": 121.4816469
           },
           "southwest": {
-            "lat": 40.0055809197085,
-            "lng": 119.8373010197085
+            "lat": 31.2427719,
+            "lng": 121.481136
+          }
+        },
+        "location": {
+          "lat": 31.2430075,
+          "lng": 121.481412
+        },
+        "location_type": "ROOFTOP",
+        "viewport": {
+          "northeast": {
+            "lat": 31.2443913802915,
+            "lng": 121.4827404302915
+          },
+          "southwest": {
+            "lat": 31.2416934197085,
+            "lng": 121.4800424697085
           }
         }
       },
-      "name": "Bulgari Hotel, Shanghai",
-      "place_id": "ChIJ86uFal5wsjUR8zNDly9PIl0",
+      "partial_match": true,
+      "place_id": "ChIJvRtZtVFwsjURYqTlfzpPcAM",
       "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.bulgarihotels.com/zh_CN/shanghai"
+        "premise",
+        "street_address"
+      ]
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Bvlgari Hotel Tokyo\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Bvlgari Hotel Tokyo Bvlgari Hotels & Resorts Hotel\", \"Bvlgari Hotel Tokyo Bvlgari Hotels & Resorts Resort\", \"Bvlgari Hotel Tokyo Bvlgari Hotels & Resorts\", \"Bvlgari Hotel Tokyo Bvlgari Hotels & Resorts Tokyo, Japan Hotel\", \"Bvlgari Hotel Tokyo Bvlgari Hotels & Resorts Tokyo, Japan Resort\", \"Bvlgari Hotel Tokyo Bvlgari Hotels & Resorts Tokyo, Japan\", \"Bvlgari Hotel Tokyo Hilton Hotel\", \"Bvlgari Hotel Tokyo Hilton Resort\", \"Bvlgari Hotel Tokyo Hilton\", \"Bvlgari Hotel Tokyo Hilton Tokyo, Japan Hotel\", \"Bvlgari Hotel Tokyo Hilton Tokyo, Japan Resort\", \"Bvlgari Hotel Tokyo Hilton Tokyo, Japan\", \"Bvlgari Hotel Tokyo Hotel\", \"Bvlgari Hotel Tokyo Resort\", \"Bvlgari Hotel Tokyo\", \"Bvlgari Hotel Tokyo Tokyo, Japan Hotel\", \"Bvlgari Hotel Tokyo Tokyo, Japan Resort\", \"Bvlgari Hotel Tokyo Tokyo, Japan\"], \"v\": 3}": {
@@ -130993,15 +131051,14 @@
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Four Seasons Hotel San Francisco\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Four Seasons Hotel San Francisco Four Seasons Hotels and Resorts Hotel\", \"Four Seasons Hotel San Francisco Four Seasons Hotels and Resorts Resort\", \"Four Seasons Hotel San Francisco Four Seasons Hotels and Resorts\", \"Four Seasons Hotel San Francisco Four Seasons Hotels and Resorts San Francisco, California US Hotel\", \"Four Seasons Hotel San Francisco Four Seasons Hotels and Resorts San Francisco, California US Resort\", \"Four Seasons Hotel San Francisco Four Seasons Hotels and Resorts San Francisco, California US\", \"Four Seasons Hotel San Francisco Hilton Hotel\", \"Four Seasons Hotel San Francisco Hilton Resort\", \"Four Seasons Hotel San Francisco Hilton\", \"Four Seasons Hotel San Francisco Hilton San Francisco, California US Hotel\", \"Four Seasons Hotel San Francisco Hilton San Francisco, California US Resort\", \"Four Seasons Hotel San Francisco Hilton San Francisco, California US\", \"Four Seasons Hotel San Francisco Hotel\", \"Four Seasons Hotel San Francisco Resort\", \"Four Seasons Hotel San Francisco\", \"Four Seasons Hotel San Francisco San Francisco, California US Hotel\", \"Four Seasons Hotel San Francisco San Francisco, California US Resort\", \"Four Seasons Hotel San Francisco San Francisco, California US\"], \"v\": 3}": {
-    "lat": 34.0730227,
-    "lon": -118.3892337,
-    "formatted_address": "300 S Doheny Dr, Los Angeles, CA 90048, USA",
+    "lat": 37.7865894,
+    "lon": -122.4043878,
+    "formatted_address": "757 Market St, San Francisco, CA 94103, USA",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJT9e323V644kRR6TiEnwcOlA",
+    "place_id": "ChIJaZ6Hg4iAhYARxTsHnDFJ9zE",
     "types": [
       "establishment",
-      "health",
       "lodging",
       "point_of_interest",
       "spa"
@@ -131009,33 +131066,32 @@
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "300 S Doheny Dr, Los Angeles, CA 90048, USA",
+      "formatted_address": "757 Market St, San Francisco, CA 94103, USA",
       "geometry": {
         "location": {
-          "lat": 34.0730227,
-          "lng": -118.3892337
+          "lat": 37.7865894,
+          "lng": -122.4043878
         },
         "viewport": {
           "northeast": {
-            "lat": 34.07440158029149,
-            "lng": -118.3880168697085
+            "lat": 37.7878714802915,
+            "lng": -122.4029090197085
           },
           "southwest": {
-            "lat": 34.07170361970849,
-            "lng": -118.3907148302915
+            "lat": 37.7851735197085,
+            "lng": -122.4056069802915
           }
         }
       },
-      "name": "Four Seasons Hotel Los Angeles At Beverly Hills",
-      "place_id": "ChIJT9e323V644kRR6TiEnwcOlA",
+      "name": "Four Seasons Hotel San Francisco",
+      "place_id": "ChIJaZ6Hg4iAhYARxTsHnDFJ9zE",
       "types": [
         "establishment",
-        "health",
         "lodging",
         "point_of_interest",
         "spa"
       ],
-      "website": "https://www.fourseasons.com/losangeles/?utm_source=google&utm_medium=organicsearch&utm_campaign=tor-lax-hre-mid-seo-na&utm_content=na-na&utm_term=na"
+      "website": "https://www.fourseasons.com/sanfrancisco/?utm_source=google&utm_medium=organicsearch&utm_campaign=tor-sfr-hre-mid-seo-na&utm_content=na-na&utm_term=na"
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Four Seasons Hotel San Francisco at Embarcadero\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Four Seasons Hotel San Francisco at Embarcadero Four Seasons Hotels and Resorts Hotel\", \"Four Seasons Hotel San Francisco at Embarcadero Four Seasons Hotels and Resorts Resort\", \"Four Seasons Hotel San Francisco at Embarcadero Four Seasons Hotels and Resorts\", \"Four Seasons Hotel San Francisco at Embarcadero Four Seasons Hotels and Resorts San Francisco, California US Hotel\", \"Four Seasons Hotel San Francisco at Embarcadero Four Seasons Hotels and Resorts San Francisco, California US Resort\", \"Four Seasons Hotel San Francisco at Embarcadero Four Seasons Hotels and Resorts San Francisco, California US\", \"Four Seasons Hotel San Francisco at Embarcadero Hilton Hotel\", \"Four Seasons Hotel San Francisco at Embarcadero Hilton Resort\", \"Four Seasons Hotel San Francisco at Embarcadero Hilton\", \"Four Seasons Hotel San Francisco at Embarcadero Hilton San Francisco, California US Hotel\", \"Four Seasons Hotel San Francisco at Embarcadero Hilton San Francisco, California US Resort\", \"Four Seasons Hotel San Francisco at Embarcadero Hilton San Francisco, California US\", \"Four Seasons Hotel San Francisco Embarcadero Four Seasons Hotels and Resorts Hotel\", \"Four Seasons Hotel San Francisco Embarcadero Four Seasons Hotels and Resorts Resort\", \"Four Seasons Hotel San Francisco Embarcadero Four Seasons Hotels and Resorts\", \"Four Seasons Hotel San Francisco Embarcadero Four Seasons Hotels and Resorts San Francisco, California US Hotel\", \"Four Seasons Hotel San Francisco Embarcadero Four Seasons Hotels and Resorts San Francisco, California US Resort\", \"Four Seasons Hotel San Francisco Embarcadero Four Seasons Hotels and Resorts San Francisco, California US\", \"Four Seasons Hotel San Francisco Embarcadero Hilton Hotel\", \"Four Seasons Hotel San Francisco Embarcadero Hilton Resort\", \"Four Seasons Hotel San Francisco Embarcadero Hilton\", \"Four Seasons Hotel San Francisco Embarcadero Hilton San Francisco, California US Hotel\", \"Four Seasons Hotel San Francisco Embarcadero Hilton San Francisco, California US Resort\", \"Four Seasons Hotel San Francisco Embarcadero Hilton San Francisco, California US\", \"Four Seasons Hotel San Francisco at Embarcadero Hotel\", \"Four Seasons Hotel San Francisco at Embarcadero Resort\", \"Four Seasons Hotel San Francisco at Embarcadero\", \"Four Seasons Hotel San Francisco at Embarcadero San Francisco, California US Hotel\", \"Four Seasons Hotel San Francisco at Embarcadero San Francisco, California US Resort\", \"Four Seasons Hotel San Francisco at Embarcadero San Francisco, California US\"], \"v\": 3}": {
@@ -180509,12 +180565,12 @@
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"The Huntington Hotel\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Huntington Hotel The Leading Hotels of the World Hotel\", \"The Huntington Hotel The Leading Hotels of the World Resort\", \"The Huntington Hotel The Leading Hotels of the World\", \"The Huntington Hotel The Leading Hotels of the World San Francisco, California US Hotel\", \"The Huntington Hotel The Leading Hotels of the World San Francisco, California US Resort\", \"The Huntington Hotel The Leading Hotels of the World San Francisco, California US\", \"The Huntington Hotel Hilton Hotel\", \"The Huntington Hotel Hilton Resort\", \"The Huntington Hotel Hilton\", \"The Huntington Hotel Hilton San Francisco, California US Hotel\", \"The Huntington Hotel Hilton San Francisco, California US Resort\", \"The Huntington Hotel Hilton San Francisco, California US\", \"The Huntington Hotel Hotel\", \"The Huntington Hotel Resort\", \"The Huntington Hotel\", \"The Huntington Hotel San Francisco, California US Hotel\", \"The Huntington Hotel San Francisco, California US Resort\", \"The Huntington Hotel San Francisco, California US\"], \"v\": 3}": {
-    "lat": 34.1208521,
-    "lon": -118.1333997,
-    "formatted_address": "1401 S Oak Knoll Ave, Pasadena, CA 91106, USA",
+    "lat": 37.791499,
+    "lon": -122.412125,
+    "formatted_address": "1075 California St, San Francisco, CA 94108, USA",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJw-P2b77EwoARMLLi0Xxs97E",
+    "place_id": "ChIJJ7ssk5uBhYARdxNj9hfzWW8",
     "types": [
       "establishment",
       "lodging",
@@ -180523,31 +180579,31 @@
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "1401 S Oak Knoll Ave, Pasadena, CA 91106, USA",
+      "formatted_address": "1075 California St, San Francisco, CA 94108, USA",
       "geometry": {
         "location": {
-          "lat": 34.1208521,
-          "lng": -118.1333997
+          "lat": 37.791499,
+          "lng": -122.412125
         },
         "viewport": {
           "northeast": {
-            "lat": 34.1222088302915,
-            "lng": -118.1320311197085
+            "lat": 37.7929361802915,
+            "lng": -122.4107948697085
           },
           "southwest": {
-            "lat": 34.1195108697085,
-            "lng": -118.1347290802915
+            "lat": 37.79023821970851,
+            "lng": -122.4134928302915
           }
         }
       },
-      "name": "The Langham Huntington, Pasadena",
-      "place_id": "ChIJw-P2b77EwoARMLLi0Xxs97E",
+      "name": "The Huntington Hotel",
+      "place_id": "ChIJJ7ssk5uBhYARdxNj9hfzWW8",
       "types": [
         "establishment",
         "lodging",
         "point_of_interest"
       ],
-      "website": "http://www.langhamhotels.com/en/the-langham/pasadena/?htl=tllax&src=organic&eng=google&size=na&cid=yext_profile&y_source=1_MTAwNjI1OTQtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+      "website": "https://www.thehuntingtonhotel.com/?utm_source=google-gbp&utm_medium=organic&utm_campaign=gbp"
     }
   },
   "{\"brand\": \"FHR\", \"hotel_name\": \"Amrit Ocean Resort & Residences\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Amrit Ocean Resort & Residences\"], \"v\": 3}": null,
@@ -183871,45 +183927,47 @@
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Waldorf Astoria Helsinki\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Waldorf Astoria Helsinki Waldorf Astoria Hotels & Resorts Hotel\", \"Waldorf Astoria Helsinki Waldorf Astoria Hotels & Resorts Resort\", \"Waldorf Astoria Helsinki Waldorf Astoria Hotels & Resorts\", \"Waldorf Astoria Helsinki Waldorf Astoria Hotels & Resorts Helsinki, Finland Hotel\", \"Waldorf Astoria Helsinki Waldorf Astoria Hotels & Resorts Helsinki, Finland Resort\", \"Waldorf Astoria Helsinki Waldorf Astoria Hotels & Resorts Helsinki, Finland\", \"Waldorf Astoria Helsinki Hilton Hotel\", \"Waldorf Astoria Helsinki Hilton Resort\", \"Waldorf Astoria Helsinki Hilton\", \"Waldorf Astoria Helsinki Hilton Helsinki, Finland Hotel\", \"Waldorf Astoria Helsinki Hilton Helsinki, Finland Resort\", \"Waldorf Astoria Helsinki Hilton Helsinki, Finland\", \"Waldorf Astoria Helsinki Hotel\", \"Waldorf Astoria Helsinki Resort\", \"Waldorf Astoria Helsinki\", \"Waldorf Astoria Helsinki Helsinki, Finland Hotel\", \"Waldorf Astoria Helsinki Helsinki, Finland Resort\", \"Waldorf Astoria Helsinki Helsinki, Finland\"], \"v\": 3}": {
-    "lat": 60.31638109999999,
-    "lon": 24.9642119,
-    "formatted_address": "Lentäjänkuja 1, 01530 Vantaa, Finland",
+    "lat": 60.1737421,
+    "lon": 24.9565423,
+    "formatted_address": "Mariankatu 23, 00170 Helsinki, Finland",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJP4l9FW_4jUYRylGcjhfhN1I",
+    "place_id": "ChIJBXJid7ILkkYR8FMPudtaBPs",
     "types": [
       "establishment",
       "lodging",
-      "point_of_interest"
+      "point_of_interest",
+      "spa"
     ],
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "Lentäjänkuja 1, 01530 Vantaa, Finland",
+      "formatted_address": "Mariankatu 23, 00170 Helsinki, Finland",
       "geometry": {
         "location": {
-          "lat": 60.31638109999999,
-          "lng": 24.9642119
+          "lat": 60.1737421,
+          "lng": 24.9565423
         },
         "viewport": {
           "northeast": {
-            "lat": 60.3179666802915,
-            "lng": 24.9663823302915
+            "lat": 60.17508623029151,
+            "lng": 24.9578013802915
           },
           "southwest": {
-            "lat": 60.31526871970848,
-            "lng": 24.9636843697085
+            "lat": 60.17238826970849,
+            "lng": 24.9551034197085
           }
         }
       },
-      "name": "Hilton Helsinki Airport",
-      "place_id": "ChIJP4l9FW_4jUYRylGcjhfhN1I",
+      "name": "Waldorf Astoria Helsinki",
+      "place_id": "ChIJBXJid7ILkkYR8FMPudtaBPs",
       "types": [
         "establishment",
         "lodging",
-        "point_of_interest"
+        "point_of_interest",
+        "spa"
       ],
-      "website": "https://www.hilton.com/en/hotels/helaihi-hilton-helsinki-airport/?SEO_id=GMB-EMEA-HI-HELAIHI"
+      "website": "https://www.hilton.com/en/hotels/helwcwa-waldorf-astoria-helsinki/?SEO_id=GMB-EMEA-WA-HELWCWA"
     }
   },
   "{\"brand\": \"FHR\", \"hotel_name\": \"SKYLOFTS at MGM Grand\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"SKYLOFTS at MGM Grand\"], \"v\": 3}": null,
@@ -187450,49 +187508,45 @@
   },
   "{\"brand\": \"FHR\", \"hotel_name\": \"Rosewood Amaala\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Rosewood Amaala\"], \"v\": 3}": null,
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Rosewood Amaala\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Rosewood Amaala Rosewood Hotels & Resorts Hotel\", \"Rosewood Amaala Rosewood Hotels & Resorts Resort\", \"Rosewood Amaala Rosewood Hotels & Resorts\", \"Rosewood Amaala Rosewood Hotels & Resorts An Nu'aylah, Saudi Arabia Hotel\", \"Rosewood Amaala Rosewood Hotels & Resorts An Nu'aylah, Saudi Arabia Resort\", \"Rosewood Amaala Rosewood Hotels & Resorts An Nu'aylah, Saudi Arabia\", \"Rosewood Amaala Hilton Hotel\", \"Rosewood Amaala Hilton Resort\", \"Rosewood Amaala Hilton\", \"Rosewood Amaala Hilton An Nu'aylah, Saudi Arabia Hotel\", \"Rosewood Amaala Hilton An Nu'aylah, Saudi Arabia Resort\", \"Rosewood Amaala Hilton An Nu'aylah, Saudi Arabia\", \"Rosewood Amaala Hotel\", \"Rosewood Amaala Resort\", \"Rosewood Amaala\", \"Rosewood Amaala An Nu'aylah, Saudi Arabia Hotel\", \"Rosewood Amaala An Nu'aylah, Saudi Arabia Resort\", \"Rosewood Amaala An Nu'aylah, Saudi Arabia\"], \"v\": 3}": {
-    "lat": 21.5765404,
-    "lon": 39.11005189999999,
-    "formatted_address": "Corniche Street, Al Shatie، District، Jeddah 23415, Saudi Arabia",
+    "lat": 26.63186,
+    "lon": 36.2270721,
+    "formatted_address": "Triple Bay, Building 3304 Secondary 6079 48511, Saudi Arabia",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJBZHDYGTQwxURxUdQeWrRPzo",
+    "place_id": "ChIJO7MDklAWrhURUqVce1HMlH0",
     "types": [
       "establishment",
-      "gym",
-      "health",
       "lodging",
       "point_of_interest"
     ],
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "Corniche Street, Al Shatie، District، Jeddah 23415, Saudi Arabia",
+      "formatted_address": "Triple Bay, Building 3304 Secondary 6079 48511, Saudi Arabia",
       "geometry": {
         "location": {
-          "lat": 21.5765404,
-          "lng": 39.11005189999999
+          "lat": 26.63186,
+          "lng": 36.2270721
         },
         "viewport": {
           "northeast": {
-            "lat": 21.5778463802915,
-            "lng": 39.1112922302915
+            "lat": 26.6333105802915,
+            "lng": 36.2313704
           },
           "southwest": {
-            "lat": 21.5751484197085,
-            "lng": 39.1085942697085
+            "lat": 26.6306126197085,
+            "lng": 36.2270721
           }
         }
       },
-      "name": "Rosewood Jeddah Hotel",
-      "place_id": "ChIJBZHDYGTQwxURxUdQeWrRPzo",
+      "name": "Rosewood AMAALA",
+      "place_id": "ChIJO7MDklAWrhURUqVce1HMlH0",
       "types": [
         "establishment",
-        "gym",
-        "health",
         "lodging",
         "point_of_interest"
       ],
-      "website": "https://www.rosewoodhotels.com/en/jeddah"
+      "website": "https://www.rosewoodhotels.com/en/amaala"
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Banyan Tree Veya Valle de Guadalupe\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Banyan Tree Veya Valle de Guadalupe Banyan Tree Hotels & Resorts Hotel\", \"Banyan Tree Veya Valle de Guadalupe Banyan Tree Hotels & Resorts Resort\", \"Banyan Tree Veya Valle de Guadalupe Banyan Tree Hotels & Resorts\", \"Banyan Tree Veya Valle de Guadalupe Banyan Tree Hotels & Resorts Ensenada, Baja California MX Hotel\", \"Banyan Tree Veya Valle de Guadalupe Banyan Tree Hotels & Resorts Ensenada, Baja California MX Resort\", \"Banyan Tree Veya Valle de Guadalupe Banyan Tree Hotels & Resorts Ensenada, Baja California MX\", \"Banyan Tree Veya Valle de Guadalupe Hilton Hotel\", \"Banyan Tree Veya Valle de Guadalupe Hilton Resort\", \"Banyan Tree Veya Valle de Guadalupe Hilton\", \"Banyan Tree Veya Valle de Guadalupe Hilton Ensenada, Baja California MX Hotel\", \"Banyan Tree Veya Valle de Guadalupe Hilton Ensenada, Baja California MX Resort\", \"Banyan Tree Veya Valle de Guadalupe Hilton Ensenada, Baja California MX\", \"Banyan Tree Veya Valle De Guadalupe Banyan Tree Hotels & Resorts Hotel\", \"Banyan Tree Veya Valle De Guadalupe Banyan Tree Hotels & Resorts Resort\", \"Banyan Tree Veya Valle De Guadalupe Banyan Tree Hotels & Resorts\", \"Banyan Tree Veya Valle De Guadalupe Banyan Tree Hotels & Resorts Ensenada, Baja California MX Hotel\", \"Banyan Tree Veya Valle De Guadalupe Banyan Tree Hotels & Resorts Ensenada, Baja California MX Resort\", \"Banyan Tree Veya Valle De Guadalupe Banyan Tree Hotels & Resorts Ensenada, Baja California MX\", \"Banyan Tree Veya Valle De Guadalupe Hilton Hotel\", \"Banyan Tree Veya Valle De Guadalupe Hilton Resort\", \"Banyan Tree Veya Valle De Guadalupe Hilton\", \"Banyan Tree Veya Valle De Guadalupe Hilton Ensenada, Baja California MX Hotel\", \"Banyan Tree Veya Valle De Guadalupe Hilton Ensenada, Baja California MX Resort\", \"Banyan Tree Veya Valle De Guadalupe Hilton Ensenada, Baja California MX\", \"Banyan Tree Veya Valle de Guadalupe Hotel\", \"Banyan Tree Veya Valle de Guadalupe Resort\", \"Banyan Tree Veya Valle de Guadalupe\", \"Banyan Tree Veya Valle de Guadalupe Ensenada, Baja California MX Hotel\", \"Banyan Tree Veya Valle de Guadalupe Ensenada, Baja California MX Resort\", \"Banyan Tree Veya Valle de Guadalupe Ensenada, Baja California MX\"], \"v\": 3}": {
@@ -210003,12 +210057,12 @@
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Palazzo Roma - The Leading Hotels of the World\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Palazzo Roma - The Leading Hotels of the World The Leading Hotels of the World Hotel\", \"Palazzo Roma - The Leading Hotels of the World The Leading Hotels of the World Resort\", \"Palazzo Roma - The Leading Hotels of the World The Leading Hotels of the World\", \"Palazzo Roma - The Leading Hotels of the World The Leading Hotels of the World Rome, Italy Hotel\", \"Palazzo Roma - The Leading Hotels of the World The Leading Hotels of the World Rome, Italy Resort\", \"Palazzo Roma - The Leading Hotels of the World The Leading Hotels of the World Rome, Italy\", \"Palazzo Roma - The Leading Hotels of the World Hilton Hotel\", \"Palazzo Roma - The Leading Hotels of the World Hilton Resort\", \"Palazzo Roma - The Leading Hotels of the World Hilton\", \"Palazzo Roma - The Leading Hotels of the World Hilton Rome, Italy Hotel\", \"Palazzo Roma - The Leading Hotels of the World Hilton Rome, Italy Resort\", \"Palazzo Roma - The Leading Hotels of the World Hilton Rome, Italy\", \"Palazzo Roma Leading Hotels Of World The Leading Hotels of the World Hotel\", \"Palazzo Roma Leading Hotels Of World The Leading Hotels of the World Resort\", \"Palazzo Roma Leading Hotels Of World The Leading Hotels of the World\", \"Palazzo Roma Leading Hotels Of World The Leading Hotels of the World Rome, Italy Hotel\", \"Palazzo Roma Leading Hotels Of World The Leading Hotels of the World Rome, Italy Resort\", \"Palazzo Roma Leading Hotels Of World The Leading Hotels of the World Rome, Italy\", \"Palazzo Roma Leading Hotels Of World Hilton Hotel\", \"Palazzo Roma Leading Hotels Of World Hilton Resort\", \"Palazzo Roma Leading Hotels Of World Hilton\", \"Palazzo Roma Leading Hotels Of World Hilton Rome, Italy Hotel\", \"Palazzo Roma Leading Hotels Of World Hilton Rome, Italy Resort\", \"Palazzo Roma Leading Hotels Of World Hilton Rome, Italy\", \"Palazzo Roma - The Leading Hotels of the World Hotel\", \"Palazzo Roma - The Leading Hotels of the World Resort\", \"Palazzo Roma - The Leading Hotels of the World\", \"Palazzo Roma - The Leading Hotels of the World Rome, Italy Hotel\", \"Palazzo Roma - The Leading Hotels of the World Rome, Italy Resort\", \"Palazzo Roma - The Leading Hotels of the World Rome, Italy\"], \"v\": 3}": {
-    "lat": 45.4304627,
-    "lon": 12.3228707,
-    "formatted_address": "Fondamenta Zattere Al Ponte Lungo, 1413, 30123 Venezia VE, Italy",
+    "lat": 41.9002537,
+    "lon": 12.480647,
+    "formatted_address": "V. del Corso, 337, 00186 Roma RM, Italy",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJJcrS6suxfkcRPngoRo3o-W4",
+    "place_id": "ChIJ2Wv2609hLxMR0n-2a02EdbY",
     "types": [
       "establishment",
       "lodging",
@@ -210017,31 +210071,31 @@
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "Fondamenta Zattere Al Ponte Lungo, 1413, 30123 Venezia VE, Italy",
+      "formatted_address": "V. del Corso, 337, 00186 Roma RM, Italy",
       "geometry": {
         "location": {
-          "lat": 45.4304627,
-          "lng": 12.3228707
+          "lat": 41.9002537,
+          "lng": 12.480647
         },
         "viewport": {
           "northeast": {
-            "lat": 45.4320325802915,
-            "lng": 12.3229512802915
+            "lat": 41.90161818029151,
+            "lng": 12.4820425802915
           },
           "southwest": {
-            "lat": 45.42933461970851,
-            "lng": 12.3202533197085
+            "lat": 41.89892021970851,
+            "lng": 12.4793446197085
           }
         }
       },
-      "name": "Palazzo Veneziano - Venice Collection",
-      "place_id": "ChIJJcrS6suxfkcRPngoRo3o-W4",
+      "name": "Palazzo Roma",
+      "place_id": "ChIJ2Wv2609hLxMR0n-2a02EdbY",
       "types": [
         "establishment",
         "lodging",
         "point_of_interest"
       ],
-      "website": "https://www.palazzoveneziano.com/?utm_medium=organic&utm_source=GB"
+      "website": "https://www.palazzoroma.com/"
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Portrait Roma - Lungarno Collection\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Portrait Roma - Lungarno Collection The Leading Hotels of the World Hotel\", \"Portrait Roma - Lungarno Collection The Leading Hotels of the World Resort\", \"Portrait Roma - Lungarno Collection The Leading Hotels of the World\", \"Portrait Roma - Lungarno Collection The Leading Hotels of the World Rome, Italy Hotel\", \"Portrait Roma - Lungarno Collection The Leading Hotels of the World Rome, Italy Resort\", \"Portrait Roma - Lungarno Collection The Leading Hotels of the World Rome, Italy\", \"Portrait Roma - Lungarno Collection Hilton Hotel\", \"Portrait Roma - Lungarno Collection Hilton Resort\", \"Portrait Roma - Lungarno Collection Hilton\", \"Portrait Roma - Lungarno Collection Hilton Rome, Italy Hotel\", \"Portrait Roma - Lungarno Collection Hilton Rome, Italy Resort\", \"Portrait Roma - Lungarno Collection Hilton Rome, Italy\", \"Portrait Roma Lungarno Collection The Leading Hotels of the World Hotel\", \"Portrait Roma Lungarno Collection The Leading Hotels of the World Resort\", \"Portrait Roma Lungarno Collection The Leading Hotels of the World\", \"Portrait Roma Lungarno Collection The Leading Hotels of the World Rome, Italy Hotel\", \"Portrait Roma Lungarno Collection The Leading Hotels of the World Rome, Italy Resort\", \"Portrait Roma Lungarno Collection The Leading Hotels of the World Rome, Italy\", \"Portrait Roma Lungarno Collection Hilton Hotel\", \"Portrait Roma Lungarno Collection Hilton Resort\", \"Portrait Roma Lungarno Collection Hilton\", \"Portrait Roma Lungarno Collection Hilton Rome, Italy Hotel\", \"Portrait Roma Lungarno Collection Hilton Rome, Italy Resort\", \"Portrait Roma Lungarno Collection Hilton Rome, Italy\", \"Portrait Roma - Lungarno Collection Hotel\", \"Portrait Roma - Lungarno Collection Resort\", \"Portrait Roma - Lungarno Collection\", \"Portrait Roma - Lungarno Collection Rome, Italy Hotel\", \"Portrait Roma - Lungarno Collection Rome, Italy Resort\", \"Portrait Roma - Lungarno Collection Rome, Italy\"], \"v\": 3}": {
