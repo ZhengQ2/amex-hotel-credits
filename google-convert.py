@@ -357,31 +357,38 @@ def choose_best_place(
             # the next, weaker query rather than accept a known-wrong place.
             return None
 
-        # In-country is not enough: Text Search for "Jumeirah Lake Como" in
-        # Torno ranks Hilton Lake Como, a different hotel in the city of Como,
-        # and the name check accepts it on "Lake Como" alone. Drop candidates
-        # in another town whose name shows they are a different hotel.
-        plausible = [
-            r for r in results
-            if not fresh_candidate_conflicts(
-                r.get("name", ""), r.get("formatted_address", ""), hotel_name, hotel_location
-            )
-        ]
-        if not plausible:
-            return None
-        results = plausible
+    # In-country is not enough: Text Search for "Jumeirah Lake Como" in Torno
+    # ranks Hilton Lake Como, a different hotel in the city of Como, and the
+    # name check accepts it on "Lake Como" alone. Even in the hotel's own town,
+    # "Signia Hilton Naples Grande Beach Resort" returns Hilton Naples first.
+    # Drop candidates whose name shows they are a different hotel. Rows with no
+    # location (Hilton) still get the checks that do not need a town.
+    plausible = [
+        r for r in results
+        if not fresh_candidate_conflicts(
+            r.get("name", ""), r.get("formatted_address", ""), hotel_name, hotel_location
+        )
+    ]
+    if not plausible:
+        return None
+    results = plausible
 
-    # Rank: (acceptable type, name compatibility, strict lodging, brand hit, rating, reviews)
+    # Rank: (acceptable type, name compatibility, strict lodging, exact name,
+    # brand hit, rating, reviews). An exact name outranks a busier sibling that
+    # also passes the name check: "Four Seasons Hotel San Francisco" over
+    # "Four Seasons Hotel San Francisco at Embarcadero", or a new hotel with no
+    # rating yet over an older neighbour.
     ranked = []
     for r in results:
         t = r.get("types", [])
         acceptable = 1 if _is_lodging_type(t) else 0
         strict_lodging = 1 if _is_strict_lodging_type(t) else 0
+        exact_name = 1 if _name_similarity(r.get("name", ""), hotel_name) == 1.0 else 0
         brand_hit = 1 if _brand_in_name(r.get("name"), brand) else 0
         rating = 1 if r.get("rating") is not None else 0
         ur = int(r.get("user_ratings_total") or 0)
         name_hit = 1 if _is_name_compatible(r.get("name", ""), hotel_name) else 0
-        score = (acceptable, name_hit, strict_lodging, brand_hit, rating, ur)
+        score = (acceptable, name_hit, strict_lodging, exact_name, brand_hit, rating, ur)
         ranked.append((score, r))
     ranked.sort(key=lambda x: x[0], reverse=True)
     best = ranked[0][1]

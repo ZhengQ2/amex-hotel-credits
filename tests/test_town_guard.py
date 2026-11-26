@@ -1,6 +1,8 @@
-"""Fresh Places candidates in another town must not be accepted as a different hotel.
+"""Fresh Places candidates must not be accepted as a different hotel, whether in
+another town or in the hotel's own.
 
-Addresses are Google formatted_address values taken from the committed caches.
+Addresses are Google formatted_address values taken from the committed caches,
+or from Text Search results on 26 Nov 2026 where noted.
 """
 
 import unittest
@@ -14,6 +16,29 @@ conflicts = cache_utils.fresh_candidate_conflicts
 HILTON_LAKE_COMO = ("Hilton Lake Como", "Via Borgo Vico, 241, 22100 Como CO, Italy")
 # Google lists the renamed hotel under its new name at Il Sereno's address.
 JUMEIRAH = ("Jumeirah Lake Como", "Via Torrazza, 10, 22020 Torno CO, Italy")
+
+# Text Search for "Rosewood Amaala ... An Nu'aylah, Saudi Arabia Hotel" on 26 Nov
+# 2026: the hotel first, then a resort in the same development, which has a
+# rating while the newer Rosewood has none.
+AMAALA = "An Nu'aylah, Saudi Arabia"
+ROSEWOOD_AMAALA = ("Rosewood AMAALA", "Triple Bay, Building 3304 Secondary 6079 48511, Saudi Arabia")
+SIX_SENSES_AMAALA = (
+    "Six Senses AMAALA", "8491 Triple Bay AMAALA, An Nu'Aylah, 3110, AMAALA 48511, Saudi Arabia",
+)
+
+# Text Search for "Signia Hilton Naples Grande Beach Resort Benchmark Resorts and
+# Hotels Hotel" on 26 Nov 2026. The resort, closed until 2027, has no listing, so
+# every result is another Naples hotel; the nightly would have taken the first.
+NAPLES_GRANDE = ("Signia Hilton Naples Grande Beach Resort", "Naples, Florida US")
+NAPLES_RESULTS = [
+    ("Hilton Naples", "5111 Tamiami Trl N, Naples, FL 34103, USA"),
+    ("Naples Beach Club, A Four Seasons Resort", "801 Gulf Shore Blvd N, Naples, FL 34102, USA"),
+    ("Naples Bay Resort & Marina", "1500 5th Ave S, Naples, FL 34102, USA"),
+    ("Compass Hotel Naples", "4805 Tamiami Trl N, Naples, FL 34103, USA"),
+    ("LaPlaya Beach & Golf Resort", "9891 Gulf Shore Dr, Naples, FL 34108, USA"),
+    ("Hilton Vacation Club Charter Club Naples Bay", "1000 10th Ave S, Naples, FL 34102, USA"),
+    ("Edgewater Beach Hotel", "1901 Gulf Shore Blvd N, Naples, FL 34102, USA"),
+]
 
 
 class FreshCandidateConflictTests(unittest.TestCase):
@@ -91,8 +116,64 @@ class FreshCandidateConflictTests(unittest.TestCase):
                 self.assertEqual(conflicts(place_name, address, hotel_name, location), [])
 
     def test_no_location_means_no_town_check(self):
-        # Hilton rows carry no hotel_location.
-        self.assertEqual(conflicts(*HILTON_LAKE_COMO, "Jumeirah Lake Como", ""), [])
+        # Hilton rows carry no hotel_location, so only the name checks apply.
+        self.assertEqual(conflicts(
+            "Four Seasons Hotel Los Angeles At Beverly Hills",
+            "300 S Doheny Dr, Los Angeles, CA 90048, USA",
+            "Four Seasons Hotel San Francisco", "",
+        ), [])
+        self.assertTrue(conflicts(*HILTON_LAKE_COMO, "Jumeirah Lake Como", ""))
+
+    def test_rejects_other_hotel_in_the_hotels_own_town(self):
+        # The guarded lookup on 26 Nov 2026 took Six Senses AMAALA for
+        # Rosewood Amaala, in the same Triple Bay development.
+        self.assertTrue(conflicts(*SIX_SENSES_AMAALA, "Rosewood Amaala", AMAALA))
+        self.assertTrue(conflicts(
+            "Compass Hotel Naples", "4805 Tamiami Trl N, Naples, FL 34103, USA", *NAPLES_GRANDE,
+        ))
+
+    def test_rejects_bare_parent_chain_in_the_hotels_own_town(self):
+        # ... and Hilton Naples, a different hotel about 1 km inland, for the resort.
+        self.assertTrue(conflicts(
+            "Hilton Naples", "5111 Tamiami Trl N, Naples, FL 34103, USA", *NAPLES_GRANDE,
+        ))
+
+    def test_brand_spelling_is_folded_only_in_the_hotels_own_town(self):
+        hotel = ("Bvlgari Hotel Milano", "Milan, Italy")
+        self.assertEqual(conflicts(
+            "Bulgari Hotel Milano", "Via Privata Fratelli Gabba, 7B, 20121 Milano MI, Italy", *hotel,
+        ), [])
+        # Google's listing for the Shanghai hotel carries Qinhuangdao's address
+        # and coordinates; the spelling is what keeps it out.
+        self.assertTrue(conflicts(
+            "Bulgari Hotel, Shanghai",
+            "108 Shanxi North Road, Shan Hai Guan Qu, Qin Huang Dao Shi, China, 066206",
+            "Bvlgari Hotel Shanghai", "Shanghai, China",
+        ))
+
+    def test_accepts_correct_pins_in_the_hotels_own_town(self):
+        # Committed pins whose names differ from AMEX's by a tagline, a brand
+        # prefix, a spelling or a script, plus the Rosewood that Google found.
+        cases = [
+            (*ROSEWOOD_AMAALA, "Rosewood Amaala", AMAALA),
+            (*HILTON_LAKE_COMO, "Hilton Lake Como", "Como, Italy"),
+            ("Le Grand Hôtel Dinard", "46 Av. George V, 35800 Dinard, France",
+             "Hôtel Barrière Le Grand Hôtel Dinard", "Dinard, France"),
+            ("Bulgari Hotel Milano", "Via Privata Fratelli Gabba, 7B, 20121 Milano MI, Italy",
+             "Bvlgari Hotel Milano", "Milan, Italy"),
+            ("The Plaza", "768 5th Ave, New York, NY 10019, USA",
+             "The Plaza, A Fairmont Hotel", "New York, New York US"),
+            ("上海新天地朗廷酒店", "99 Ma Dang Lu, Huang Pu Qu, Shang Hai Shi, China, 200021",
+             "The Langham, Shanghai, Xintiandi", "Shanghai, China"),
+            ("Jumby Bay Island", "Jumby Bay Island, Antigua and Barbuda",
+             "Jumby Bay Island - Oetker Collection", "Jumby Bay Island, Antigua"),
+            ("Claris Hotel & Spa, SLH Hotel",
+             "Carrer de Pau Claris, 150, Eixample, 08009 Barcelona, Spain",
+             "Claris Hotel & Spa 5*GL a Small Luxury Hotels of the World", "Barcelona, Spain"),
+        ]
+        for place_name, address, hotel_name, location in cases:
+            with self.subTest(hotel_name):
+                self.assertEqual(conflicts(place_name, address, hotel_name, location), [])
 
 
 class ChooseBestPlaceTownTests(unittest.TestCase):
@@ -101,15 +182,17 @@ class ChooseBestPlaceTownTests(unittest.TestCase):
         cls.gc = _load_google_convert()
 
     @staticmethod
-    def _place(name, address, place_id, reviews):
-        return {
+    def _place(name, address, place_id, reviews, rating=4.6):
+        place = {
             "name": name,
             "formatted_address": address,
             "place_id": place_id,
             "types": ["establishment", "lodging", "point_of_interest"],
-            "rating": 4.6,
             "user_ratings_total": reviews,
         }
+        if rating is not None:
+            place["rating"] = rating
+        return place
 
     def test_prefers_the_hotel_over_a_busier_namesake_in_another_town(self):
         results = [
@@ -125,6 +208,47 @@ class ChooseBestPlaceTownTests(unittest.TestCase):
         self.assertIsNone(
             self.gc.choose_best_place(results, "", "Jumeirah Lake Como", "Torno, Italy")
         )
+
+    def test_rows_without_a_location_drop_namesakes_too(self):
+        # Hilton rows have no hotel_location; the name checks still apply.
+        results = [self._place(*HILTON_LAKE_COMO, "pid_hilton", 4000)]
+        self.assertIsNone(self.gc.choose_best_place(results, "", "Jumeirah Lake Como", ""))
+
+    def test_prefers_the_hotel_over_a_rated_sibling_in_the_same_development(self):
+        results = [
+            self._place(*ROSEWOOD_AMAALA, "pid_rosewood", 0, rating=None),
+            self._place(*SIX_SENSES_AMAALA, "pid_six_senses", 250),
+        ]
+        chosen = self.gc.choose_best_place(
+            results, "Rosewood Hotels & Resorts", "Rosewood Amaala", AMAALA
+        )
+        self.assertIsNotNone(chosen)
+        self.assertEqual(chosen["place_id"], "pid_rosewood")
+
+    def test_returns_none_when_only_other_hotels_in_town_are_found(self):
+        results = [
+            self._place(name, address, f"pid_{i}", 3000 - i)
+            for i, (name, address) in enumerate(NAPLES_RESULTS)
+        ]
+        self.assertIsNone(self.gc.choose_best_place(
+            results, "Benchmark Resorts and Hotels", *NAPLES_GRANDE
+        ))
+
+    def test_prefers_the_exact_name_over_a_busier_sibling_that_passes(self):
+        # Both are real Four Seasons hotels in San Francisco, and both pass the
+        # name check; review counts alone would pick the wrong one.
+        results = [
+            self._place("Four Seasons Hotel San Francisco at Embarcadero",
+                        "222 Sansome St, San Francisco, CA 94104, USA", "pid_embarcadero", 3000),
+            self._place("Four Seasons Hotel San Francisco",
+                        "757 Market St, San Francisco, CA 94103, USA", "pid_market", 2000),
+        ]
+        chosen = self.gc.choose_best_place(
+            results, "Four Seasons Hotels and Resorts",
+            "Four Seasons Hotel San Francisco", "San Francisco, California US",
+        )
+        self.assertIsNotNone(chosen)
+        self.assertEqual(chosen["place_id"], "pid_market")
 
 
 class GeocodingFallbackIdentityTests(unittest.TestCase):

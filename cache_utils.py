@@ -863,6 +863,18 @@ _SETTING_TOKENS: FrozenSet[str] = _WEAK_SINGLE_CORE_TOKENS | frozenset({
     "town", "village", "downtown", "saint", "slh", "lhw",
 })
 
+# Hilton puts its name on most of its brands ("Signia by Hilton", "Curio
+# Collection by Hilton"), so a shared "Hilton" says no more than the town does
+# about which property a name is. google-convert's name check treats it the
+# same way.
+_PARENT_CHAIN_TOKENS: FrozenSet[str] = frozenset({"hilton"})
+
+# Brand spellings AMEX and Google disagree on. In the hotel's own town they are
+# folded ("Bvlgari Hotel Milano" is Google's "Bulgari Hotel Milano"); elsewhere
+# they are not, because Google's "Bulgari Hotel, Shanghai" listing sits in
+# Qinhuangdao and the spelling is what rejects it.
+_BRAND_SPELLINGS: Dict[str, str] = {"bvlgari": "bulgari"}
+
 
 def _fold_umlaut_spelling(s: str) -> str:
     """Fold German-style umlaut spellings so 'Buergenstock' equals 'Burgenstock'."""
@@ -902,33 +914,37 @@ def fresh_candidate_conflicts(
     hotel_name: str,
     hotel_location: str,
 ) -> List[str]:
-    """Why a freshly geocoded place in another town is probably a different hotel.
+    """Why a freshly geocoded place is probably a different hotel.
 
-    Returns an empty list when the place is plausible. Only applies when the
-    place's address does not name the hotel's own town: AMEX often lists a
-    neighbouring town or island (Coconut Grove for Miami, Southbank for
-    Melbourne), so the town alone is never a reason to reject. In another town,
-    the candidate is rejected when
+    Returns an empty list when the place is plausible. In any town, including
+    the hotel's own, the candidate is rejected when
       1. its name agrees with the hotel's only on place or setting words, and
          each name has its own identifying word ("Hilton Lake Como" for
-         "Jumeirah Lake Como" in Torno);
-      2. the hotel's name contains its own town, the candidate's does not, and
+         "Jumeirah Lake Como" in Torno, "Six Senses AMAALA" for "Rosewood
+         Amaala" in the same resort development);
+      2. its name is only "Hilton" and place or setting words, while the
+         hotel's name has words of its own ("Hilton Naples" for "Signia Hilton
+         Naples Grande Beach Resort").
+    The town alone is never a reason to reject: AMEX often lists a neighbouring
+    town or island (Coconut Grove for Miami, Southbank for Melbourne). When the
+    place's address does not name the hotel's own town, the candidate is also
+    rejected when
+      3. the hotel's name contains its own town, the candidate's does not, and
          the candidate adds a word of its own ("The St. Regis Bal Harbour
          Resort" for "The St. Regis Longboat Key Resort");
-      3. the candidate's name carries a town from its own address that the
+      4. the candidate's name carries a town from its own address that the
          hotel's name and location lack ("Four Seasons Hotel Los Angeles At
          Beverly Hills" for "Four Seasons Hotel San Francisco").
     """
     if not place_name or not hotel_name:
         return []
-    if address_in_hotel_town(formatted_address, hotel_location):
-        return []
-    city, region, country = normalize_location_parts(hotel_location)
-
+    in_town = address_in_hotel_town(formatted_address, hotel_location)
+    hotel_seq, place_seq = core_name_tokens(hotel_name), core_name_tokens(place_name)
+    if in_town:
+        hotel_seq = [_BRAND_SPELLINGS.get(t, t) for t in hotel_seq]
+        place_seq = [_BRAND_SPELLINGS.get(t, t) for t in place_seq]
+    hotel_tokens, place_tokens = align_compound_tokens(hotel_seq, place_seq)
     place_words = _place_words(hotel_location, formatted_address)
-    hotel_tokens, place_tokens = align_compound_tokens(
-        core_name_tokens(hotel_name), core_name_tokens(place_name)
-    )
     ignorable = place_words | _SETTING_TOKENS
     hotel_only = hotel_tokens - place_tokens - ignorable
     place_only = place_tokens - hotel_tokens - ignorable
@@ -936,6 +952,16 @@ def fresh_candidate_conflicts(
 
     if not (hotel_tokens & place_tokens) - ignorable and hotel_only and place_only:
         conflicts.append("names share only place words")
+    if (
+        place_tokens & _PARENT_CHAIN_TOKENS
+        and not place_tokens - _PARENT_CHAIN_TOKENS - ignorable
+        and hotel_only
+    ):
+        conflicts.append("candidate is only the parent chain and place words")
+
+    if in_town:
+        return conflicts
+    city, region, country = normalize_location_parts(hotel_location)
 
     hotel_norm = normalize_name(hotel_name)
     place_norm = normalize_name(place_name)
