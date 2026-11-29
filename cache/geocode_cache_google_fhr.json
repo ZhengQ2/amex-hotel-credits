@@ -56886,48 +56886,6 @@
       "website": "http://www.montcervinpalace.ch/"
     }
   },
-  "{\"brand\": \"The Leading Hotels of the World\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Hotel\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Resort\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Zurich, Switzerland Hotel\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Zurich, Switzerland Resort\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Zurich, Switzerland\", \"La Reserve Eden Au Lac Zurich Hilton Hotel\", \"La Reserve Eden Au Lac Zurich Hilton Resort\", \"La Reserve Eden Au Lac Zurich Hilton\", \"La Reserve Eden Au Lac Zurich Hilton Zurich, Switzerland Hotel\", \"La Reserve Eden Au Lac Zurich Hilton Zurich, Switzerland Resort\", \"La Reserve Eden Au Lac Zurich Hilton Zurich, Switzerland\", \"La Reserve Eden au Lac Zurich The Leading Hotels of the World Hotel\", \"La Reserve Eden au Lac Zurich The Leading Hotels of the World Resort\", \"La Reserve Eden au Lac Zurich The Leading Hotels of the World\", \"La Reserve Eden au Lac Zurich The Leading Hotels of the World Zurich, Switzerland Hotel\", \"La Reserve Eden au Lac Zurich The Leading Hotels of the World Zurich, Switzerland Resort\", \"La Reserve Eden au Lac Zurich The Leading Hotels of the World Zurich, Switzerland\", \"La Reserve Eden au Lac Zurich Hilton Hotel\", \"La Reserve Eden au Lac Zurich Hilton Resort\", \"La Reserve Eden au Lac Zurich Hilton\", \"La Reserve Eden au Lac Zurich Hilton Zurich, Switzerland Hotel\", \"La Reserve Eden au Lac Zurich Hilton Zurich, Switzerland Resort\", \"La Reserve Eden au Lac Zurich Hilton Zurich, Switzerland\", \"La Reserve Eden au Lac Zurich Hotel\", \"La Reserve Eden au Lac Zurich Resort\", \"La Reserve Eden au Lac Zurich\", \"La Reserve Eden au Lac Zurich Zurich, Switzerland Hotel\", \"La Reserve Eden au Lac Zurich Zurich, Switzerland Resort\", \"La Reserve Eden au Lac Zurich Zurich, Switzerland\"], \"v\": 3}": {
-    "lat": 47.3628736,
-    "lon": 8.547406600000002,
-    "formatted_address": "Utoquai 45, 8008 Zürich, Switzerland",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJu8LY9XynmkcR9-20Ynsto8o",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "Utoquai 45, 8008 Zürich, Switzerland",
-      "geometry": {
-        "location": {
-          "lat": 47.3628736,
-          "lng": 8.547406600000002
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 47.3641252802915,
-            "lng": 8.548635230291502
-          },
-          "southwest": {
-            "lat": 47.3614273197085,
-            "lng": 8.545937269708498
-          }
-        }
-      },
-      "name": "La Réserve Eden au Lac Zurich",
-      "place_id": "ChIJu8LY9XynmkcR9-20Ynsto8o",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://lareserve-zurich.com/"
-    }
-  },
   "{\"brand\": \"The Leading Hotels of the World\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Dolder Grand The Leading Hotels of the World Hotel\", \"The Dolder Grand The Leading Hotels of the World Resort\", \"The Dolder Grand The Leading Hotels of the World\", \"The Dolder Grand The Leading Hotels of the World Zurich, Switzerland Hotel\", \"The Dolder Grand The Leading Hotels of the World Zurich, Switzerland Resort\", \"The Dolder Grand The Leading Hotels of the World Zurich, Switzerland\", \"The Dolder Grand Hilton Hotel\", \"The Dolder Grand Hilton Resort\", \"The Dolder Grand Hilton\", \"The Dolder Grand Hilton Zurich, Switzerland Hotel\", \"The Dolder Grand Hilton Zurich, Switzerland Resort\", \"The Dolder Grand Hilton Zurich, Switzerland\", \"The Dolder Grand Hotel\", \"The Dolder Grand Resort\", \"The Dolder Grand\", \"The Dolder Grand Zurich, Switzerland Hotel\", \"The Dolder Grand Zurich, Switzerland Resort\", \"The Dolder Grand Zurich, Switzerland\"], \"v\": 3}": {
     "lat": 47.3727455,
     "lon": 8.5731945,
@@ -96904,48 +96862,6 @@
         "point_of_interest"
       ],
       "website": "https://thekahala.jp/yokohama/"
-    }
-  },
-  "{\"brand\": \"The Leading Hotels of the World\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"La Reserve Eden au Lac Zurich The Leading Hotels of the World Hotel\", \"La Reserve Eden au Lac Zurich The Leading Hotels of the World Resort\", \"La Reserve Eden au Lac Zurich The Leading Hotels of the World\", \"La Reserve Eden au Lac Zurich The Leading Hotels of the World Zurich, Switzerland Hotel\", \"La Reserve Eden au Lac Zurich The Leading Hotels of the World Zurich, Switzerland Resort\", \"La Reserve Eden au Lac Zurich The Leading Hotels of the World Zurich, Switzerland\", \"La Reserve Eden au Lac Zurich Hilton Hotel\", \"La Reserve Eden au Lac Zurich Hilton Resort\", \"La Reserve Eden au Lac Zurich Hilton\", \"La Reserve Eden au Lac Zurich Hilton Zurich, Switzerland Hotel\", \"La Reserve Eden au Lac Zurich Hilton Zurich, Switzerland Resort\", \"La Reserve Eden au Lac Zurich Hilton Zurich, Switzerland\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Hotel\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Resort\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Zurich, Switzerland Hotel\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Zurich, Switzerland Resort\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Zurich, Switzerland\", \"La Reserve Eden Au Lac Zurich Hilton Hotel\", \"La Reserve Eden Au Lac Zurich Hilton Resort\", \"La Reserve Eden Au Lac Zurich Hilton\", \"La Reserve Eden Au Lac Zurich Hilton Zurich, Switzerland Hotel\", \"La Reserve Eden Au Lac Zurich Hilton Zurich, Switzerland Resort\", \"La Reserve Eden Au Lac Zurich Hilton Zurich, Switzerland\", \"La Reserve Eden au Lac Zurich Hotel\", \"La Reserve Eden au Lac Zurich Resort\", \"La Reserve Eden au Lac Zurich\", \"La Reserve Eden au Lac Zurich Zurich, Switzerland Hotel\", \"La Reserve Eden au Lac Zurich Zurich, Switzerland Resort\", \"La Reserve Eden au Lac Zurich Zurich, Switzerland\"], \"v\": 3}": {
-    "lat": 47.3628736,
-    "lon": 8.547406600000002,
-    "formatted_address": "Utoquai 45, 8008 Zürich, Switzerland",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJu8LY9XynmkcR9-20Ynsto8o",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "Utoquai 45, 8008 Zürich, Switzerland",
-      "geometry": {
-        "location": {
-          "lat": 47.3628736,
-          "lng": 8.547406600000002
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 47.3641252802915,
-            "lng": 8.548635230291502
-          },
-          "southwest": {
-            "lat": 47.3614273197085,
-            "lng": 8.545937269708498
-          }
-        }
-      },
-      "name": "La Réserve Eden au Lac Zurich",
-      "place_id": "ChIJu8LY9XynmkcR9-20Ynsto8o",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://lareserve-zurich.com/"
     }
   },
   "{\"brand\": \"The Leading Hotels of the World\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Villa Nai 3.3 The Leading Hotels of the World Hotel\", \"Villa Nai 3.3 The Leading Hotels of the World Resort\", \"Villa Nai 3.3 The Leading Hotels of the World\", \"Villa Nai 3.3 The Leading Hotels of the World \\u017dman, Croatia Hotel\", \"Villa Nai 3.3 The Leading Hotels of the World \\u017dman, Croatia Resort\", \"Villa Nai 3.3 The Leading Hotels of the World \\u017dman, Croatia\", \"Villa Nai 3.3 Hilton Hotel\", \"Villa Nai 3.3 Hilton Resort\", \"Villa Nai 3.3 Hilton\", \"Villa Nai 3.3 Hilton \\u017dman, Croatia Hotel\", \"Villa Nai 3.3 Hilton \\u017dman, Croatia Resort\", \"Villa Nai 3.3 Hilton \\u017dman, Croatia\", \"Villa Nai 33 The Leading Hotels of the World Hotel\", \"Villa Nai 33 The Leading Hotels of the World Resort\", \"Villa Nai 33 The Leading Hotels of the World\", \"Villa Nai 33 The Leading Hotels of the World \\u017dman, Croatia Hotel\", \"Villa Nai 33 The Leading Hotels of the World \\u017dman, Croatia Resort\", \"Villa Nai 33 The Leading Hotels of the World \\u017dman, Croatia\", \"Villa Nai 33 Hilton Hotel\", \"Villa Nai 33 Hilton Resort\", \"Villa Nai 33 Hilton\", \"Villa Nai 33 Hilton \\u017dman, Croatia Hotel\", \"Villa Nai 33 Hilton \\u017dman, Croatia Resort\", \"Villa Nai 33 Hilton \\u017dman, Croatia\", \"Villa Nai 3.3 Hotel\", \"Villa Nai 3.3 Resort\", \"Villa Nai 3.3\", \"Villa Nai 3.3 \\u017dman, Croatia Hotel\", \"Villa Nai 3.3 \\u017dman, Croatia Resort\", \"Villa Nai 3.3 \\u017dman, Croatia\"], \"v\": 3}": {
@@ -168259,48 +168175,6 @@
       "website": "http://www.montcervinpalace.ch/"
     }
   },
-  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"La Reserve Eden au Lac Zurich\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"La Reserve Eden au Lac Zurich The Leading Hotels of the World Hotel\", \"La Reserve Eden au Lac Zurich The Leading Hotels of the World Resort\", \"La Reserve Eden au Lac Zurich The Leading Hotels of the World\", \"La Reserve Eden au Lac Zurich The Leading Hotels of the World Zurich, Switzerland Hotel\", \"La Reserve Eden au Lac Zurich The Leading Hotels of the World Zurich, Switzerland Resort\", \"La Reserve Eden au Lac Zurich The Leading Hotels of the World Zurich, Switzerland\", \"La Reserve Eden au Lac Zurich Hilton Hotel\", \"La Reserve Eden au Lac Zurich Hilton Resort\", \"La Reserve Eden au Lac Zurich Hilton\", \"La Reserve Eden au Lac Zurich Hilton Zurich, Switzerland Hotel\", \"La Reserve Eden au Lac Zurich Hilton Zurich, Switzerland Resort\", \"La Reserve Eden au Lac Zurich Hilton Zurich, Switzerland\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Hotel\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Resort\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Zurich, Switzerland Hotel\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Zurich, Switzerland Resort\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Zurich, Switzerland\", \"La Reserve Eden Au Lac Zurich Hilton Hotel\", \"La Reserve Eden Au Lac Zurich Hilton Resort\", \"La Reserve Eden Au Lac Zurich Hilton\", \"La Reserve Eden Au Lac Zurich Hilton Zurich, Switzerland Hotel\", \"La Reserve Eden Au Lac Zurich Hilton Zurich, Switzerland Resort\", \"La Reserve Eden Au Lac Zurich Hilton Zurich, Switzerland\", \"La Reserve Eden au Lac Zurich Hotel\", \"La Reserve Eden au Lac Zurich Resort\", \"La Reserve Eden au Lac Zurich\", \"La Reserve Eden au Lac Zurich Zurich, Switzerland Hotel\", \"La Reserve Eden au Lac Zurich Zurich, Switzerland Resort\", \"La Reserve Eden au Lac Zurich Zurich, Switzerland\"], \"v\": 3}": {
-    "lat": 47.3628736,
-    "lon": 8.547406600000002,
-    "formatted_address": "Utoquai 45, 8008 Zürich, Switzerland",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJu8LY9XynmkcR9-20Ynsto8o",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "Utoquai 45, 8008 Zürich, Switzerland",
-      "geometry": {
-        "location": {
-          "lat": 47.3628736,
-          "lng": 8.547406600000002
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 47.3641252802915,
-            "lng": 8.548635230291502
-          },
-          "southwest": {
-            "lat": 47.3614273197085,
-            "lng": 8.545937269708498
-          }
-        }
-      },
-      "name": "La Réserve Eden au Lac Zurich",
-      "place_id": "ChIJu8LY9XynmkcR9-20Ynsto8o",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://lareserve-zurich.com/"
-    }
-  },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"The Dolder Grand\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Dolder Grand The Leading Hotels of the World Hotel\", \"The Dolder Grand The Leading Hotels of the World Resort\", \"The Dolder Grand The Leading Hotels of the World\", \"The Dolder Grand The Leading Hotels of the World Zurich, Switzerland Hotel\", \"The Dolder Grand The Leading Hotels of the World Zurich, Switzerland Resort\", \"The Dolder Grand The Leading Hotels of the World Zurich, Switzerland\", \"The Dolder Grand Hilton Hotel\", \"The Dolder Grand Hilton Resort\", \"The Dolder Grand Hilton\", \"The Dolder Grand Hilton Zurich, Switzerland Hotel\", \"The Dolder Grand Hilton Zurich, Switzerland Resort\", \"The Dolder Grand Hilton Zurich, Switzerland\", \"The Dolder Grand Hotel\", \"The Dolder Grand Resort\", \"The Dolder Grand\", \"The Dolder Grand Zurich, Switzerland Hotel\", \"The Dolder Grand Zurich, Switzerland Resort\", \"The Dolder Grand Zurich, Switzerland\"], \"v\": 3}": {
     "lat": 47.3727455,
     "lon": 8.5731945,
@@ -187530,48 +187404,6 @@
         "point_of_interest"
       ],
       "website": "http://seefeld.sacher.com/"
-    }
-  },
-  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"La Reserve Eden au Lac Zurich\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"La Reserve Eden au Lac Zurich The Leading Hotels of the World Hotel\", \"La Reserve Eden au Lac Zurich The Leading Hotels of the World Resort\", \"La Reserve Eden au Lac Zurich The Leading Hotels of the World\", \"La Reserve Eden au Lac Zurich The Leading Hotels of the World Z\\u00fcrich, Switzerland Hotel\", \"La Reserve Eden au Lac Zurich The Leading Hotels of the World Z\\u00fcrich, Switzerland Resort\", \"La Reserve Eden au Lac Zurich The Leading Hotels of the World Z\\u00fcrich, Switzerland\", \"La Reserve Eden au Lac Zurich Hilton Hotel\", \"La Reserve Eden au Lac Zurich Hilton Resort\", \"La Reserve Eden au Lac Zurich Hilton\", \"La Reserve Eden au Lac Zurich Hilton Z\\u00fcrich, Switzerland Hotel\", \"La Reserve Eden au Lac Zurich Hilton Z\\u00fcrich, Switzerland Resort\", \"La Reserve Eden au Lac Zurich Hilton Z\\u00fcrich, Switzerland\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Hotel\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Resort\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Z\\u00fcrich, Switzerland Hotel\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Z\\u00fcrich, Switzerland Resort\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Z\\u00fcrich, Switzerland\", \"La Reserve Eden Au Lac Zurich Hilton Hotel\", \"La Reserve Eden Au Lac Zurich Hilton Resort\", \"La Reserve Eden Au Lac Zurich Hilton\", \"La Reserve Eden Au Lac Zurich Hilton Z\\u00fcrich, Switzerland Hotel\", \"La Reserve Eden Au Lac Zurich Hilton Z\\u00fcrich, Switzerland Resort\", \"La Reserve Eden Au Lac Zurich Hilton Z\\u00fcrich, Switzerland\", \"La Reserve Eden au Lac Zurich Hotel\", \"La Reserve Eden au Lac Zurich Resort\", \"La Reserve Eden au Lac Zurich\", \"La Reserve Eden au Lac Zurich Z\\u00fcrich, Switzerland Hotel\", \"La Reserve Eden au Lac Zurich Z\\u00fcrich, Switzerland Resort\", \"La Reserve Eden au Lac Zurich Z\\u00fcrich, Switzerland\"], \"v\": 3}": {
-    "lat": 47.3628736,
-    "lon": 8.547406600000002,
-    "formatted_address": "Utoquai 45, 8008 Zürich, Switzerland",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJu8LY9XynmkcR9-20Ynsto8o",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "Utoquai 45, 8008 Zürich, Switzerland",
-      "geometry": {
-        "location": {
-          "lat": 47.3628736,
-          "lng": 8.547406600000002
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 47.3641252802915,
-            "lng": 8.548635230291502
-          },
-          "southwest": {
-            "lat": 47.3614273197085,
-            "lng": 8.545937269708498
-          }
-        }
-      },
-      "name": "La Réserve Eden au Lac Zurich",
-      "place_id": "ChIJu8LY9XynmkcR9-20Ynsto8o",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://lareserve-zurich.com/"
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"W Hollywood\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"W Hollywood W Hotels Hotel\", \"W Hollywood W Hotels Resort\", \"W Hollywood W Hotels\", \"W Hollywood W Hotels Los Angeles, California US Hotel\", \"W Hollywood W Hotels Los Angeles, California US Resort\", \"W Hollywood W Hotels Los Angeles, California US\", \"W Hollywood Hilton Hotel\", \"W Hollywood Hilton Resort\", \"W Hollywood Hilton\", \"W Hollywood Hilton Los Angeles, California US Hotel\", \"W Hollywood Hilton Los Angeles, California US Resort\", \"W Hollywood Hilton Los Angeles, California US\", \"W Hollywood Hotel\", \"W Hollywood Resort\", \"W Hollywood\", \"W Hollywood Los Angeles, California US Hotel\", \"W Hollywood Los Angeles, California US Resort\", \"W Hollywood Los Angeles, California US\"], \"v\": 3}": {
@@ -211353,48 +211185,6 @@
       "website": "http://www.riffelalp.com/"
     }
   },
-  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"La R\\u00e9serve Eden au Lac Zurich\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"La R\\u00e9serve Eden au Lac Zurich The Leading Hotels of the World Hotel\", \"La R\\u00e9serve Eden au Lac Zurich The Leading Hotels of the World Resort\", \"La R\\u00e9serve Eden au Lac Zurich The Leading Hotels of the World\", \"La R\\u00e9serve Eden au Lac Zurich The Leading Hotels of the World Z\\u00fcrich, Switzerland Hotel\", \"La R\\u00e9serve Eden au Lac Zurich The Leading Hotels of the World Z\\u00fcrich, Switzerland Resort\", \"La R\\u00e9serve Eden au Lac Zurich The Leading Hotels of the World Z\\u00fcrich, Switzerland\", \"La R\\u00e9serve Eden au Lac Zurich Hilton Hotel\", \"La R\\u00e9serve Eden au Lac Zurich Hilton Resort\", \"La R\\u00e9serve Eden au Lac Zurich Hilton\", \"La R\\u00e9serve Eden au Lac Zurich Hilton Z\\u00fcrich, Switzerland Hotel\", \"La R\\u00e9serve Eden au Lac Zurich Hilton Z\\u00fcrich, Switzerland Resort\", \"La R\\u00e9serve Eden au Lac Zurich Hilton Z\\u00fcrich, Switzerland\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Hotel\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Resort\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Z\\u00fcrich, Switzerland Hotel\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Z\\u00fcrich, Switzerland Resort\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Z\\u00fcrich, Switzerland\", \"La Reserve Eden Au Lac Zurich Hilton Hotel\", \"La Reserve Eden Au Lac Zurich Hilton Resort\", \"La Reserve Eden Au Lac Zurich Hilton\", \"La Reserve Eden Au Lac Zurich Hilton Z\\u00fcrich, Switzerland Hotel\", \"La Reserve Eden Au Lac Zurich Hilton Z\\u00fcrich, Switzerland Resort\", \"La Reserve Eden Au Lac Zurich Hilton Z\\u00fcrich, Switzerland\", \"La R\\u00e9serve Eden au Lac Zurich Hotel\", \"La R\\u00e9serve Eden au Lac Zurich Resort\", \"La R\\u00e9serve Eden au Lac Zurich\", \"La R\\u00e9serve Eden au Lac Zurich Z\\u00fcrich, Switzerland Hotel\", \"La R\\u00e9serve Eden au Lac Zurich Z\\u00fcrich, Switzerland Resort\", \"La R\\u00e9serve Eden au Lac Zurich Z\\u00fcrich, Switzerland\"], \"v\": 3}": {
-    "lat": 47.3628736,
-    "lon": 8.547406600000002,
-    "formatted_address": "Utoquai 45, 8008 Zürich, Switzerland",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJu8LY9XynmkcR9-20Ynsto8o",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "Utoquai 45, 8008 Zürich, Switzerland",
-      "geometry": {
-        "location": {
-          "lat": 47.3628736,
-          "lng": 8.547406600000002
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 47.3641252802915,
-            "lng": 8.548635230291502
-          },
-          "southwest": {
-            "lat": 47.3614273197085,
-            "lng": 8.545937269708498
-          }
-        }
-      },
-      "name": "La Réserve Eden au Lac Zurich",
-      "place_id": "ChIJu8LY9XynmkcR9-20Ynsto8o",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://lareserve-zurich.com/"
-    }
-  },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"H\\u00f4tel Royal\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"H\\u00f4tel Royal The Leading Hotels of the World Hotel\", \"H\\u00f4tel Royal The Leading Hotels of the World Resort\", \"H\\u00f4tel Royal The Leading Hotels of the World\", \"H\\u00f4tel Royal The Leading Hotels of the World \\u00c9vian-les-Bains, France Hotel\", \"H\\u00f4tel Royal The Leading Hotels of the World \\u00c9vian-les-Bains, France Resort\", \"H\\u00f4tel Royal The Leading Hotels of the World \\u00c9vian-les-Bains, France\", \"H\\u00f4tel Royal Hilton Hotel\", \"H\\u00f4tel Royal Hilton Resort\", \"H\\u00f4tel Royal Hilton\", \"H\\u00f4tel Royal Hilton \\u00c9vian-les-Bains, France Hotel\", \"H\\u00f4tel Royal Hilton \\u00c9vian-les-Bains, France Resort\", \"H\\u00f4tel Royal Hilton \\u00c9vian-les-Bains, France\", \"Hotel Royal The Leading Hotels of the World Hotel\", \"Hotel Royal The Leading Hotels of the World Resort\", \"Hotel Royal The Leading Hotels of the World\", \"Hotel Royal The Leading Hotels of the World \\u00c9vian-les-Bains, France Hotel\", \"Hotel Royal The Leading Hotels of the World \\u00c9vian-les-Bains, France Resort\", \"Hotel Royal The Leading Hotels of the World \\u00c9vian-les-Bains, France\", \"Hotel Royal Hilton Hotel\", \"Hotel Royal Hilton Resort\", \"Hotel Royal Hilton\", \"Hotel Royal Hilton \\u00c9vian-les-Bains, France Hotel\", \"Hotel Royal Hilton \\u00c9vian-les-Bains, France Resort\", \"Hotel Royal Hilton \\u00c9vian-les-Bains, France\", \"H\\u00f4tel Royal Hotel\", \"H\\u00f4tel Royal Resort\", \"H\\u00f4tel Royal\", \"H\\u00f4tel Royal \\u00c9vian-les-Bains, France Hotel\", \"H\\u00f4tel Royal \\u00c9vian-les-Bains, France Resort\", \"H\\u00f4tel Royal \\u00c9vian-les-Bains, France\"], \"v\": 3}": {
     "lat": 46.3967285,
     "lon": 6.5943593,
@@ -214633,48 +214423,6 @@
       "website": "https://sofitel.accorhotels.com/"
     }
   },
-  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"La R\\u00e9serve Eden au Lac Zurich\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"La R\\u00e9serve Eden au Lac Zurich The Leading Hotels of the World Hotel\", \"La R\\u00e9serve Eden au Lac Zurich The Leading Hotels of the World Resort\", \"La R\\u00e9serve Eden au Lac Zurich The Leading Hotels of the World\", \"La R\\u00e9serve Eden au Lac Zurich The Leading Hotels of the World Zurich, Switzerland Hotel\", \"La R\\u00e9serve Eden au Lac Zurich The Leading Hotels of the World Zurich, Switzerland Resort\", \"La R\\u00e9serve Eden au Lac Zurich The Leading Hotels of the World Zurich, Switzerland\", \"La R\\u00e9serve Eden au Lac Zurich Hilton Hotel\", \"La R\\u00e9serve Eden au Lac Zurich Hilton Resort\", \"La R\\u00e9serve Eden au Lac Zurich Hilton\", \"La R\\u00e9serve Eden au Lac Zurich Hilton Zurich, Switzerland Hotel\", \"La R\\u00e9serve Eden au Lac Zurich Hilton Zurich, Switzerland Resort\", \"La R\\u00e9serve Eden au Lac Zurich Hilton Zurich, Switzerland\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Hotel\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Resort\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Zurich, Switzerland Hotel\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Zurich, Switzerland Resort\", \"La Reserve Eden Au Lac Zurich The Leading Hotels of the World Zurich, Switzerland\", \"La Reserve Eden Au Lac Zurich Hilton Hotel\", \"La Reserve Eden Au Lac Zurich Hilton Resort\", \"La Reserve Eden Au Lac Zurich Hilton\", \"La Reserve Eden Au Lac Zurich Hilton Zurich, Switzerland Hotel\", \"La Reserve Eden Au Lac Zurich Hilton Zurich, Switzerland Resort\", \"La Reserve Eden Au Lac Zurich Hilton Zurich, Switzerland\", \"La R\\u00e9serve Eden au Lac Zurich Hotel\", \"La R\\u00e9serve Eden au Lac Zurich Resort\", \"La R\\u00e9serve Eden au Lac Zurich\", \"La R\\u00e9serve Eden au Lac Zurich Zurich, Switzerland Hotel\", \"La R\\u00e9serve Eden au Lac Zurich Zurich, Switzerland Resort\", \"La R\\u00e9serve Eden au Lac Zurich Zurich, Switzerland\"], \"v\": 3}": {
-    "lat": 47.3628736,
-    "lon": 8.547406600000002,
-    "formatted_address": "Utoquai 45, 8008 Zürich, Switzerland",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJu8LY9XynmkcR9-20Ynsto8o",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "Utoquai 45, 8008 Zürich, Switzerland",
-      "geometry": {
-        "location": {
-          "lat": 47.3628736,
-          "lng": 8.547406600000002
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 47.3641252802915,
-            "lng": 8.548635230291502
-          },
-          "southwest": {
-            "lat": 47.3614273197085,
-            "lng": 8.545937269708498
-          }
-        }
-      },
-      "name": "La Réserve Eden au Lac Zurich",
-      "place_id": "ChIJu8LY9XynmkcR9-20Ynsto8o",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://lareserve-zurich.com/"
-    }
-  },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Solaz, A Luxury Collection Resort, Los Cabos a Marriott Hotel\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Solaz, A Luxury Collection Resort, Los Cabos a Marriott Hotel The Luxury Collection Hotel\", \"Solaz, A Luxury Collection Resort, Los Cabos a Marriott Hotel The Luxury Collection Resort\", \"Solaz, A Luxury Collection Resort, Los Cabos a Marriott Hotel The Luxury Collection\", \"Solaz, A Luxury Collection Resort, Los Cabos a Marriott Hotel The Luxury Collection San Jos\\u00e9 del Cabo, Baja California Sur MX Hotel\", \"Solaz, A Luxury Collection Resort, Los Cabos a Marriott Hotel The Luxury Collection San Jos\\u00e9 del Cabo, Baja California Sur MX Resort\", \"Solaz, A Luxury Collection Resort, Los Cabos a Marriott Hotel The Luxury Collection San Jos\\u00e9 del Cabo, Baja California Sur MX\", \"Solaz, A Luxury Collection Resort, Los Cabos a Marriott Hotel Hilton Hotel\", \"Solaz, A Luxury Collection Resort, Los Cabos a Marriott Hotel Hilton Resort\", \"Solaz, A Luxury Collection Resort, Los Cabos a Marriott Hotel Hilton\", \"Solaz, A Luxury Collection Resort, Los Cabos a Marriott Hotel Hilton San Jos\\u00e9 del Cabo, Baja California Sur MX Hotel\", \"Solaz, A Luxury Collection Resort, Los Cabos a Marriott Hotel Hilton San Jos\\u00e9 del Cabo, Baja California Sur MX Resort\", \"Solaz, A Luxury Collection Resort, Los Cabos a Marriott Hotel Hilton San Jos\\u00e9 del Cabo, Baja California Sur MX\", \"Solaz A Luxury Collection Resort Los Cabos a Marriott Hotel The Luxury Collection Hotel\", \"Solaz A Luxury Collection Resort Los Cabos a Marriott Hotel The Luxury Collection Resort\", \"Solaz A Luxury Collection Resort Los Cabos a Marriott Hotel The Luxury Collection\", \"Solaz A Luxury Collection Resort Los Cabos a Marriott Hotel The Luxury Collection San Jos\\u00e9 del Cabo, Baja California Sur MX Hotel\", \"Solaz A Luxury Collection Resort Los Cabos a Marriott Hotel The Luxury Collection San Jos\\u00e9 del Cabo, Baja California Sur MX Resort\", \"Solaz A Luxury Collection Resort Los Cabos a Marriott Hotel The Luxury Collection San Jos\\u00e9 del Cabo, Baja California Sur MX\", \"Solaz A Luxury Collection Resort Los Cabos a Marriott Hotel Hilton Hotel\", \"Solaz A Luxury Collection Resort Los Cabos a Marriott Hotel Hilton Resort\", \"Solaz A Luxury Collection Resort Los Cabos a Marriott Hotel Hilton\", \"Solaz A Luxury Collection Resort Los Cabos a Marriott Hotel Hilton San Jos\\u00e9 del Cabo, Baja California Sur MX Hotel\", \"Solaz A Luxury Collection Resort Los Cabos a Marriott Hotel Hilton San Jos\\u00e9 del Cabo, Baja California Sur MX Resort\", \"Solaz A Luxury Collection Resort Los Cabos a Marriott Hotel Hilton San Jos\\u00e9 del Cabo, Baja California Sur MX\", \"Solaz, A Luxury Collection Resort, Los Cabos a Marriott Hotel Hotel\", \"Solaz, A Luxury Collection Resort, Los Cabos a Marriott Hotel Resort\", \"Solaz, A Luxury Collection Resort, Los Cabos a Marriott Hotel\", \"Solaz, A Luxury Collection Resort, Los Cabos a Marriott Hotel San Jos\\u00e9 del Cabo, Baja California Sur MX Hotel\", \"Solaz, A Luxury Collection Resort, Los Cabos a Marriott Hotel San Jos\\u00e9 del Cabo, Baja California Sur MX Resort\", \"Solaz, A Luxury Collection Resort, Los Cabos a Marriott Hotel San Jos\\u00e9 del Cabo, Baja California Sur MX\"], \"v\": 3}": {
     "lat": 22.974162,
     "lon": -109.7813192,
@@ -214901,6 +214649,49 @@
         "point_of_interest"
       ],
       "website": "http://ilsereno.com/"
+    }
+  },
+  "{\"brand\": \"FHR\", \"hotel_name\": \"La R\\u00e9serve Zurich\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"La R\\u00e9serve Zurich\"], \"v\": 3}": null,
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"La R\\u00e9serve Zurich\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"La R\\u00e9serve Zurich The Leading Hotels of the World Hotel\", \"La R\\u00e9serve Zurich The Leading Hotels of the World Resort\", \"La R\\u00e9serve Zurich The Leading Hotels of the World\", \"La R\\u00e9serve Zurich The Leading Hotels of the World Zurich, Switzerland Hotel\", \"La R\\u00e9serve Zurich The Leading Hotels of the World Zurich, Switzerland Resort\", \"La R\\u00e9serve Zurich The Leading Hotels of the World Zurich, Switzerland\", \"La R\\u00e9serve Zurich Hilton Hotel\", \"La R\\u00e9serve Zurich Hilton Resort\", \"La R\\u00e9serve Zurich Hilton\", \"La R\\u00e9serve Zurich Hilton Zurich, Switzerland Hotel\", \"La R\\u00e9serve Zurich Hilton Zurich, Switzerland Resort\", \"La R\\u00e9serve Zurich Hilton Zurich, Switzerland\", \"La Reserve Zurich The Leading Hotels of the World Hotel\", \"La Reserve Zurich The Leading Hotels of the World Resort\", \"La Reserve Zurich The Leading Hotels of the World\", \"La Reserve Zurich The Leading Hotels of the World Zurich, Switzerland Hotel\", \"La Reserve Zurich The Leading Hotels of the World Zurich, Switzerland Resort\", \"La Reserve Zurich The Leading Hotels of the World Zurich, Switzerland\", \"La Reserve Zurich Hilton Hotel\", \"La Reserve Zurich Hilton Resort\", \"La Reserve Zurich Hilton\", \"La Reserve Zurich Hilton Zurich, Switzerland Hotel\", \"La Reserve Zurich Hilton Zurich, Switzerland Resort\", \"La Reserve Zurich Hilton Zurich, Switzerland\", \"La R\\u00e9serve Zurich Hotel\", \"La R\\u00e9serve Zurich Resort\", \"La R\\u00e9serve Zurich\", \"La R\\u00e9serve Zurich Zurich, Switzerland Hotel\", \"La R\\u00e9serve Zurich Zurich, Switzerland Resort\", \"La R\\u00e9serve Zurich Zurich, Switzerland\"], \"v\": 3}": {
+    "lat": 47.3628736,
+    "lon": 8.547406600000002,
+    "formatted_address": "Utoquai 45, 8008 Zürich, Switzerland",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJu8LY9XynmkcR9-20Ynsto8o",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Utoquai 45, 8008 Zürich, Switzerland",
+      "geometry": {
+        "location": {
+          "lat": 47.3628736,
+          "lng": 8.547406600000002
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 47.3641252802915,
+            "lng": 8.548635230291502
+          },
+          "southwest": {
+            "lat": 47.3614273197085,
+            "lng": 8.545937269708498
+          }
+        }
+      },
+      "name": "La Réserve Zurich",
+      "place_id": "ChIJu8LY9XynmkcR9-20Ynsto8o",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://lareserve-zurich.com/"
     }
   }
 }

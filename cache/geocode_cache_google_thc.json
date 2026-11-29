@@ -37058,48 +37058,6 @@
       "website": "https://artotellondonbattersea.com/"
     }
   },
-  "{\"brand\": \"Radisson Hotel Group\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"May Fair Hotel London Radisson Hotel Group Hotel\", \"May Fair Hotel London Radisson Hotel Group Resort\", \"May Fair Hotel London Radisson Hotel Group\", \"May Fair Hotel London Radisson Hotel Group London, England Hotel\", \"May Fair Hotel London Radisson Hotel Group London, England Resort\", \"May Fair Hotel London Radisson Hotel Group London, England\", \"May Fair Hotel London Hilton Hotel\", \"May Fair Hotel London Hilton Resort\", \"May Fair Hotel London Hilton\", \"May Fair Hotel London Hilton London, England Hotel\", \"May Fair Hotel London Hilton London, England Resort\", \"May Fair Hotel London Hilton London, England\", \"The May Fair Hotel London Radisson Hotel Group Hotel\", \"The May Fair Hotel London Radisson Hotel Group Resort\", \"The May Fair Hotel London Radisson Hotel Group\", \"The May Fair Hotel London Radisson Hotel Group London, England Hotel\", \"The May Fair Hotel London Radisson Hotel Group London, England Resort\", \"The May Fair Hotel London Radisson Hotel Group London, England\", \"The May Fair Hotel London Hilton Hotel\", \"The May Fair Hotel London Hilton Resort\", \"The May Fair Hotel London Hilton\", \"The May Fair Hotel London Hilton London, England Hotel\", \"The May Fair Hotel London Hilton London, England Resort\", \"The May Fair Hotel London Hilton London, England\", \"The May Fair Hotel London Hotel\", \"The May Fair Hotel London Resort\", \"The May Fair Hotel London\", \"The May Fair Hotel London London, England Hotel\", \"The May Fair Hotel London London, England Resort\", \"The May Fair Hotel London London, England\"], \"v\": 3}": {
-    "lat": 51.50822180000001,
-    "lon": -0.1442488,
-    "formatted_address": "Stratton St, London W1J 8LT, UK",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJoTCUACkFdkgRkl6kRfcE6h0",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "Stratton St, London W1J 8LT, UK",
-      "geometry": {
-        "location": {
-          "lat": 51.50822180000001,
-          "lng": -0.1442488
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 51.50946623029151,
-            "lng": -0.142636969708498
-          },
-          "southwest": {
-            "lat": 51.50676826970851,
-            "lng": -0.145334930291502
-          }
-        }
-      },
-      "name": "The May Fair Hotel",
-      "place_id": "ChIJoTCUACkFdkgRkl6kRfcE6h0",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.radissonhotels.com/en-us/hotels/radisson-collection-london-may-fair?cid=a:se+b:gmb+c:emea+i:local+e:rco+d:ukirwe+h:GBMAYFAI"
-    }
-  },
   "{\"brand\": \"Radisson Hotel Group\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Radisson Blu Hotel Nice Radisson Hotel Group Hotel\", \"Radisson Blu Hotel Nice Radisson Hotel Group Resort\", \"Radisson Blu Hotel Nice Radisson Hotel Group\", \"Radisson Blu Hotel Nice Radisson Hotel Group Nice, France Hotel\", \"Radisson Blu Hotel Nice Radisson Hotel Group Nice, France Resort\", \"Radisson Blu Hotel Nice Radisson Hotel Group Nice, France\", \"Radisson Blu Hotel Nice Hilton Hotel\", \"Radisson Blu Hotel Nice Hilton Resort\", \"Radisson Blu Hotel Nice Hilton\", \"Radisson Blu Hotel Nice Hilton Nice, France Hotel\", \"Radisson Blu Hotel Nice Hilton Nice, France Resort\", \"Radisson Blu Hotel Nice Hilton Nice, France\", \"Radisson Blu Hotel Nice Hotel\", \"Radisson Blu Hotel Nice Resort\", \"Radisson Blu Hotel Nice\", \"Radisson Blu Hotel Nice Nice, France Hotel\", \"Radisson Blu Hotel Nice Nice, France Resort\", \"Radisson Blu Hotel Nice Nice, France\"], \"v\": 3}": {
     "lat": 43.6844138,
     "lon": 7.234897800000001,
@@ -65610,48 +65568,6 @@
         "restaurant"
       ],
       "website": "https://artotellondonbattersea.com/"
-    }
-  },
-  "{\"brand\": \"Radisson Hotel Group\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The May Fair Hotel London Radisson Hotel Group Hotel\", \"The May Fair Hotel London Radisson Hotel Group Resort\", \"The May Fair Hotel London Radisson Hotel Group\", \"The May Fair Hotel London Radisson Hotel Group London, England Hotel\", \"The May Fair Hotel London Radisson Hotel Group London, England Resort\", \"The May Fair Hotel London Radisson Hotel Group London, England\", \"The May Fair Hotel London Hilton Hotel\", \"The May Fair Hotel London Hilton Resort\", \"The May Fair Hotel London Hilton\", \"The May Fair Hotel London Hilton London, England Hotel\", \"The May Fair Hotel London Hilton London, England Resort\", \"The May Fair Hotel London Hilton London, England\", \"May Fair Hotel London Radisson Hotel Group Hotel\", \"May Fair Hotel London Radisson Hotel Group Resort\", \"May Fair Hotel London Radisson Hotel Group\", \"May Fair Hotel London Radisson Hotel Group London, England Hotel\", \"May Fair Hotel London Radisson Hotel Group London, England Resort\", \"May Fair Hotel London Radisson Hotel Group London, England\", \"May Fair Hotel London Hilton Hotel\", \"May Fair Hotel London Hilton Resort\", \"May Fair Hotel London Hilton\", \"May Fair Hotel London Hilton London, England Hotel\", \"May Fair Hotel London Hilton London, England Resort\", \"May Fair Hotel London Hilton London, England\", \"The May Fair Hotel London Hotel\", \"The May Fair Hotel London Resort\", \"The May Fair Hotel London\", \"The May Fair Hotel London London, England Hotel\", \"The May Fair Hotel London London, England Resort\", \"The May Fair Hotel London London, England\"], \"v\": 3}": {
-    "lat": 51.50822180000001,
-    "lon": -0.1442488,
-    "formatted_address": "Stratton St, London W1J 8LT, UK",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJoTCUACkFdkgRkl6kRfcE6h0",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "Stratton St, London W1J 8LT, UK",
-      "geometry": {
-        "location": {
-          "lat": 51.50822180000001,
-          "lng": -0.1442488
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 51.50946623029151,
-            "lng": -0.142636969708498
-          },
-          "southwest": {
-            "lat": 51.50676826970851,
-            "lng": -0.145334930291502
-          }
-        }
-      },
-      "name": "The May Fair Hotel",
-      "place_id": "ChIJoTCUACkFdkgRkl6kRfcE6h0",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.radissonhotels.com/en-us/hotels/radisson-collection-london-may-fair?cid=a:se+b:gmb+c:emea+i:local+e:rco+d:ukirwe+h:GBMAYFAI"
     }
   },
   "{\"brand\": \"Radisson Hotel Group\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Radisson Blu Resort & Spa, Split Radisson Hotel Group Hotel\", \"Radisson Blu Resort & Spa, Split Radisson Hotel Group Resort\", \"Radisson Blu Resort & Spa, Split Radisson Hotel Group\", \"Radisson Blu Resort & Spa, Split Radisson Hotel Group Split, Croatia Hotel\", \"Radisson Blu Resort & Spa, Split Radisson Hotel Group Split, Croatia Resort\", \"Radisson Blu Resort & Spa, Split Radisson Hotel Group Split, Croatia\", \"Radisson Blu Resort & Spa, Split Hilton Hotel\", \"Radisson Blu Resort & Spa, Split Hilton Resort\", \"Radisson Blu Resort & Spa, Split Hilton\", \"Radisson Blu Resort & Spa, Split Hilton Split, Croatia Hotel\", \"Radisson Blu Resort & Spa, Split Hilton Split, Croatia Resort\", \"Radisson Blu Resort & Spa, Split Hilton Split, Croatia\", \"Radisson Blu Resort Spa Split Radisson Hotel Group Hotel\", \"Radisson Blu Resort Spa Split Radisson Hotel Group Resort\", \"Radisson Blu Resort Spa Split Radisson Hotel Group\", \"Radisson Blu Resort Spa Split Radisson Hotel Group Split, Croatia Hotel\", \"Radisson Blu Resort Spa Split Radisson Hotel Group Split, Croatia Resort\", \"Radisson Blu Resort Spa Split Radisson Hotel Group Split, Croatia\", \"Radisson Blu Resort Spa Split Hilton Hotel\", \"Radisson Blu Resort Spa Split Hilton Resort\", \"Radisson Blu Resort Spa Split Hilton\", \"Radisson Blu Resort Spa Split Hilton Split, Croatia Hotel\", \"Radisson Blu Resort Spa Split Hilton Split, Croatia Resort\", \"Radisson Blu Resort Spa Split Hilton Split, Croatia\", \"Radisson Blu Resort & Spa, Split Hotel\", \"Radisson Blu Resort & Spa, Split Resort\", \"Radisson Blu Resort & Spa, Split\", \"Radisson Blu Resort & Spa, Split Split, Croatia Hotel\", \"Radisson Blu Resort & Spa, Split Split, Croatia Resort\", \"Radisson Blu Resort & Spa, Split Split, Croatia\"], \"v\": 3}": {
@@ -114821,48 +114737,6 @@
       "website": "https://artotellondonbattersea.com/"
     }
   },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"The May Fair Hotel London\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The May Fair Hotel London Radisson Hotel Group Hotel\", \"The May Fair Hotel London Radisson Hotel Group Resort\", \"The May Fair Hotel London Radisson Hotel Group\", \"The May Fair Hotel London Radisson Hotel Group London, England Hotel\", \"The May Fair Hotel London Radisson Hotel Group London, England Resort\", \"The May Fair Hotel London Radisson Hotel Group London, England\", \"The May Fair Hotel London Hilton Hotel\", \"The May Fair Hotel London Hilton Resort\", \"The May Fair Hotel London Hilton\", \"The May Fair Hotel London Hilton London, England Hotel\", \"The May Fair Hotel London Hilton London, England Resort\", \"The May Fair Hotel London Hilton London, England\", \"May Fair Hotel London Radisson Hotel Group Hotel\", \"May Fair Hotel London Radisson Hotel Group Resort\", \"May Fair Hotel London Radisson Hotel Group\", \"May Fair Hotel London Radisson Hotel Group London, England Hotel\", \"May Fair Hotel London Radisson Hotel Group London, England Resort\", \"May Fair Hotel London Radisson Hotel Group London, England\", \"May Fair Hotel London Hilton Hotel\", \"May Fair Hotel London Hilton Resort\", \"May Fair Hotel London Hilton\", \"May Fair Hotel London Hilton London, England Hotel\", \"May Fair Hotel London Hilton London, England Resort\", \"May Fair Hotel London Hilton London, England\", \"The May Fair Hotel London Hotel\", \"The May Fair Hotel London Resort\", \"The May Fair Hotel London\", \"The May Fair Hotel London London, England Hotel\", \"The May Fair Hotel London London, England Resort\", \"The May Fair Hotel London London, England\"], \"v\": 3}": {
-    "lat": 51.50822180000001,
-    "lon": -0.1442488,
-    "formatted_address": "Stratton St, London W1J 8LT, UK",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJoTCUACkFdkgRkl6kRfcE6h0",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "Stratton St, London W1J 8LT, UK",
-      "geometry": {
-        "location": {
-          "lat": 51.50822180000001,
-          "lng": -0.1442488
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 51.50946623029151,
-            "lng": -0.142636969708498
-          },
-          "southwest": {
-            "lat": 51.50676826970851,
-            "lng": -0.145334930291502
-          }
-        }
-      },
-      "name": "The May Fair Hotel",
-      "place_id": "ChIJoTCUACkFdkgRkl6kRfcE6h0",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.radissonhotels.com/en-us/hotels/radisson-collection-london-may-fair?cid=a:se+b:gmb+c:emea+i:local+e:rco+d:ukirwe+h:GBMAYFAI"
-    }
-  },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Radisson Blu Hotel Nice\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Radisson Blu Hotel Nice Radisson Hotel Group Hotel\", \"Radisson Blu Hotel Nice Radisson Hotel Group Resort\", \"Radisson Blu Hotel Nice Radisson Hotel Group\", \"Radisson Blu Hotel Nice Radisson Hotel Group Nice, France Hotel\", \"Radisson Blu Hotel Nice Radisson Hotel Group Nice, France Resort\", \"Radisson Blu Hotel Nice Radisson Hotel Group Nice, France\", \"Radisson Blu Hotel Nice Hilton Hotel\", \"Radisson Blu Hotel Nice Hilton Resort\", \"Radisson Blu Hotel Nice Hilton\", \"Radisson Blu Hotel Nice Hilton Nice, France Hotel\", \"Radisson Blu Hotel Nice Hilton Nice, France Resort\", \"Radisson Blu Hotel Nice Hilton Nice, France\", \"Radisson Blu Hotel Nice Hotel\", \"Radisson Blu Hotel Nice Resort\", \"Radisson Blu Hotel Nice\", \"Radisson Blu Hotel Nice Nice, France Hotel\", \"Radisson Blu Hotel Nice Nice, France Resort\", \"Radisson Blu Hotel Nice Nice, France\"], \"v\": 3}": {
     "lat": 43.6844138,
     "lon": 7.234897800000001,
@@ -156844,48 +156718,6 @@
       "website": "https://www.radissonhotels.com/en-us/hotels/radisson-collection-lake-como?cid=a:se+b:gmb+c:emea+i:local+e:rco+d:cese+h:ITCOOAAA"
     }
   },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"The May Fair Hotel, Mayfair, London\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The May Fair Hotel, Mayfair, London Radisson Hotel Group Hotel\", \"The May Fair Hotel, Mayfair, London Radisson Hotel Group Resort\", \"The May Fair Hotel, Mayfair, London Radisson Hotel Group\", \"The May Fair Hotel, Mayfair, London Radisson Hotel Group London, England Hotel\", \"The May Fair Hotel, Mayfair, London Radisson Hotel Group London, England Resort\", \"The May Fair Hotel, Mayfair, London Radisson Hotel Group London, England\", \"The May Fair Hotel, Mayfair, London Hilton Hotel\", \"The May Fair Hotel, Mayfair, London Hilton Resort\", \"The May Fair Hotel, Mayfair, London Hilton\", \"The May Fair Hotel, Mayfair, London Hilton London, England Hotel\", \"The May Fair Hotel, Mayfair, London Hilton London, England Resort\", \"The May Fair Hotel, Mayfair, London Hilton London, England\", \"May Fair Hotel Mayfair London Radisson Hotel Group Hotel\", \"May Fair Hotel Mayfair London Radisson Hotel Group Resort\", \"May Fair Hotel Mayfair London Radisson Hotel Group\", \"May Fair Hotel Mayfair London Radisson Hotel Group London, England Hotel\", \"May Fair Hotel Mayfair London Radisson Hotel Group London, England Resort\", \"May Fair Hotel Mayfair London Radisson Hotel Group London, England\", \"May Fair Hotel Mayfair London Hilton Hotel\", \"May Fair Hotel Mayfair London Hilton Resort\", \"May Fair Hotel Mayfair London Hilton\", \"May Fair Hotel Mayfair London Hilton London, England Hotel\", \"May Fair Hotel Mayfair London Hilton London, England Resort\", \"May Fair Hotel Mayfair London Hilton London, England\", \"The May Fair Hotel, Mayfair, London Hotel\", \"The May Fair Hotel, Mayfair, London Resort\", \"The May Fair Hotel, Mayfair, London\", \"The May Fair Hotel, Mayfair, London London, England Hotel\", \"The May Fair Hotel, Mayfair, London London, England Resort\", \"The May Fair Hotel, Mayfair, London London, England\"], \"v\": 3}": {
-    "lat": 51.50822180000001,
-    "lon": -0.1442488,
-    "formatted_address": "Stratton St, London W1J 8LT, UK",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJoTCUACkFdkgRkl6kRfcE6h0",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "Stratton St, London W1J 8LT, UK",
-      "geometry": {
-        "location": {
-          "lat": 51.50822180000001,
-          "lng": -0.1442488
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 51.50946623029151,
-            "lng": -0.142636969708498
-          },
-          "southwest": {
-            "lat": 51.50676826970851,
-            "lng": -0.145334930291502
-          }
-        }
-      },
-      "name": "The May Fair Hotel",
-      "place_id": "ChIJoTCUACkFdkgRkl6kRfcE6h0",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.radissonhotels.com/en-us/hotels/radisson-collection-london-may-fair?cid=a:se+b:gmb+c:emea+i:local+e:rco+d:ukirwe+h:GBMAYFAI"
-    }
-  },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"The Edwardian Manchester, A Radisson Collection Hotel\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Edwardian Manchester, A Radisson Collection Hotel Radisson Hotel Group Hotel\", \"The Edwardian Manchester, A Radisson Collection Hotel Radisson Hotel Group Resort\", \"The Edwardian Manchester, A Radisson Collection Hotel Radisson Hotel Group\", \"The Edwardian Manchester, A Radisson Collection Hotel Radisson Hotel Group Manchester, England Hotel\", \"The Edwardian Manchester, A Radisson Collection Hotel Radisson Hotel Group Manchester, England Resort\", \"The Edwardian Manchester, A Radisson Collection Hotel Radisson Hotel Group Manchester, England\", \"The Edwardian Manchester, A Radisson Collection Hotel Hilton Hotel\", \"The Edwardian Manchester, A Radisson Collection Hotel Hilton Resort\", \"The Edwardian Manchester, A Radisson Collection Hotel Hilton\", \"The Edwardian Manchester, A Radisson Collection Hotel Hilton Manchester, England Hotel\", \"The Edwardian Manchester, A Radisson Collection Hotel Hilton Manchester, England Resort\", \"The Edwardian Manchester, A Radisson Collection Hotel Hilton Manchester, England\", \"Edwardian Manchester A Radisson Collection Hotel Radisson Hotel Group Hotel\", \"Edwardian Manchester A Radisson Collection Hotel Radisson Hotel Group Resort\", \"Edwardian Manchester A Radisson Collection Hotel Radisson Hotel Group\", \"Edwardian Manchester A Radisson Collection Hotel Radisson Hotel Group Manchester, England Hotel\", \"Edwardian Manchester A Radisson Collection Hotel Radisson Hotel Group Manchester, England Resort\", \"Edwardian Manchester A Radisson Collection Hotel Radisson Hotel Group Manchester, England\", \"Edwardian Manchester A Radisson Collection Hotel Hilton Hotel\", \"Edwardian Manchester A Radisson Collection Hotel Hilton Resort\", \"Edwardian Manchester A Radisson Collection Hotel Hilton\", \"Edwardian Manchester A Radisson Collection Hotel Hilton Manchester, England Hotel\", \"Edwardian Manchester A Radisson Collection Hotel Hilton Manchester, England Resort\", \"Edwardian Manchester A Radisson Collection Hotel Hilton Manchester, England\", \"The Edwardian Manchester, A Radisson Collection Hotel Hotel\", \"The Edwardian Manchester, A Radisson Collection Hotel Resort\", \"The Edwardian Manchester, A Radisson Collection Hotel\", \"The Edwardian Manchester, A Radisson Collection Hotel Manchester, England Hotel\", \"The Edwardian Manchester, A Radisson Collection Hotel Manchester, England Resort\", \"The Edwardian Manchester, A Radisson Collection Hotel Manchester, England\"], \"v\": 3}": {
     "lat": 53.47771239999999,
     "lon": -2.2472234,
@@ -164210,6 +164042,48 @@
         "point_of_interest"
       ],
       "website": "https://www.hilton.com/en/hotels/eywcmqq-casa-marina-key-west/?SEO_id=GMB-AMER-QQ-EYWCMQQ"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"The May Fair, A Radisson Collection Hotel\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The May Fair, A Radisson Collection Hotel Radisson Hotel Group Hotel\", \"The May Fair, A Radisson Collection Hotel Radisson Hotel Group Resort\", \"The May Fair, A Radisson Collection Hotel Radisson Hotel Group\", \"The May Fair, A Radisson Collection Hotel Radisson Hotel Group London, England Hotel\", \"The May Fair, A Radisson Collection Hotel Radisson Hotel Group London, England Resort\", \"The May Fair, A Radisson Collection Hotel Radisson Hotel Group London, England\", \"The May Fair, A Radisson Collection Hotel Hilton Hotel\", \"The May Fair, A Radisson Collection Hotel Hilton Resort\", \"The May Fair, A Radisson Collection Hotel Hilton\", \"The May Fair, A Radisson Collection Hotel Hilton London, England Hotel\", \"The May Fair, A Radisson Collection Hotel Hilton London, England Resort\", \"The May Fair, A Radisson Collection Hotel Hilton London, England\", \"May Fair A Radisson Collection Hotel Radisson Hotel Group Hotel\", \"May Fair A Radisson Collection Hotel Radisson Hotel Group Resort\", \"May Fair A Radisson Collection Hotel Radisson Hotel Group\", \"May Fair A Radisson Collection Hotel Radisson Hotel Group London, England Hotel\", \"May Fair A Radisson Collection Hotel Radisson Hotel Group London, England Resort\", \"May Fair A Radisson Collection Hotel Radisson Hotel Group London, England\", \"May Fair A Radisson Collection Hotel Hilton Hotel\", \"May Fair A Radisson Collection Hotel Hilton Resort\", \"May Fair A Radisson Collection Hotel Hilton\", \"May Fair A Radisson Collection Hotel Hilton London, England Hotel\", \"May Fair A Radisson Collection Hotel Hilton London, England Resort\", \"May Fair A Radisson Collection Hotel Hilton London, England\", \"The May Fair, A Radisson Collection Hotel Hotel\", \"The May Fair, A Radisson Collection Hotel Resort\", \"The May Fair, A Radisson Collection Hotel\", \"The May Fair, A Radisson Collection Hotel London, England Hotel\", \"The May Fair, A Radisson Collection Hotel London, England Resort\", \"The May Fair, A Radisson Collection Hotel London, England\"], \"v\": 3}": {
+    "lat": 51.50822180000001,
+    "lon": -0.1442488,
+    "formatted_address": "Stratton St, London W1J 8LT, UK",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJoTCUACkFdkgRkl6kRfcE6h0",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Stratton St, London W1J 8LT, UK",
+      "geometry": {
+        "location": {
+          "lat": 51.50822180000001,
+          "lng": -0.1442488
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 51.50946623029151,
+            "lng": -0.142636969708498
+          },
+          "southwest": {
+            "lat": 51.50676826970851,
+            "lng": -0.145334930291502
+          }
+        }
+      },
+      "name": "The May Fair Hotel, Mayfair, London",
+      "place_id": "ChIJoTCUACkFdkgRkl6kRfcE6h0",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.themayfairhotel.co.uk/"
     }
   }
 }
