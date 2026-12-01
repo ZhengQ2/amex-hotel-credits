@@ -26,7 +26,7 @@ import re
 import random
 import argparse
 from pathlib import Path
-from typing import Dict, Any, Optional, Tuple, List
+from typing import AbstractSet, Dict, Any, Optional, Set, Tuple, List
 from urllib.parse import urlparse, unquote
 
 import requests
@@ -42,6 +42,7 @@ from cache_utils import (
     is_lodging_type,
     is_strict_lodging_type,
     normalize_name,
+    sibling_district_word,
 )
 
 load_dotenv()
@@ -357,31 +358,38 @@ def choose_best_place(
             # the next, weaker query rather than accept a known-wrong place.
             return None
 
-        # In-country is not enough: Text Search for "Jumeirah Lake Como" in
-        # Torno ranks Hilton Lake Como, a different hotel in the city of Como,
-        # and the name check accepts it on "Lake Como" alone. Drop candidates
-        # in another town whose name shows they are a different hotel.
-        plausible = [
-            r for r in results
-            if not fresh_candidate_conflicts(
-                r.get("name", ""), r.get("formatted_address", ""), hotel_name, hotel_location
-            )
-        ]
-        if not plausible:
-            return None
-        results = plausible
+    # In-country is not enough: Text Search for "Jumeirah Lake Como" in Torno
+    # ranks Hilton Lake Como, a different hotel in the city of Como, and the
+    # name check accepts it on "Lake Como" alone. Even in the hotel's own town,
+    # "Signia Hilton Naples Grande Beach Resort" returns Hilton Naples first.
+    # Drop candidates whose name shows they are a different hotel. Rows with no
+    # location (Hilton) still get the checks that do not need a town.
+    plausible = [
+        r for r in results
+        if not fresh_candidate_conflicts(
+            r.get("name", ""), r.get("formatted_address", ""), hotel_name, hotel_location
+        )
+    ]
+    if not plausible:
+        return None
+    results = plausible
 
-    # Rank: (acceptable type, name compatibility, strict lodging, brand hit, rating, reviews)
+    # Rank: (acceptable type, name compatibility, strict lodging, exact name,
+    # brand hit, rating, reviews). An exact name outranks a busier sibling that
+    # also passes the name check: "Four Seasons Hotel San Francisco" over
+    # "Four Seasons Hotel San Francisco at Embarcadero", or a new hotel with no
+    # rating yet over an older neighbour.
     ranked = []
     for r in results:
         t = r.get("types", [])
         acceptable = 1 if _is_lodging_type(t) else 0
         strict_lodging = 1 if _is_strict_lodging_type(t) else 0
+        exact_name = 1 if _name_similarity(r.get("name", ""), hotel_name) == 1.0 else 0
         brand_hit = 1 if _brand_in_name(r.get("name"), brand) else 0
         rating = 1 if r.get("rating") is not None else 0
         ur = int(r.get("user_ratings_total") or 0)
         name_hit = 1 if _is_name_compatible(r.get("name", ""), hotel_name) else 0
-        score = (acceptable, name_hit, strict_lodging, brand_hit, rating, ur)
+        score = (acceptable, name_hit, strict_lodging, exact_name, brand_hit, rating, ur)
         ranked.append((score, r))
     ranked.sort(key=lambda x: x[0], reverse=True)
     best = ranked[0][1]
@@ -452,19 +460,30 @@ _location_compatible = address_location_compatible
 # Orchestration
 # -----------------------
 
-def _fallback_identity_ok(geo: Dict[str, Any], query: str, hotel_name: str, hotel_location: str) -> bool:
+def _fallback_identity_ok(
+    geo: Dict[str, Any],
+    query: str,
+    hotel_name: str,
+    hotel_location: str,
+    rejected: AbstractSet[str] = frozenset(),
+) -> bool:
     """Whether a Geocoding fallback result can be trusted to be this hotel.
 
     Geocoding results carry no place name (none of the committed fallback
-    entries has one), so the name checks have only the query to test. In the
-    hotel's own town that is accepted, as before. Out of town it would let
-    through the very hotel the Text Search guard just rejected (Hilton Lake
-    Como for Jumeirah Lake Como in Torno), so look the place up to learn its
-    name and test that, rejecting the result when no name comes back.
+    entries has one), so the name checks have only the query to test. A place
+    the guard already rejected in this lookup (`rejected`) is refused outright.
+    Otherwise, in the hotel's own town the query is trusted, as before, unless
+    the guard rejected something: then another hotel in town answers to the
+    query (Hilton Naples for Signia Hilton Naples Grande Beach Resort). That
+    case, and any result out of town (Hilton Lake Como for Jumeirah Lake Como
+    in Torno), is looked up to learn its name and tested, and rejected when no
+    name comes back.
     """
+    if geo.get("place_id") in rejected:
+        return False
     address = geo.get("formatted_address", "")
     name = (geo.get("raw") or {}).get("name", "")
-    if not name and not address_in_hotel_town(address, hotel_location):
+    if not name and (rejected or not address_in_hotel_town(address, hotel_location)):
         details = places_details(geo["place_id"], API_KEY) if geo.get("place_id") else None
         name = (details or {}).get("name", "")
         if not name:
@@ -512,22 +531,42 @@ def geocode_places_first(
             key=lambda q: 0 if loc_needle and loc_needle in q.lower() else 1,
         )
 
+    # A match whose name is the hotel's plus a word from its own street or
+    # district may be a sibling ("InterContinental Bangkok Sukhumvit" for
+    # "InterContinental Bangkok") or the hotel itself ("Le Germain Hotel
+    # Toronto Mercer"). Hold it and try the remaining queries: only a place
+    # with the hotel's exact name replaces it, and if none turns up it is used.
+    held: Optional[Tuple[Dict[str, Any], str]] = None
+    # Places the guard rejected in this lookup, so the Geocoding fallback cannot
+    # bring one back under a nameless result.
+    rejected: Set[str] = set()
+
     for q in queries:
         try:
             ts = places_text_search(q, API_KEY)
-            cand = choose_best_place(ts.get("results", []), brand, hotel_name, hotel_location)
+            results = ts.get("results", [])
+            rejected.update(
+                r["place_id"] for r in results
+                if r.get("place_id") and fresh_candidate_conflicts(
+                    r.get("name", ""), r.get("formatted_address", ""), hotel_name, hotel_location,
+                )
+            )
+            cand = choose_best_place(results, brand, hotel_name, hotel_location)
+            if cand and held and (
+                cand.get("place_id") == held[0]["place_id"]
+                or _name_similarity(cand.get("name", ""), hotel_name) < 1.0
+            ):
+                cand = None
             if cand:
                 det = places_details(cand["place_id"], API_KEY)
-                if (
-                    det
-                    and acceptable_from_details(det)
-                    and not fresh_candidate_conflicts(
-                        det.get("name", ""), det.get("formatted_address", ""),
-                        hotel_name, hotel_location,
-                    )
+                if det and fresh_candidate_conflicts(
+                    det.get("name", ""), det.get("formatted_address", ""),
+                    hotel_name, hotel_location,
                 ):
+                    rejected.add(cand["place_id"])
+                elif det and acceptable_from_details(det):
                     loc = det["geometry"]["location"]
-                    return {
+                    found = {
                         "lat": float(loc["lat"]),
                         "lon": float(loc["lng"]),
                         "formatted_address": det.get("formatted_address"),
@@ -538,6 +577,15 @@ def geocode_places_first(
                         "partial_match": False,
                         "raw": det,
                     }, f"PLACES:{q}"
+                    if held or not sibling_district_word(
+                        det.get("name", ""), det.get("formatted_address", ""),
+                        hotel_name, hotel_location,
+                    ):
+                        return found
+                    held = found
+            if held:
+                # A Geocoding result has no name to beat the held place with.
+                continue
             # limited fallback to classic geocoder for this query
             geo = geocode_google(q + " Hotel", API_KEY, REGION_BIAS)
             if (
@@ -545,7 +593,7 @@ def geocode_places_first(
                 and geo.get("confidence", "").upper() == "ROOFTOP"
                 and _is_lodging_type(geo.get("types", []))
                 and _location_compatible(geo.get("formatted_address", ""), hotel_location)
-                and _fallback_identity_ok(geo, q, hotel_name, hotel_location)
+                and _fallback_identity_ok(geo, q, hotel_name, hotel_location, rejected)
             ):
                 return geo, f"GEOCODE:{q}"
             last = f"WEAK_OR_EMPTY:{q}"
@@ -559,6 +607,8 @@ def geocode_places_first(
         finally:
             if base_delay > 0:
                 time.sleep(base_delay + random.uniform(0, base_delay * 0.25))
+    if held:
+        return held
     # A query that could not run might have been the one to find the hotel, so
     # any such failure outranks the empty results of the others. Every query
     # being rejected points at the API rather than at this hotel.
