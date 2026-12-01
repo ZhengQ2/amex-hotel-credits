@@ -294,7 +294,8 @@ class GeocodingFallbackIdentityTests(unittest.TestCase):
             "Jumeirah Lake Como", "Torno, Italy",
         )
         self.assertIsNone(result)
-        places_details.assert_called_once_with("pid_hilton", "test-key")
+        # Text Search already rejected this place, so no lookup is needed.
+        places_details.assert_not_called()
 
     def test_rejects_an_out_of_town_result_whose_name_cannot_be_found(self):
         result, _, _ = self._lookup(
@@ -313,6 +314,37 @@ class GeocodingFallbackIdentityTests(unittest.TestCase):
         self.assertIsNotNone(result)
         self.assertTrue(status.startswith("GEOCODE:"))
         places_details.assert_called_once()
+
+    def _naples(self, geocoded, details):
+        place = ChooseBestPlaceTownTests._place
+        text_results = [place(name, address, f"pid_{i}", 3000 - i) for i, (name, address) in enumerate(NAPLES_RESULTS)]
+        return self._lookup(text_results, geocoded, details, *NAPLES_GRANDE)
+
+    def test_rejects_an_in_town_result_the_text_search_guard_rejected(self):
+        # Every Text Search result is another Naples hotel; the first is Hilton Naples.
+        result, _, places_details = self._naples(
+            self._geocode(NAPLES_RESULTS[0][1], "pid_0"),
+            lambda place_id, key: self.fail("no Place Details call expected for a rejected place"),
+        )
+        self.assertIsNone(result)
+        places_details.assert_not_called()
+
+    def test_names_an_in_town_result_once_another_hotel_was_rejected(self):
+        result, _, places_details = self._naples(
+            self._geocode(NAPLES_RESULTS[0][1], "pid_building"),
+            lambda place_id, key: {"name": NAPLES_RESULTS[0][0], "place_id": place_id},
+        )
+        self.assertIsNone(result)
+        places_details.assert_called_once_with("pid_building", "test-key")
+
+    def test_accepts_an_in_town_result_named_for_the_hotel_after_a_rejection(self):
+        result, status, places_details = self._naples(
+            self._geocode("475 Seagate Dr, Naples, FL 34103, USA", "pid_naples_grande"),
+            lambda place_id, key: {"name": "Signia by Hilton Naples Grande Beach Resort", "place_id": place_id},
+        )
+        self.assertIsNotNone(result)
+        self.assertTrue(status.startswith("GEOCODE:"))
+        places_details.assert_called_once_with("pid_naples_grande", "test-key")
 
     def test_in_town_result_needs_no_extra_lookup(self):
         result, status, places_details = self._lookup(

@@ -26,7 +26,7 @@ import re
 import random
 import argparse
 from pathlib import Path
-from typing import Dict, Any, Optional, Tuple, List
+from typing import AbstractSet, Dict, Any, Optional, Set, Tuple, List
 from urllib.parse import urlparse, unquote
 
 import requests
@@ -460,19 +460,30 @@ _location_compatible = address_location_compatible
 # Orchestration
 # -----------------------
 
-def _fallback_identity_ok(geo: Dict[str, Any], query: str, hotel_name: str, hotel_location: str) -> bool:
+def _fallback_identity_ok(
+    geo: Dict[str, Any],
+    query: str,
+    hotel_name: str,
+    hotel_location: str,
+    rejected: AbstractSet[str] = frozenset(),
+) -> bool:
     """Whether a Geocoding fallback result can be trusted to be this hotel.
 
     Geocoding results carry no place name (none of the committed fallback
-    entries has one), so the name checks have only the query to test. In the
-    hotel's own town that is accepted, as before. Out of town it would let
-    through the very hotel the Text Search guard just rejected (Hilton Lake
-    Como for Jumeirah Lake Como in Torno), so look the place up to learn its
-    name and test that, rejecting the result when no name comes back.
+    entries has one), so the name checks have only the query to test. A place
+    the guard already rejected in this lookup (`rejected`) is refused outright.
+    Otherwise, in the hotel's own town the query is trusted, as before, unless
+    the guard rejected something: then another hotel in town answers to the
+    query (Hilton Naples for Signia Hilton Naples Grande Beach Resort). That
+    case, and any result out of town (Hilton Lake Como for Jumeirah Lake Como
+    in Torno), is looked up to learn its name and tested, and rejected when no
+    name comes back.
     """
+    if geo.get("place_id") in rejected:
+        return False
     address = geo.get("formatted_address", "")
     name = (geo.get("raw") or {}).get("name", "")
-    if not name and not address_in_hotel_town(address, hotel_location):
+    if not name and (rejected or not address_in_hotel_town(address, hotel_location)):
         details = places_details(geo["place_id"], API_KEY) if geo.get("place_id") else None
         name = (details or {}).get("name", "")
         if not name:
@@ -526,11 +537,21 @@ def geocode_places_first(
     # Toronto Mercer"). Hold it and try the remaining queries: only a place
     # with the hotel's exact name replaces it, and if none turns up it is used.
     held: Optional[Tuple[Dict[str, Any], str]] = None
+    # Places the guard rejected in this lookup, so the Geocoding fallback cannot
+    # bring one back under a nameless result.
+    rejected: Set[str] = set()
 
     for q in queries:
         try:
             ts = places_text_search(q, API_KEY)
-            cand = choose_best_place(ts.get("results", []), brand, hotel_name, hotel_location)
+            results = ts.get("results", [])
+            rejected.update(
+                r["place_id"] for r in results
+                if r.get("place_id") and fresh_candidate_conflicts(
+                    r.get("name", ""), r.get("formatted_address", ""), hotel_name, hotel_location,
+                )
+            )
+            cand = choose_best_place(results, brand, hotel_name, hotel_location)
             if cand and held and (
                 cand.get("place_id") == held[0]["place_id"]
                 or _name_similarity(cand.get("name", ""), hotel_name) < 1.0
@@ -538,14 +559,12 @@ def geocode_places_first(
                 cand = None
             if cand:
                 det = places_details(cand["place_id"], API_KEY)
-                if (
-                    det
-                    and acceptable_from_details(det)
-                    and not fresh_candidate_conflicts(
-                        det.get("name", ""), det.get("formatted_address", ""),
-                        hotel_name, hotel_location,
-                    )
+                if det and fresh_candidate_conflicts(
+                    det.get("name", ""), det.get("formatted_address", ""),
+                    hotel_name, hotel_location,
                 ):
+                    rejected.add(cand["place_id"])
+                elif det and acceptable_from_details(det):
                     loc = det["geometry"]["location"]
                     found = {
                         "lat": float(loc["lat"]),
@@ -574,7 +593,7 @@ def geocode_places_first(
                 and geo.get("confidence", "").upper() == "ROOFTOP"
                 and _is_lodging_type(geo.get("types", []))
                 and _location_compatible(geo.get("formatted_address", ""), hotel_location)
-                and _fallback_identity_ok(geo, q, hotel_name, hotel_location)
+                and _fallback_identity_ok(geo, q, hotel_name, hotel_location, rejected)
             ):
                 return geo, f"GEOCODE:{q}"
             last = f"WEAK_OR_EMPTY:{q}"
