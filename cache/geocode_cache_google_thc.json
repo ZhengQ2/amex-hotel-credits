@@ -79166,45 +79166,57 @@
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"OMEON Mykonos\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"OMEON Mykonos Hotel\", \"OMEON Mykonos Resort\", \"OMEON Mykonos\", \"OMEON Mykonos Mykonos, Greece Hotel\", \"OMEON Mykonos Mykonos, Greece Resort\", \"OMEON Mykonos Mykonos, Greece\", \"Omeon Mykonos Hotel\", \"Omeon Mykonos Resort\", \"Omeon Mykonos\", \"Omeon Mykonos Mykonos, Greece Hotel\", \"Omeon Mykonos Mykonos, Greece Resort\", \"Omeon Mykonos Mykonos, Greece\"], \"v\": 3}": {
-    "lat": 37.4226646,
-    "lon": 25.3937053,
-    "formatted_address": "Elia Beach, Mikonos 846 00, Greece",
+    "lat": 37.4704785,
+    "lon": 25.3130864,
+    "formatted_address": "Agios Stefanos 846 00, Greece",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJDaLufSa5ohQRA1_ukyII574",
+    "place_id": "ChIJqYlee8W_ohQR5gDdyhn9GBY",
     "types": [
+      "bar",
       "establishment",
+      "food",
+      "gym",
+      "health",
       "lodging",
-      "point_of_interest"
+      "point_of_interest",
+      "restaurant",
+      "spa"
     ],
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "Elia Beach, Mikonos 846 00, Greece",
+      "formatted_address": "Agios Stefanos 846 00, Greece",
       "geometry": {
         "location": {
-          "lat": 37.4226646,
-          "lng": 25.3937053
+          "lat": 37.4704785,
+          "lng": 25.3130864
         },
         "viewport": {
           "northeast": {
-            "lat": 37.4239832802915,
-            "lng": 25.3950891802915
+            "lat": 37.47178303029149,
+            "lng": 25.31438708029151
           },
           "southwest": {
-            "lat": 37.4212853197085,
-            "lng": 25.3923912197085
+            "lat": 37.4690850697085,
+            "lng": 25.3116891197085
           }
         }
       },
-      "name": "Royal Myconian - Leading Hotels of the World",
-      "place_id": "ChIJDaLufSa5ohQRA1_ukyII574",
+      "name": "Omeon Mykonos",
+      "place_id": "ChIJqYlee8W_ohQR5gDdyhn9GBY",
       "types": [
+        "bar",
         "establishment",
+        "food",
+        "gym",
+        "health",
         "lodging",
-        "point_of_interest"
+        "point_of_interest",
+        "restaurant",
+        "spa"
       ],
-      "website": "http://www.royalmyconian.gr/"
+      "website": "https://omeonmykonos.com/"
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Wyndham Sun Moon Lake\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Wyndham Sun Moon Lake Hotel\", \"Wyndham Sun Moon Lake Resort\", \"Wyndham Sun Moon Lake\", \"Wyndham Sun Moon Lake Nantou, Taiwan Hotel\", \"Wyndham Sun Moon Lake Nantou, Taiwan Resort\", \"Wyndham Sun Moon Lake Nantou, Taiwan\"], \"v\": 3}": {

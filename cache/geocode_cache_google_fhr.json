@@ -175235,12 +175235,12 @@
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Upper House Shanghai\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Upper House Shanghai The Set Hotel\", \"Upper House Shanghai The Set Resort\", \"Upper House Shanghai The Set\", \"Upper House Shanghai The Set Shanghai, China Hotel\", \"Upper House Shanghai The Set Shanghai, China Resort\", \"Upper House Shanghai The Set Shanghai, China\", \"Upper House Shanghai Hilton Hotel\", \"Upper House Shanghai Hilton Resort\", \"Upper House Shanghai Hilton\", \"Upper House Shanghai Hilton Shanghai, China Hotel\", \"Upper House Shanghai Hilton Shanghai, China Resort\", \"Upper House Shanghai Hilton Shanghai, China\", \"Upper House Shanghai Hotel\", \"Upper House Shanghai Resort\", \"Upper House Shanghai\", \"Upper House Shanghai Shanghai, China Hotel\", \"Upper House Shanghai Shanghai, China Resort\", \"Upper House Shanghai Shanghai, China\"], \"v\": 3}": {
-    "lat": 31.219096,
-    "lon": 121.469847,
-    "formatted_address": "99 Yan Dang Lu, Huang Pu Qu, Shang Hai Shi, China, 200025",
+    "lat": 31.2303876,
+    "lon": 121.4627322,
+    "formatted_address": "China, Shang Hai Shi, Jing An Qu, No. 366 Shi Men Yi Road6FJ7+535 邮政编码: 200041",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJ8T06FXNwsjURbD86e6ukekI",
+    "place_id": "ChIJc04BZUlwsjURbjVHMGtIdQs",
     "types": [
       "establishment",
       "lodging",
@@ -175249,30 +175249,31 @@
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "99 Yan Dang Lu, Huang Pu Qu, Shang Hai Shi, China, 200025",
+      "formatted_address": "China, Shang Hai Shi, Jing An Qu, No. 366 Shi Men Yi Road6FJ7+535 邮政编码: 200041",
       "geometry": {
         "location": {
-          "lat": 31.219096,
-          "lng": 121.469847
+          "lat": 31.2303876,
+          "lng": 121.4627322
         },
         "viewport": {
           "northeast": {
-            "lat": 31.2204550302915,
-            "lng": 121.4711244302915
+            "lat": 31.2317717802915,
+            "lng": 121.4641044302915
           },
           "southwest": {
-            "lat": 31.2177570697085,
-            "lng": 121.4684264697085
+            "lat": 31.2290738197085,
+            "lng": 121.4614064697085
           }
         }
       },
-      "name": "Shanghai Pudi Boutique Hotel",
-      "place_id": "ChIJ8T06FXNwsjURbD86e6ukekI",
+      "name": "Upper House Shanghai",
+      "place_id": "ChIJc04BZUlwsjURbjVHMGtIdQs",
       "types": [
         "establishment",
         "lodging",
         "point_of_interest"
-      ]
+      ],
+      "website": "https://www.upperhouse.com/en/shanghai/"
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Maison Metier by Hyatt\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Maison Metier by Hyatt The Unbound Collection Hotel\", \"Maison Metier by Hyatt The Unbound Collection Resort\", \"Maison Metier by Hyatt The Unbound Collection\", \"Maison Metier by Hyatt The Unbound Collection New Orleans, Louisiana US Hotel\", \"Maison Metier by Hyatt The Unbound Collection New Orleans, Louisiana US Resort\", \"Maison Metier by Hyatt The Unbound Collection New Orleans, Louisiana US\", \"Maison Metier by Hyatt Hilton Hotel\", \"Maison Metier by Hyatt Hilton Resort\", \"Maison Metier by Hyatt Hilton\", \"Maison Metier by Hyatt Hilton New Orleans, Louisiana US Hotel\", \"Maison Metier by Hyatt Hilton New Orleans, Louisiana US Resort\", \"Maison Metier by Hyatt Hilton New Orleans, Louisiana US\", \"Maison Metier Hyatt The Unbound Collection Hotel\", \"Maison Metier Hyatt The Unbound Collection Resort\", \"Maison Metier Hyatt The Unbound Collection\", \"Maison Metier Hyatt The Unbound Collection New Orleans, Louisiana US Hotel\", \"Maison Metier Hyatt The Unbound Collection New Orleans, Louisiana US Resort\", \"Maison Metier Hyatt The Unbound Collection New Orleans, Louisiana US\", \"Maison Metier Hyatt Hilton Hotel\", \"Maison Metier Hyatt Hilton Resort\", \"Maison Metier Hyatt Hilton\", \"Maison Metier Hyatt Hilton New Orleans, Louisiana US Hotel\", \"Maison Metier Hyatt Hilton New Orleans, Louisiana US Resort\", \"Maison Metier Hyatt Hilton New Orleans, Louisiana US\", \"Maison Metier by Hyatt Hotel\", \"Maison Metier by Hyatt Resort\", \"Maison Metier by Hyatt\", \"Maison Metier by Hyatt New Orleans, Louisiana US Hotel\", \"Maison Metier by Hyatt New Orleans, Louisiana US Resort\", \"Maison Metier by Hyatt New Orleans, Louisiana US\"], \"v\": 3}": {
