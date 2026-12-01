@@ -79166,45 +79166,57 @@
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"OMEON Mykonos\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"OMEON Mykonos Hotel\", \"OMEON Mykonos Resort\", \"OMEON Mykonos\", \"OMEON Mykonos Mykonos, Greece Hotel\", \"OMEON Mykonos Mykonos, Greece Resort\", \"OMEON Mykonos Mykonos, Greece\", \"Omeon Mykonos Hotel\", \"Omeon Mykonos Resort\", \"Omeon Mykonos\", \"Omeon Mykonos Mykonos, Greece Hotel\", \"Omeon Mykonos Mykonos, Greece Resort\", \"Omeon Mykonos Mykonos, Greece\"], \"v\": 3}": {
-    "lat": 37.4226646,
-    "lon": 25.3937053,
-    "formatted_address": "Elia Beach, Mikonos 846 00, Greece",
+    "lat": 37.4704785,
+    "lon": 25.3130864,
+    "formatted_address": "Agios Stefanos 846 00, Greece",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJDaLufSa5ohQRA1_ukyII574",
+    "place_id": "ChIJqYlee8W_ohQR5gDdyhn9GBY",
     "types": [
+      "bar",
       "establishment",
+      "food",
+      "gym",
+      "health",
       "lodging",
-      "point_of_interest"
+      "point_of_interest",
+      "restaurant",
+      "spa"
     ],
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "Elia Beach, Mikonos 846 00, Greece",
+      "formatted_address": "Agios Stefanos 846 00, Greece",
       "geometry": {
         "location": {
-          "lat": 37.4226646,
-          "lng": 25.3937053
+          "lat": 37.4704785,
+          "lng": 25.3130864
         },
         "viewport": {
           "northeast": {
-            "lat": 37.4239832802915,
-            "lng": 25.3950891802915
+            "lat": 37.47178303029149,
+            "lng": 25.31438708029151
           },
           "southwest": {
-            "lat": 37.4212853197085,
-            "lng": 25.3923912197085
+            "lat": 37.4690850697085,
+            "lng": 25.3116891197085
           }
         }
       },
-      "name": "Royal Myconian - Leading Hotels of the World",
-      "place_id": "ChIJDaLufSa5ohQRA1_ukyII574",
+      "name": "Omeon Mykonos",
+      "place_id": "ChIJqYlee8W_ohQR5gDdyhn9GBY",
       "types": [
+        "bar",
         "establishment",
+        "food",
+        "gym",
+        "health",
         "lodging",
-        "point_of_interest"
+        "point_of_interest",
+        "restaurant",
+        "spa"
       ],
-      "website": "http://www.royalmyconian.gr/"
+      "website": "https://omeonmykonos.com/"
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Wyndham Sun Moon Lake\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Wyndham Sun Moon Lake Hotel\", \"Wyndham Sun Moon Lake Resort\", \"Wyndham Sun Moon Lake\", \"Wyndham Sun Moon Lake Nantou, Taiwan Hotel\", \"Wyndham Sun Moon Lake Nantou, Taiwan Resort\", \"Wyndham Sun Moon Lake Nantou, Taiwan\"], \"v\": 3}": {
@@ -86792,45 +86804,51 @@
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Mountain Shadows Resort Scottsdale\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Mountain Shadows Resort Scottsdale Benchmark Resorts and Hotels Hotel\", \"Mountain Shadows Resort Scottsdale Benchmark Resorts and Hotels Resort\", \"Mountain Shadows Resort Scottsdale Benchmark Resorts and Hotels\", \"Mountain Shadows Resort Scottsdale Benchmark Resorts and Hotels Paradise Valley, Arizona US Hotel\", \"Mountain Shadows Resort Scottsdale Benchmark Resorts and Hotels Paradise Valley, Arizona US Resort\", \"Mountain Shadows Resort Scottsdale Benchmark Resorts and Hotels Paradise Valley, Arizona US\", \"Mountain Shadows Resort Scottsdale Hilton Hotel\", \"Mountain Shadows Resort Scottsdale Hilton Resort\", \"Mountain Shadows Resort Scottsdale Hilton\", \"Mountain Shadows Resort Scottsdale Hilton Paradise Valley, Arizona US Hotel\", \"Mountain Shadows Resort Scottsdale Hilton Paradise Valley, Arizona US Resort\", \"Mountain Shadows Resort Scottsdale Hilton Paradise Valley, Arizona US\", \"Mountain Shadows Resort Scottsdale Hotel\", \"Mountain Shadows Resort Scottsdale Resort\", \"Mountain Shadows Resort Scottsdale\", \"Mountain Shadows Resort Scottsdale Paradise Valley, Arizona US Hotel\", \"Mountain Shadows Resort Scottsdale Paradise Valley, Arizona US Resort\", \"Mountain Shadows Resort Scottsdale Paradise Valley, Arizona US\"], \"v\": 3}": {
-    "lat": 33.647456,
-    "lon": -111.9117074,
-    "formatted_address": "7887 E Princess Blvd, Scottsdale, AZ 85255, USA",
+    "lat": 33.5305784,
+    "lon": -111.9638173,
+    "formatted_address": "5445 E Lincoln Dr, Paradise Valley, AZ 85253, USA",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJ9SzgyIN2K4cRTQ1AaTT-a3k",
+    "place_id": "ChIJO_3Uw6IMK4cROrZu4ffUOR0",
     "types": [
+      "bar",
       "establishment",
+      "food",
       "lodging",
-      "point_of_interest"
+      "point_of_interest",
+      "restaurant"
     ],
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "7887 E Princess Blvd, Scottsdale, AZ 85255, USA",
+      "formatted_address": "5445 E Lincoln Dr, Paradise Valley, AZ 85253, USA",
       "geometry": {
         "location": {
-          "lat": 33.647456,
-          "lng": -111.9117074
+          "lat": 33.5305784,
+          "lng": -111.9638173
         },
         "viewport": {
           "northeast": {
-            "lat": 33.6490005802915,
-            "lng": -111.9107102197085
+            "lat": 33.5319373802915,
+            "lng": -111.9624290697085
           },
           "southwest": {
-            "lat": 33.6463026197085,
-            "lng": -111.9134081802915
+            "lat": 33.5292394197085,
+            "lng": -111.9651270302915
           }
         }
       },
-      "name": "Hilton Vacation Club Scottsdale Villa Mirage",
-      "place_id": "ChIJ9SzgyIN2K4cRTQ1AaTT-a3k",
+      "name": "Mountain Shadows Resort Scottsdale",
+      "place_id": "ChIJO_3Uw6IMK4cROrZu4ffUOR0",
       "types": [
+        "bar",
         "establishment",
+        "food",
         "lodging",
-        "point_of_interest"
+        "point_of_interest",
+        "restaurant"
       ],
-      "website": "https://www.hilton.com/en/hotels/phxmrgv-hilton-vacation-club-scottsdale-villa-mirage/?SEO_id=GMB-AMER-HH-PHXMRGV&y_source=1_MjkyMzgyMjAtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+      "website": "https://mountainshadows.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp_listing"
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Cambridge Beaches Resort & Spa\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Cambridge Beaches Resort & Spa Benchmark Resorts and Hotels Hotel\", \"Cambridge Beaches Resort & Spa Benchmark Resorts and Hotels Resort\", \"Cambridge Beaches Resort & Spa Benchmark Resorts and Hotels\", \"Cambridge Beaches Resort & Spa Benchmark Resorts and Hotels Sandys, Bermuda Hotel\", \"Cambridge Beaches Resort & Spa Benchmark Resorts and Hotels Sandys, Bermuda Resort\", \"Cambridge Beaches Resort & Spa Benchmark Resorts and Hotels Sandys, Bermuda\", \"Cambridge Beaches Resort & Spa Hilton Hotel\", \"Cambridge Beaches Resort & Spa Hilton Resort\", \"Cambridge Beaches Resort & Spa Hilton\", \"Cambridge Beaches Resort & Spa Hilton Sandys, Bermuda Hotel\", \"Cambridge Beaches Resort & Spa Hilton Sandys, Bermuda Resort\", \"Cambridge Beaches Resort & Spa Hilton Sandys, Bermuda\", \"Cambridge Beaches Resort Spa Benchmark Resorts and Hotels Hotel\", \"Cambridge Beaches Resort Spa Benchmark Resorts and Hotels Resort\", \"Cambridge Beaches Resort Spa Benchmark Resorts and Hotels\", \"Cambridge Beaches Resort Spa Benchmark Resorts and Hotels Sandys, Bermuda Hotel\", \"Cambridge Beaches Resort Spa Benchmark Resorts and Hotels Sandys, Bermuda Resort\", \"Cambridge Beaches Resort Spa Benchmark Resorts and Hotels Sandys, Bermuda\", \"Cambridge Beaches Resort Spa Hilton Hotel\", \"Cambridge Beaches Resort Spa Hilton Resort\", \"Cambridge Beaches Resort Spa Hilton\", \"Cambridge Beaches Resort Spa Hilton Sandys, Bermuda Hotel\", \"Cambridge Beaches Resort Spa Hilton Sandys, Bermuda Resort\", \"Cambridge Beaches Resort Spa Hilton Sandys, Bermuda\", \"Cambridge Beaches Resort & Spa Hotel\", \"Cambridge Beaches Resort & Spa Resort\", \"Cambridge Beaches Resort & Spa\", \"Cambridge Beaches Resort & Spa Sandys, Bermuda Hotel\", \"Cambridge Beaches Resort & Spa Sandys, Bermuda Resort\", \"Cambridge Beaches Resort & Spa Sandys, Bermuda\"], \"v\": 3}": {
@@ -108547,47 +108565,51 @@
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"W Las Vegas\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"W Las Vegas MGM Resorts International Hotel\", \"W Las Vegas MGM Resorts International Resort\", \"W Las Vegas MGM Resorts International\", \"W Las Vegas MGM Resorts International Las Vegas, Nevada US Hotel\", \"W Las Vegas MGM Resorts International Las Vegas, Nevada US Resort\", \"W Las Vegas MGM Resorts International Las Vegas, Nevada US\", \"W Las Vegas Hilton Hotel\", \"W Las Vegas Hilton Resort\", \"W Las Vegas Hilton\", \"W Las Vegas Hilton Las Vegas, Nevada US Hotel\", \"W Las Vegas Hilton Las Vegas, Nevada US Resort\", \"W Las Vegas Hilton Las Vegas, Nevada US\", \"W Las Vegas Hotel\", \"W Las Vegas Resort\", \"W Las Vegas\", \"W Las Vegas Las Vegas, Nevada US Hotel\", \"W Las Vegas Las Vegas, Nevada US Resort\", \"W Las Vegas Las Vegas, Nevada US\"], \"v\": 3}": {
-    "lat": 36.1036224,
-    "lon": -115.1675744,
-    "formatted_address": "3799 S Las Vegas Blvd, Las Vegas, NV 89109, USA",
+    "lat": 36.0928543,
+    "lon": -115.1776519,
+    "formatted_address": "3940 S Las Vegas Blvd W, Las Vegas, NV 89119, USA",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJJQ6Ck8zFyIARfxB2vQVF2Z0",
+    "place_id": "ChIJ18Y7ZM_FyIARVLjHndpGo_Y",
     "types": [
+      "bar",
       "casino",
       "establishment",
       "lodging",
+      "night_club",
       "point_of_interest"
     ],
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "3799 S Las Vegas Blvd, Las Vegas, NV 89109, USA",
+      "formatted_address": "3940 S Las Vegas Blvd W, Las Vegas, NV 89119, USA",
       "geometry": {
         "location": {
-          "lat": 36.1036224,
-          "lng": -115.1675744
+          "lat": 36.0928543,
+          "lng": -115.1776519
         },
         "viewport": {
           "northeast": {
-            "lat": 36.10374728029149,
-            "lng": -115.1639587
+            "lat": 36.09407743029149,
+            "lng": -115.1764552697085
           },
           "southwest": {
-            "lat": 36.1010493197085,
-            "lng": -115.1724987
+            "lat": 36.0913794697085,
+            "lng": -115.1791532302915
           }
         }
       },
-      "name": "MGM Grand",
-      "place_id": "ChIJJQ6Ck8zFyIARfxB2vQVF2Z0",
+      "name": "W Las Vegas",
+      "place_id": "ChIJ18Y7ZM_FyIARVLjHndpGo_Y",
       "types": [
+        "bar",
         "casino",
         "establishment",
         "lodging",
+        "night_club",
         "point_of_interest"
       ],
-      "website": "https://mgmgrand.mgmresorts.com/en.html"
+      "website": "https://wlasvegas.mgmresorts.com/en.html"
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Mondrian Cannes\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Mondrian Cannes Mondrian Hotel\", \"Mondrian Cannes Mondrian Resort\", \"Mondrian Cannes Mondrian\", \"Mondrian Cannes Mondrian Cannes, France Hotel\", \"Mondrian Cannes Mondrian Cannes, France Resort\", \"Mondrian Cannes Mondrian Cannes, France\", \"Mondrian Cannes Hilton Hotel\", \"Mondrian Cannes Hilton Resort\", \"Mondrian Cannes Hilton\", \"Mondrian Cannes Hilton Cannes, France Hotel\", \"Mondrian Cannes Hilton Cannes, France Resort\", \"Mondrian Cannes Hilton Cannes, France\", \"Mondrian Cannes Hotel\", \"Mondrian Cannes Resort\", \"Mondrian Cannes\", \"Mondrian Cannes Cannes, France Hotel\", \"Mondrian Cannes Cannes, France Resort\", \"Mondrian Cannes Cannes, France\"], \"v\": 3}": {
@@ -126314,12 +126336,12 @@
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"W Xian\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"W Xian W Hotels Hotel\", \"W Xian W Hotels Resort\", \"W Xian W Hotels\", \"W Xian W Hotels Xi'an, China Hotel\", \"W Xian W Hotels Xi'an, China Resort\", \"W Xian W Hotels Xi'an, China\", \"W Xian Hilton Hotel\", \"W Xian Hilton Resort\", \"W Xian Hilton\", \"W Xian Hilton Xi'an, China Hotel\", \"W Xian Hilton Xi'an, China Resort\", \"W Xian Hilton Xi'an, China\", \"W Xian Hotel\", \"W Xian Resort\", \"W Xian\", \"W Xian Xi'an, China Hotel\", \"W Xian Xi'an, China Resort\", \"W Xian Xi'an, China\"], \"v\": 3}": {
-    "lat": 34.216908,
-    "lon": 108.958405,
-    "formatted_address": "66 Ci En Road, 雁塔区西安市 SA, China, 710063",
+    "lat": 34.1971891,
+    "lon": 108.9892655,
+    "formatted_address": "333 Qujiang Chi East Road, 雁塔区 Xi'an, Shaanxi Province, China, 710061",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJ1ZGrol1wYzYRkh8SgRi1XvM",
+    "place_id": "ChIJ4XuydGV8YzYRe7_GUKoazRY",
     "types": [
       "establishment",
       "lodging",
@@ -126328,31 +126350,31 @@
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "66 Ci En Road, 雁塔区西安市 SA, China, 710063",
+      "formatted_address": "333 Qujiang Chi East Road, 雁塔区 Xi'an, Shaanxi Province, China, 710061",
       "geometry": {
         "location": {
-          "lat": 34.216908,
-          "lng": 108.958405
+          "lat": 34.1971891,
+          "lng": 108.9892655
         },
         "viewport": {
           "northeast": {
-            "lat": 34.2182564802915,
-            "lng": 108.9597351302915
+            "lat": 34.19853808029149,
+            "lng": 108.9906144802915
           },
           "southwest": {
-            "lat": 34.2155585197085,
-            "lng": 108.9570371697085
+            "lat": 34.19584011970849,
+            "lng": 108.9879165197085
           }
         }
       },
-      "name": "The Westin Xian",
-      "place_id": "ChIJ1ZGrol1wYzYRkh8SgRi1XvM",
+      "name": "W Xi'an",
+      "place_id": "ChIJ4XuydGV8YzYRe7_GUKoazRY",
       "types": [
         "establishment",
         "lodging",
         "point_of_interest"
       ],
-      "website": "https://www.marriott.com/hotels/travel/xiywi-the-westin-xian/"
+      "website": "https://www.marriott.com/hotels/travel/xiywh-w-xian/"
     }
   },
   "{\"brand\": \"THC\", \"hotel_name\": \"Les Roches Rouges\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Les Roches Rouges\"], \"v\": 3}": null,
@@ -128989,12 +129011,12 @@
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Hilton Key West Resort & Marina\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Hilton Key West Resort & Marina Hilton Hotels & Resorts Hotel\", \"Hilton Key West Resort & Marina Hilton Hotels & Resorts Resort\", \"Hilton Key West Resort & Marina Hilton Hotels & Resorts\", \"Hilton Key West Resort & Marina Hilton Hotels & Resorts Key West, Florida US Hotel\", \"Hilton Key West Resort & Marina Hilton Hotels & Resorts Key West, Florida US Resort\", \"Hilton Key West Resort & Marina Hilton Hotels & Resorts Key West, Florida US\", \"Hilton Key West Resort & Marina Hilton Hotel\", \"Hilton Key West Resort & Marina Hilton Resort\", \"Hilton Key West Resort & Marina Hilton\", \"Hilton Key West Resort & Marina Hilton Key West, Florida US Hotel\", \"Hilton Key West Resort & Marina Hilton Key West, Florida US Resort\", \"Hilton Key West Resort & Marina Hilton Key West, Florida US\", \"Hilton Key West Resort Marina Hilton Hotels & Resorts Hotel\", \"Hilton Key West Resort Marina Hilton Hotels & Resorts Resort\", \"Hilton Key West Resort Marina Hilton Hotels & Resorts\", \"Hilton Key West Resort Marina Hilton Hotels & Resorts Key West, Florida US Hotel\", \"Hilton Key West Resort Marina Hilton Hotels & Resorts Key West, Florida US Resort\", \"Hilton Key West Resort Marina Hilton Hotels & Resorts Key West, Florida US\", \"Hilton Key West Resort Marina Hilton Hotel\", \"Hilton Key West Resort Marina Hilton Resort\", \"Hilton Key West Resort Marina Hilton\", \"Hilton Key West Resort Marina Hilton Key West, Florida US Hotel\", \"Hilton Key West Resort Marina Hilton Key West, Florida US Resort\", \"Hilton Key West Resort Marina Hilton Key West, Florida US\", \"Hilton Key West Resort & Marina Hotel\", \"Hilton Key West Resort & Marina Resort\", \"Hilton Key West Resort & Marina\", \"Hilton Key West Resort & Marina Key West, Florida US Hotel\", \"Hilton Key West Resort & Marina Key West, Florida US Resort\", \"Hilton Key West Resort & Marina Key West, Florida US\"], \"v\": 3}": {
-    "lat": 24.5477352,
-    "lon": -81.7901279,
-    "formatted_address": "1500 Reynolds St, Key West, FL 33040, USA",
+    "lat": 24.5634933,
+    "lon": -81.7289632,
+    "formatted_address": "5950 Peninsular Ave, Key West, FL 33040, USA",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJOffyTNm30YgRJQ5EnobQkVE",
+    "place_id": "ChIJ__8vMkOx0YgRFOuziNoX2V8",
     "types": [
       "establishment",
       "lodging",
@@ -129003,31 +129025,31 @@
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "1500 Reynolds St, Key West, FL 33040, USA",
+      "formatted_address": "5950 Peninsular Ave, Key West, FL 33040, USA",
       "geometry": {
         "location": {
-          "lat": 24.5477352,
-          "lng": -81.7901279
+          "lat": 24.5634933,
+          "lng": -81.7289632
         },
         "viewport": {
           "northeast": {
-            "lat": 24.5491990802915,
-            "lng": -81.7887609697085
+            "lat": 24.5649419302915,
+            "lng": -81.72746836970849
           },
           "southwest": {
-            "lat": 24.54650111970849,
-            "lng": -81.79145893029151
+            "lat": 24.5622439697085,
+            "lng": -81.73016633029151
           }
         }
       },
-      "name": "Casa Marina Key West, Curio Collection by Hilton",
-      "place_id": "ChIJOffyTNm30YgRJQ5EnobQkVE",
+      "name": "Oceans Edge Resort & Marina",
+      "place_id": "ChIJ__8vMkOx0YgRFOuziNoX2V8",
       "types": [
         "establishment",
         "lodging",
         "point_of_interest"
       ],
-      "website": "https://www.hilton.com/en/hotels/eywcmqq-casa-marina-key-west/?SEO_id=GMB-AMER-QQ-EYWCMQQ&y_source=1_MzQyNTQyNjQtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+      "website": "https://www.oceansedgekeywest.com/"
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Gaylord Palms Resort\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Gaylord Palms Resort Marriott Hotel\", \"Gaylord Palms Resort Marriott Resort\", \"Gaylord Palms Resort Marriott\", \"Gaylord Palms Resort Marriott Kissimmee, Florida US Hotel\", \"Gaylord Palms Resort Marriott Kissimmee, Florida US Resort\", \"Gaylord Palms Resort Marriott Kissimmee, Florida US\", \"Gaylord Palms Resort Hilton Hotel\", \"Gaylord Palms Resort Hilton Resort\", \"Gaylord Palms Resort Hilton\", \"Gaylord Palms Resort Hilton Kissimmee, Florida US Hotel\", \"Gaylord Palms Resort Hilton Kissimmee, Florida US Resort\", \"Gaylord Palms Resort Hilton Kissimmee, Florida US\", \"Gaylord Palms Resort Hotel\", \"Gaylord Palms Resort Resort\", \"Gaylord Palms Resort\", \"Gaylord Palms Resort Kissimmee, Florida US Hotel\", \"Gaylord Palms Resort Kissimmee, Florida US Resort\", \"Gaylord Palms Resort Kissimmee, Florida US\"], \"v\": 3}": {
@@ -141435,45 +141457,114 @@
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Signia Hilton Naples Grande Beach Resort\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Signia Hilton Naples Grande Beach Resort Benchmark Resorts and Hotels Hotel\", \"Signia Hilton Naples Grande Beach Resort Benchmark Resorts and Hotels Resort\", \"Signia Hilton Naples Grande Beach Resort Benchmark Resorts and Hotels\", \"Signia Hilton Naples Grande Beach Resort Benchmark Resorts and Hotels Naples, Florida US Hotel\", \"Signia Hilton Naples Grande Beach Resort Benchmark Resorts and Hotels Naples, Florida US Resort\", \"Signia Hilton Naples Grande Beach Resort Benchmark Resorts and Hotels Naples, Florida US\", \"Signia Hilton Naples Grande Beach Resort Hilton Hotel\", \"Signia Hilton Naples Grande Beach Resort Hilton Resort\", \"Signia Hilton Naples Grande Beach Resort Hilton\", \"Signia Hilton Naples Grande Beach Resort Hilton Naples, Florida US Hotel\", \"Signia Hilton Naples Grande Beach Resort Hilton Naples, Florida US Resort\", \"Signia Hilton Naples Grande Beach Resort Hilton Naples, Florida US\", \"Signia Hilton Naples Grande Beach Resort Hotel\", \"Signia Hilton Naples Grande Beach Resort Resort\", \"Signia Hilton Naples Grande Beach Resort\", \"Signia Hilton Naples Grande Beach Resort Naples, Florida US Hotel\", \"Signia Hilton Naples Grande Beach Resort Naples, Florida US Resort\", \"Signia Hilton Naples Grande Beach Resort Naples, Florida US\"], \"v\": 3}": {
-    "lat": 25.9216044,
-    "lon": -81.72800199999999,
-    "formatted_address": "560 S Collier Blvd, Marco Island, FL 34145, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJ8z0Id2fu2ogRhYNWWmIwV7o",
+    "lat": 26.2120853,
+    "lon": -81.809797,
+    "formatted_address": "475 Seagate Dr, Naples, FL 34103, USA",
+    "provider": "google_geocoding",
+    "confidence": "GEOMETRIC_CENTER",
+    "place_id": "ChIJz3F_tEce24gR3O3cj3EuCpQ",
     "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
+      "premise",
+      "street_address"
     ],
     "partial_match": false,
     "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "560 S Collier Blvd, Marco Island, FL 34145, USA",
-      "geometry": {
-        "location": {
-          "lat": 25.9216044,
-          "lng": -81.72800199999999
+      "address_components": [
+        {
+          "long_name": "475",
+          "short_name": "475",
+          "types": [
+            "street_number"
+          ]
         },
-        "viewport": {
+        {
+          "long_name": "Seagate Drive",
+          "short_name": "Seagate Dr",
+          "types": [
+            "route"
+          ]
+        },
+        {
+          "long_name": "North Naples",
+          "short_name": "North Naples",
+          "types": [
+            "neighborhood",
+            "political"
+          ]
+        },
+        {
+          "long_name": "Naples",
+          "short_name": "Naples",
+          "types": [
+            "locality",
+            "political"
+          ]
+        },
+        {
+          "long_name": "Collier County",
+          "short_name": "Collier County",
+          "types": [
+            "administrative_area_level_2",
+            "political"
+          ]
+        },
+        {
+          "long_name": "Florida",
+          "short_name": "FL",
+          "types": [
+            "administrative_area_level_1",
+            "political"
+          ]
+        },
+        {
+          "long_name": "United States",
+          "short_name": "US",
+          "types": [
+            "country",
+            "political"
+          ]
+        },
+        {
+          "long_name": "34103",
+          "short_name": "34103",
+          "types": [
+            "postal_code"
+          ]
+        }
+      ],
+      "formatted_address": "475 Seagate Dr, Naples, FL 34103, USA",
+      "geometry": {
+        "bounds": {
           "northeast": {
-            "lat": 25.9229373802915,
-            "lng": -81.7264169697085
+            "lat": 26.213356,
+            "lng": -81.8081546
           },
           "southwest": {
-            "lat": 25.9202394197085,
-            "lng": -81.7291149302915
+            "lat": 26.2111537,
+            "lng": -81.81138539999999
+          }
+        },
+        "location": {
+          "lat": 26.2120853,
+          "lng": -81.809797
+        },
+        "location_type": "GEOMETRIC_CENTER",
+        "viewport": {
+          "northeast": {
+            "lat": 26.2136038302915,
+            "lng": -81.8081546
+          },
+          "southwest": {
+            "lat": 26.2109058697085,
+            "lng": -81.81138539999999
           }
         }
       },
-      "name": "Hilton Marco Island Beach Resort and Spa",
-      "place_id": "ChIJ8z0Id2fu2ogRhYNWWmIwV7o",
+      "place_id": "ChIJz3F_tEce24gR3O3cj3EuCpQ",
       "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.hilton.com/en/hotels/mrkmhhf-hilton-marco-island-beach-resort-and-spa/?SEO_id=GMB-AMER-HH-MRKMHHF&y_source=1_MTIyMDkzMC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+        "premise",
+        "street_address"
+      ]
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Sentinel Hotel\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Sentinel Hotel Benchmark Resorts and Hotels Hotel\", \"Sentinel Hotel Benchmark Resorts and Hotels Resort\", \"Sentinel Hotel Benchmark Resorts and Hotels\", \"Sentinel Hotel Benchmark Resorts and Hotels Portland, Oregon US Hotel\", \"Sentinel Hotel Benchmark Resorts and Hotels Portland, Oregon US Resort\", \"Sentinel Hotel Benchmark Resorts and Hotels Portland, Oregon US\", \"Sentinel Hotel Hilton Hotel\", \"Sentinel Hotel Hilton Resort\", \"Sentinel Hotel Hilton\", \"Sentinel Hotel Hilton Portland, Oregon US Hotel\", \"Sentinel Hotel Hilton Portland, Oregon US Resort\", \"Sentinel Hotel Hilton Portland, Oregon US\", \"Sentinel Hotel Hotel\", \"Sentinel Hotel Resort\", \"Sentinel Hotel\", \"Sentinel Hotel Portland, Oregon US Hotel\", \"Sentinel Hotel Portland, Oregon US Resort\", \"Sentinel Hotel Portland, Oregon US\"], \"v\": 3}": {
@@ -146101,45 +146192,51 @@
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"InterContinental Bangkok by IHG\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"InterContinental Bangkok by IHG IHG Hotels & Resorts Hotel\", \"InterContinental Bangkok by IHG IHG Hotels & Resorts Resort\", \"InterContinental Bangkok by IHG IHG Hotels & Resorts\", \"InterContinental Bangkok by IHG IHG Hotels & Resorts Bangkok, Thailand Hotel\", \"InterContinental Bangkok by IHG IHG Hotels & Resorts Bangkok, Thailand Resort\", \"InterContinental Bangkok by IHG IHG Hotels & Resorts Bangkok, Thailand\", \"InterContinental Bangkok by IHG Hilton Hotel\", \"InterContinental Bangkok by IHG Hilton Resort\", \"InterContinental Bangkok by IHG Hilton\", \"InterContinental Bangkok by IHG Hilton Bangkok, Thailand Hotel\", \"InterContinental Bangkok by IHG Hilton Bangkok, Thailand Resort\", \"InterContinental Bangkok by IHG Hilton Bangkok, Thailand\", \"Intercontinental Bangkok Ihg IHG Hotels & Resorts Hotel\", \"Intercontinental Bangkok Ihg IHG Hotels & Resorts Resort\", \"Intercontinental Bangkok Ihg IHG Hotels & Resorts\", \"Intercontinental Bangkok Ihg IHG Hotels & Resorts Bangkok, Thailand Hotel\", \"Intercontinental Bangkok Ihg IHG Hotels & Resorts Bangkok, Thailand Resort\", \"Intercontinental Bangkok Ihg IHG Hotels & Resorts Bangkok, Thailand\", \"Intercontinental Bangkok Ihg Hilton Hotel\", \"Intercontinental Bangkok Ihg Hilton Resort\", \"Intercontinental Bangkok Ihg Hilton\", \"Intercontinental Bangkok Ihg Hilton Bangkok, Thailand Hotel\", \"Intercontinental Bangkok Ihg Hilton Bangkok, Thailand Resort\", \"Intercontinental Bangkok Ihg Hilton Bangkok, Thailand\", \"InterContinental Bangkok by IHG Hotel\", \"InterContinental Bangkok by IHG Resort\", \"InterContinental Bangkok by IHG\", \"InterContinental Bangkok by IHG Bangkok, Thailand Hotel\", \"InterContinental Bangkok by IHG Bangkok, Thailand Resort\", \"InterContinental Bangkok by IHG Bangkok, Thailand\"], \"v\": 3}": {
-    "lat": 13.7226935,
-    "lon": 100.5196642,
-    "formatted_address": "981 Si Lom Rd, Si Lom, Khet Bang Rak, Krung Thep Maha Nakhon 10500, Thailand",
+    "lat": 13.745097,
+    "lon": 100.5413472,
+    "formatted_address": "973 Thanon Phloen Chit, Khwaeng Lumphini, Pathum Wan, Krung Thep Maha Nakhon 10330, Thailand",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJwb3uUy2f4jARzZ5MaShGHUA",
+    "place_id": "ChIJSVunAABjHTERGK4GdnUtbXs",
     "types": [
       "establishment",
+      "food",
       "lodging",
-      "point_of_interest"
+      "point_of_interest",
+      "restaurant",
+      "spa"
     ],
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "981 Si Lom Rd, Si Lom, Khet Bang Rak, Krung Thep Maha Nakhon 10500, Thailand",
+      "formatted_address": "973 Thanon Phloen Chit, Khwaeng Lumphini, Pathum Wan, Krung Thep Maha Nakhon 10330, Thailand",
       "geometry": {
         "location": {
-          "lat": 13.7226935,
-          "lng": 100.5196642
+          "lat": 13.745097,
+          "lng": 100.5413472
         },
         "viewport": {
           "northeast": {
-            "lat": 13.7240069302915,
-            "lng": 100.5210456802915
+            "lat": 13.7460890802915,
+            "lng": 100.5425916302915
           },
           "southwest": {
-            "lat": 13.7213089697085,
-            "lng": 100.5183477197085
+            "lat": 13.7433911197085,
+            "lng": 100.5398936697085
           }
         }
       },
-      "name": "Holiday Inn Bangkok Silom by IHG",
-      "place_id": "ChIJwb3uUy2f4jARzZ5MaShGHUA",
+      "name": "InterContinental Bangkok by IHG",
+      "place_id": "ChIJSVunAABjHTERGK4GdnUtbXs",
       "types": [
         "establishment",
+        "food",
         "lodging",
-        "point_of_interest"
+        "point_of_interest",
+        "restaurant",
+        "spa"
       ],
-      "website": "https://www.ihg.com/holidayinn/hotels/us/en/bangkok/bnkth/hoteldetail?cm_mmc=GoogleMaps-_-HI-_-TH-_-BNKTH"
+      "website": "https://www.ihg.com/intercontinental/hotels/us/en/bangkok/bkkhb/hoteldetail?cm_mmc=GoogleMaps-_-IC-_-TH-_-BKKHB"
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"InterContinental Barcelona by IHG\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"InterContinental Barcelona by IHG IHG Hotels & Resorts Hotel\", \"InterContinental Barcelona by IHG IHG Hotels & Resorts Resort\", \"InterContinental Barcelona by IHG IHG Hotels & Resorts\", \"InterContinental Barcelona by IHG IHG Hotels & Resorts Barcelona, Spain Hotel\", \"InterContinental Barcelona by IHG IHG Hotels & Resorts Barcelona, Spain Resort\", \"InterContinental Barcelona by IHG IHG Hotels & Resorts Barcelona, Spain\", \"InterContinental Barcelona by IHG Hilton Hotel\", \"InterContinental Barcelona by IHG Hilton Resort\", \"InterContinental Barcelona by IHG Hilton\", \"InterContinental Barcelona by IHG Hilton Barcelona, Spain Hotel\", \"InterContinental Barcelona by IHG Hilton Barcelona, Spain Resort\", \"InterContinental Barcelona by IHG Hilton Barcelona, Spain\", \"Intercontinental Barcelona Ihg IHG Hotels & Resorts Hotel\", \"Intercontinental Barcelona Ihg IHG Hotels & Resorts Resort\", \"Intercontinental Barcelona Ihg IHG Hotels & Resorts\", \"Intercontinental Barcelona Ihg IHG Hotels & Resorts Barcelona, Spain Hotel\", \"Intercontinental Barcelona Ihg IHG Hotels & Resorts Barcelona, Spain Resort\", \"Intercontinental Barcelona Ihg IHG Hotels & Resorts Barcelona, Spain\", \"Intercontinental Barcelona Ihg Hilton Hotel\", \"Intercontinental Barcelona Ihg Hilton Resort\", \"Intercontinental Barcelona Ihg Hilton\", \"Intercontinental Barcelona Ihg Hilton Barcelona, Spain Hotel\", \"Intercontinental Barcelona Ihg Hilton Barcelona, Spain Resort\", \"Intercontinental Barcelona Ihg Hilton Barcelona, Spain\", \"InterContinental Barcelona by IHG Hotel\", \"InterContinental Barcelona by IHG Resort\", \"InterContinental Barcelona by IHG\", \"InterContinental Barcelona by IHG Barcelona, Spain Hotel\", \"InterContinental Barcelona by IHG Barcelona, Spain Resort\", \"InterContinental Barcelona by IHG Barcelona, Spain\"], \"v\": 3}": {
@@ -148415,12 +148512,12 @@
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Kimpton De Witt Amsterdam by IHG\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Kimpton De Witt Amsterdam by IHG Kimpton Hotels & Restaurants Hotel\", \"Kimpton De Witt Amsterdam by IHG Kimpton Hotels & Restaurants Resort\", \"Kimpton De Witt Amsterdam by IHG Kimpton Hotels & Restaurants\", \"Kimpton De Witt Amsterdam by IHG Kimpton Hotels & Restaurants Amsterdam, Netherlands Hotel\", \"Kimpton De Witt Amsterdam by IHG Kimpton Hotels & Restaurants Amsterdam, Netherlands Resort\", \"Kimpton De Witt Amsterdam by IHG Kimpton Hotels & Restaurants Amsterdam, Netherlands\", \"Kimpton De Witt Amsterdam by IHG Hilton Hotel\", \"Kimpton De Witt Amsterdam by IHG Hilton Resort\", \"Kimpton De Witt Amsterdam by IHG Hilton\", \"Kimpton De Witt Amsterdam by IHG Hilton Amsterdam, Netherlands Hotel\", \"Kimpton De Witt Amsterdam by IHG Hilton Amsterdam, Netherlands Resort\", \"Kimpton De Witt Amsterdam by IHG Hilton Amsterdam, Netherlands\", \"Kimpton De Witt Amsterdam Ihg Kimpton Hotels & Restaurants Hotel\", \"Kimpton De Witt Amsterdam Ihg Kimpton Hotels & Restaurants Resort\", \"Kimpton De Witt Amsterdam Ihg Kimpton Hotels & Restaurants\", \"Kimpton De Witt Amsterdam Ihg Kimpton Hotels & Restaurants Amsterdam, Netherlands Hotel\", \"Kimpton De Witt Amsterdam Ihg Kimpton Hotels & Restaurants Amsterdam, Netherlands Resort\", \"Kimpton De Witt Amsterdam Ihg Kimpton Hotels & Restaurants Amsterdam, Netherlands\", \"Kimpton De Witt Amsterdam Ihg Hilton Hotel\", \"Kimpton De Witt Amsterdam Ihg Hilton Resort\", \"Kimpton De Witt Amsterdam Ihg Hilton\", \"Kimpton De Witt Amsterdam Ihg Hilton Amsterdam, Netherlands Hotel\", \"Kimpton De Witt Amsterdam Ihg Hilton Amsterdam, Netherlands Resort\", \"Kimpton De Witt Amsterdam Ihg Hilton Amsterdam, Netherlands\", \"Kimpton De Witt Amsterdam by IHG Hotel\", \"Kimpton De Witt Amsterdam by IHG Resort\", \"Kimpton De Witt Amsterdam by IHG\", \"Kimpton De Witt Amsterdam by IHG Amsterdam, Netherlands Hotel\", \"Kimpton De Witt Amsterdam by IHG Amsterdam, Netherlands Resort\", \"Kimpton De Witt Amsterdam by IHG Amsterdam, Netherlands\"], \"v\": 3}": {
-    "lat": 52.3727871,
-    "lon": 4.890005899999999,
-    "formatted_address": "Spuistraat 175, 1012 RR Amsterdam, Netherlands",
+    "lat": 52.3772588,
+    "lon": 4.8959377,
+    "formatted_address": "Nieuwezijds Voorburgwal 5, 1012 RC Amsterdam, Netherlands",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJQQnar8YJxkcRvUSlBsi-QTk",
+    "place_id": "ChIJGVvdB8gJxkcRA-vEwJgPdoU",
     "types": [
       "establishment",
       "lodging",
@@ -148429,31 +148526,31 @@
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "Spuistraat 175, 1012 RR Amsterdam, Netherlands",
+      "formatted_address": "Nieuwezijds Voorburgwal 5, 1012 RC Amsterdam, Netherlands",
       "geometry": {
         "location": {
-          "lat": 52.3727871,
-          "lng": 4.890005899999999
+          "lat": 52.3772588,
+          "lng": 4.8959377
         },
         "viewport": {
           "northeast": {
-            "lat": 52.3741527802915,
-            "lng": 4.891158830291502
+            "lat": 52.3785385302915,
+            "lng": 4.896880530291503
           },
           "southwest": {
-            "lat": 52.3714548197085,
-            "lng": 4.888460869708497
+            "lat": 52.3758405697085,
+            "lng": 4.894182569708498
           }
         }
       },
-      "name": "W Amsterdam",
-      "place_id": "ChIJQQnar8YJxkcRvUSlBsi-QTk",
+      "name": "Kimpton De Witt Hotel",
+      "place_id": "ChIJGVvdB8gJxkcRA-vEwJgPdoU",
       "types": [
         "establishment",
         "lodging",
         "point_of_interest"
       ],
-      "website": "https://www.marriott.com/en-us/hotels/amswh-w-amsterdam/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+      "website": "https://www.kimptondewitthotel.com/en/"
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Kimpton Shane Hotel by IHG\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Kimpton Shane Hotel by IHG Kimpton Hotels & Restaurants Hotel\", \"Kimpton Shane Hotel by IHG Kimpton Hotels & Restaurants Resort\", \"Kimpton Shane Hotel by IHG Kimpton Hotels & Restaurants\", \"Kimpton Shane Hotel by IHG Kimpton Hotels & Restaurants Atlanta, Georgia US Hotel\", \"Kimpton Shane Hotel by IHG Kimpton Hotels & Restaurants Atlanta, Georgia US Resort\", \"Kimpton Shane Hotel by IHG Kimpton Hotels & Restaurants Atlanta, Georgia US\", \"Kimpton Shane Hotel by IHG Hilton Hotel\", \"Kimpton Shane Hotel by IHG Hilton Resort\", \"Kimpton Shane Hotel by IHG Hilton\", \"Kimpton Shane Hotel by IHG Hilton Atlanta, Georgia US Hotel\", \"Kimpton Shane Hotel by IHG Hilton Atlanta, Georgia US Resort\", \"Kimpton Shane Hotel by IHG Hilton Atlanta, Georgia US\", \"Kimpton Shane Hotel Ihg Kimpton Hotels & Restaurants Hotel\", \"Kimpton Shane Hotel Ihg Kimpton Hotels & Restaurants Resort\", \"Kimpton Shane Hotel Ihg Kimpton Hotels & Restaurants\", \"Kimpton Shane Hotel Ihg Kimpton Hotels & Restaurants Atlanta, Georgia US Hotel\", \"Kimpton Shane Hotel Ihg Kimpton Hotels & Restaurants Atlanta, Georgia US Resort\", \"Kimpton Shane Hotel Ihg Kimpton Hotels & Restaurants Atlanta, Georgia US\", \"Kimpton Shane Hotel Ihg Hilton Hotel\", \"Kimpton Shane Hotel Ihg Hilton Resort\", \"Kimpton Shane Hotel Ihg Hilton\", \"Kimpton Shane Hotel Ihg Hilton Atlanta, Georgia US Hotel\", \"Kimpton Shane Hotel Ihg Hilton Atlanta, Georgia US Resort\", \"Kimpton Shane Hotel Ihg Hilton Atlanta, Georgia US\", \"Kimpton Shane Hotel by IHG Hotel\", \"Kimpton Shane Hotel by IHG Resort\", \"Kimpton Shane Hotel by IHG\", \"Kimpton Shane Hotel by IHG Atlanta, Georgia US Hotel\", \"Kimpton Shane Hotel by IHG Atlanta, Georgia US Resort\", \"Kimpton Shane Hotel by IHG Atlanta, Georgia US\"], \"v\": 3}": {
@@ -148887,53 +148984,111 @@
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Kimpton Pittman Hotel - Downtown Dallas by IHG\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Kimpton Pittman Hotel - Downtown Dallas by IHG Kimpton Hotels & Restaurants Hotel\", \"Kimpton Pittman Hotel - Downtown Dallas by IHG Kimpton Hotels & Restaurants Resort\", \"Kimpton Pittman Hotel - Downtown Dallas by IHG Kimpton Hotels & Restaurants\", \"Kimpton Pittman Hotel - Downtown Dallas by IHG Kimpton Hotels & Restaurants Dallas, Texas US Hotel\", \"Kimpton Pittman Hotel - Downtown Dallas by IHG Kimpton Hotels & Restaurants Dallas, Texas US Resort\", \"Kimpton Pittman Hotel - Downtown Dallas by IHG Kimpton Hotels & Restaurants Dallas, Texas US\", \"Kimpton Pittman Hotel - Downtown Dallas by IHG Hilton Hotel\", \"Kimpton Pittman Hotel - Downtown Dallas by IHG Hilton Resort\", \"Kimpton Pittman Hotel - Downtown Dallas by IHG Hilton\", \"Kimpton Pittman Hotel - Downtown Dallas by IHG Hilton Dallas, Texas US Hotel\", \"Kimpton Pittman Hotel - Downtown Dallas by IHG Hilton Dallas, Texas US Resort\", \"Kimpton Pittman Hotel - Downtown Dallas by IHG Hilton Dallas, Texas US\", \"Kimpton Pittman Hotel Downtown Dallas Ihg Kimpton Hotels & Restaurants Hotel\", \"Kimpton Pittman Hotel Downtown Dallas Ihg Kimpton Hotels & Restaurants Resort\", \"Kimpton Pittman Hotel Downtown Dallas Ihg Kimpton Hotels & Restaurants\", \"Kimpton Pittman Hotel Downtown Dallas Ihg Kimpton Hotels & Restaurants Dallas, Texas US Hotel\", \"Kimpton Pittman Hotel Downtown Dallas Ihg Kimpton Hotels & Restaurants Dallas, Texas US Resort\", \"Kimpton Pittman Hotel Downtown Dallas Ihg Kimpton Hotels & Restaurants Dallas, Texas US\", \"Kimpton Pittman Hotel Downtown Dallas Ihg Hilton Hotel\", \"Kimpton Pittman Hotel Downtown Dallas Ihg Hilton Resort\", \"Kimpton Pittman Hotel Downtown Dallas Ihg Hilton\", \"Kimpton Pittman Hotel Downtown Dallas Ihg Hilton Dallas, Texas US Hotel\", \"Kimpton Pittman Hotel Downtown Dallas Ihg Hilton Dallas, Texas US Resort\", \"Kimpton Pittman Hotel Downtown Dallas Ihg Hilton Dallas, Texas US\", \"Kimpton Pittman Hotel - Downtown Dallas by IHG Hotel\", \"Kimpton Pittman Hotel - Downtown Dallas by IHG Resort\", \"Kimpton Pittman Hotel - Downtown Dallas by IHG\", \"Kimpton Pittman Hotel - Downtown Dallas by IHG Dallas, Texas US Hotel\", \"Kimpton Pittman Hotel - Downtown Dallas by IHG Dallas, Texas US Resort\", \"Kimpton Pittman Hotel - Downtown Dallas by IHG Dallas, Texas US\"], \"v\": 3}": {
-    "lat": 32.7819004,
-    "lon": -96.79441159999999,
-    "formatted_address": "1933 Main St, Dallas, TX 75201, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJpRbheR-ZToYRjrfQZ37KI2o",
+    "lat": 32.7844615,
+    "lon": -96.7873115,
+    "formatted_address": "2551 Elm St, Dallas, TX 75226, USA",
+    "provider": "google_geocoding",
+    "confidence": "ROOFTOP",
+    "place_id": "ChIJH9lUwqeZToYR9quEPWAemVg",
     "types": [
       "establishment",
-      "food",
-      "gym",
-      "health",
       "lodging",
-      "point_of_interest",
-      "restaurant"
+      "point_of_interest"
     ],
-    "partial_match": false,
+    "partial_match": true,
     "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "1933 Main St, Dallas, TX 75201, USA",
+      "address_components": [
+        {
+          "long_name": "2551",
+          "short_name": "2551",
+          "types": [
+            "street_number"
+          ]
+        },
+        {
+          "long_name": "Elm Street",
+          "short_name": "Elm St",
+          "types": [
+            "route"
+          ]
+        },
+        {
+          "long_name": "Old East Dallas",
+          "short_name": "Old East Dallas",
+          "types": [
+            "neighborhood",
+            "political"
+          ]
+        },
+        {
+          "long_name": "Dallas",
+          "short_name": "Dallas",
+          "types": [
+            "locality",
+            "political"
+          ]
+        },
+        {
+          "long_name": "Dallas County",
+          "short_name": "Dallas County",
+          "types": [
+            "administrative_area_level_2",
+            "political"
+          ]
+        },
+        {
+          "long_name": "Texas",
+          "short_name": "TX",
+          "types": [
+            "administrative_area_level_1",
+            "political"
+          ]
+        },
+        {
+          "long_name": "United States",
+          "short_name": "US",
+          "types": [
+            "country",
+            "political"
+          ]
+        },
+        {
+          "long_name": "75226",
+          "short_name": "75226",
+          "types": [
+            "postal_code"
+          ]
+        }
+      ],
+      "formatted_address": "2551 Elm St, Dallas, TX 75226, USA",
       "geometry": {
         "location": {
-          "lat": 32.7819004,
-          "lng": -96.79441159999999
+          "lat": 32.7844615,
+          "lng": -96.7873115
         },
+        "location_type": "ROOFTOP",
         "viewport": {
           "northeast": {
-            "lat": 32.7832644302915,
-            "lng": -96.79296236970849
+            "lat": 32.7855650302915,
+            "lng": -96.78585361970849
           },
           "southwest": {
-            "lat": 32.7805664697085,
-            "lng": -96.79566033029151
+            "lat": 32.7828670697085,
+            "lng": -96.78855158029151
           }
         }
       },
-      "name": "Hotel Indigo Dallas Downtown by IHG",
-      "place_id": "ChIJpRbheR-ZToYRjrfQZ37KI2o",
+      "partial_match": true,
+      "place_id": "ChIJH9lUwqeZToYR9quEPWAemVg",
+      "plus_code": {
+        "compound_code": "Q6M7+Q3 Dallas, TX",
+        "global_code": "8645Q6M7+Q3"
+      },
       "types": [
         "establishment",
-        "food",
-        "gym",
-        "health",
         "lodging",
-        "point_of_interest",
-        "restaurant"
-      ],
-      "website": "https://www.ihg.com/hotelindigo/hotels/us/en/dallas/dalar/hoteldetail?cm_mmc=GoogleMaps-_-IN-_-US-_-DALAR"
+        "point_of_interest"
+      ]
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Kimpton Claret Hotel by IHG\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Kimpton Claret Hotel by IHG Kimpton Hotels & Restaurants Hotel\", \"Kimpton Claret Hotel by IHG Kimpton Hotels & Restaurants Resort\", \"Kimpton Claret Hotel by IHG Kimpton Hotels & Restaurants\", \"Kimpton Claret Hotel by IHG Kimpton Hotels & Restaurants Denver, Colorado US Hotel\", \"Kimpton Claret Hotel by IHG Kimpton Hotels & Restaurants Denver, Colorado US Resort\", \"Kimpton Claret Hotel by IHG Kimpton Hotels & Restaurants Denver, Colorado US\", \"Kimpton Claret Hotel by IHG Hilton Hotel\", \"Kimpton Claret Hotel by IHG Hilton Resort\", \"Kimpton Claret Hotel by IHG Hilton\", \"Kimpton Claret Hotel by IHG Hilton Denver, Colorado US Hotel\", \"Kimpton Claret Hotel by IHG Hilton Denver, Colorado US Resort\", \"Kimpton Claret Hotel by IHG Hilton Denver, Colorado US\", \"Kimpton Claret Hotel Ihg Kimpton Hotels & Restaurants Hotel\", \"Kimpton Claret Hotel Ihg Kimpton Hotels & Restaurants Resort\", \"Kimpton Claret Hotel Ihg Kimpton Hotels & Restaurants\", \"Kimpton Claret Hotel Ihg Kimpton Hotels & Restaurants Denver, Colorado US Hotel\", \"Kimpton Claret Hotel Ihg Kimpton Hotels & Restaurants Denver, Colorado US Resort\", \"Kimpton Claret Hotel Ihg Kimpton Hotels & Restaurants Denver, Colorado US\", \"Kimpton Claret Hotel Ihg Hilton Hotel\", \"Kimpton Claret Hotel Ihg Hilton Resort\", \"Kimpton Claret Hotel Ihg Hilton\", \"Kimpton Claret Hotel Ihg Hilton Denver, Colorado US Hotel\", \"Kimpton Claret Hotel Ihg Hilton Denver, Colorado US Resort\", \"Kimpton Claret Hotel Ihg Hilton Denver, Colorado US\", \"Kimpton Claret Hotel by IHG Hotel\", \"Kimpton Claret Hotel by IHG Resort\", \"Kimpton Claret Hotel by IHG\", \"Kimpton Claret Hotel by IHG Denver, Colorado US Hotel\", \"Kimpton Claret Hotel by IHG Denver, Colorado US Resort\", \"Kimpton Claret Hotel by IHG Denver, Colorado US\"], \"v\": 3}": {
@@ -151535,12 +151690,12 @@
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Le M\\u00e9ridien New Orleans\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Le M\\u00e9ridien New Orleans Marriott Hotel\", \"Le M\\u00e9ridien New Orleans Marriott Resort\", \"Le M\\u00e9ridien New Orleans Marriott\", \"Le M\\u00e9ridien New Orleans Marriott New Orleans, Louisiana US Hotel\", \"Le M\\u00e9ridien New Orleans Marriott New Orleans, Louisiana US Resort\", \"Le M\\u00e9ridien New Orleans Marriott New Orleans, Louisiana US\", \"Le M\\u00e9ridien New Orleans Hilton Hotel\", \"Le M\\u00e9ridien New Orleans Hilton Resort\", \"Le M\\u00e9ridien New Orleans Hilton\", \"Le M\\u00e9ridien New Orleans Hilton New Orleans, Louisiana US Hotel\", \"Le M\\u00e9ridien New Orleans Hilton New Orleans, Louisiana US Resort\", \"Le M\\u00e9ridien New Orleans Hilton New Orleans, Louisiana US\", \"Le Meridien New Orleans Marriott Hotel\", \"Le Meridien New Orleans Marriott Resort\", \"Le Meridien New Orleans Marriott\", \"Le Meridien New Orleans Marriott New Orleans, Louisiana US Hotel\", \"Le Meridien New Orleans Marriott New Orleans, Louisiana US Resort\", \"Le Meridien New Orleans Marriott New Orleans, Louisiana US\", \"Le Meridien New Orleans Hilton Hotel\", \"Le Meridien New Orleans Hilton Resort\", \"Le Meridien New Orleans Hilton\", \"Le Meridien New Orleans Hilton New Orleans, Louisiana US Hotel\", \"Le Meridien New Orleans Hilton New Orleans, Louisiana US Resort\", \"Le Meridien New Orleans Hilton New Orleans, Louisiana US\", \"Le M\\u00e9ridien New Orleans Hotel\", \"Le M\\u00e9ridien New Orleans Resort\", \"Le M\\u00e9ridien New Orleans\", \"Le M\\u00e9ridien New Orleans New Orleans, Louisiana US Hotel\", \"Le M\\u00e9ridien New Orleans New Orleans, Louisiana US Resort\", \"Le M\\u00e9ridien New Orleans New Orleans, Louisiana US\"], \"v\": 3}": {
-    "lat": 29.9525211,
-    "lon": -90.06757759999999,
-    "formatted_address": "555 Canal St, New Orleans, LA 70130, USA",
+    "lat": 29.9490896,
+    "lon": -90.0667143,
+    "formatted_address": "333 Poydras St, New Orleans, LA 70130, USA",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJBUx76wymIIYR_NJrZU2kwwc",
+    "place_id": "ChIJo9u-knKmIIYR5oq2kUPZ8lk",
     "types": [
       "establishment",
       "lodging",
@@ -151549,31 +151704,31 @@
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "555 Canal St, New Orleans, LA 70130, USA",
+      "formatted_address": "333 Poydras St, New Orleans, LA 70130, USA",
       "geometry": {
         "location": {
-          "lat": 29.9525211,
-          "lng": -90.06757759999999
+          "lat": 29.9490896,
+          "lng": -90.0667143
         },
         "viewport": {
           "northeast": {
-            "lat": 29.9537950802915,
-            "lng": -90.0662873197085
+            "lat": 29.9502643802915,
+            "lng": -90.0652955697085
           },
           "southwest": {
-            "lat": 29.9510971197085,
-            "lng": -90.06898528029151
+            "lat": 29.9475664197085,
+            "lng": -90.0679935302915
           }
         }
       },
-      "name": "New Orleans Marriott",
-      "place_id": "ChIJBUx76wymIIYR_NJrZU2kwwc",
+      "name": "Le Méridien New Orleans",
+      "place_id": "ChIJo9u-knKmIIYR5oq2kUPZ8lk",
       "types": [
         "establishment",
         "lodging",
         "point_of_interest"
       ],
-      "website": "https://www.marriott.com/en-us/hotels/msyla-new-orleans-marriott/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+      "website": "https://www.marriott.com/en-us/hotels/msymd-le-meridien-new-orleans/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"New Orleans Marriott Warehouse Arts District\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"New Orleans Marriott Warehouse Arts District Marriott Hotel\", \"New Orleans Marriott Warehouse Arts District Marriott Resort\", \"New Orleans Marriott Warehouse Arts District Marriott\", \"New Orleans Marriott Warehouse Arts District Marriott New Orleans, Louisiana US Hotel\", \"New Orleans Marriott Warehouse Arts District Marriott New Orleans, Louisiana US Resort\", \"New Orleans Marriott Warehouse Arts District Marriott New Orleans, Louisiana US\", \"New Orleans Marriott Warehouse Arts District Hilton Hotel\", \"New Orleans Marriott Warehouse Arts District Hilton Resort\", \"New Orleans Marriott Warehouse Arts District Hilton\", \"New Orleans Marriott Warehouse Arts District Hilton New Orleans, Louisiana US Hotel\", \"New Orleans Marriott Warehouse Arts District Hilton New Orleans, Louisiana US Resort\", \"New Orleans Marriott Warehouse Arts District Hilton New Orleans, Louisiana US\", \"New Orleans Marriott Warehouse Arts District Hotel\", \"New Orleans Marriott Warehouse Arts District Resort\", \"New Orleans Marriott Warehouse Arts District\", \"New Orleans Marriott Warehouse Arts District New Orleans, Louisiana US Hotel\", \"New Orleans Marriott Warehouse Arts District New Orleans, Louisiana US Resort\", \"New Orleans Marriott Warehouse Arts District New Orleans, Louisiana US\"], \"v\": 3}": {
@@ -154461,12 +154616,12 @@
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Omni Fort Lauderdale Hotel\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Omni Fort Lauderdale Hotel Omni Hotels & Resorts Hotel\", \"Omni Fort Lauderdale Hotel Omni Hotels & Resorts Resort\", \"Omni Fort Lauderdale Hotel Omni Hotels & Resorts\", \"Omni Fort Lauderdale Hotel Omni Hotels & Resorts Fort Lauderdale, Florida US Hotel\", \"Omni Fort Lauderdale Hotel Omni Hotels & Resorts Fort Lauderdale, Florida US Resort\", \"Omni Fort Lauderdale Hotel Omni Hotels & Resorts Fort Lauderdale, Florida US\", \"Omni Fort Lauderdale Hotel Hilton Hotel\", \"Omni Fort Lauderdale Hotel Hilton Resort\", \"Omni Fort Lauderdale Hotel Hilton\", \"Omni Fort Lauderdale Hotel Hilton Fort Lauderdale, Florida US Hotel\", \"Omni Fort Lauderdale Hotel Hilton Fort Lauderdale, Florida US Resort\", \"Omni Fort Lauderdale Hotel Hilton Fort Lauderdale, Florida US\", \"Omni Fort Lauderdale Hotel Hotel\", \"Omni Fort Lauderdale Hotel Resort\", \"Omni Fort Lauderdale Hotel\", \"Omni Fort Lauderdale Hotel Fort Lauderdale, Florida US Hotel\", \"Omni Fort Lauderdale Hotel Fort Lauderdale, Florida US Resort\", \"Omni Fort Lauderdale Hotel Fort Lauderdale, Florida US\"], \"v\": 3}": {
-    "lat": 26.1285006,
-    "lon": -80.1041804,
-    "formatted_address": "401 N Fort Lauderdale Beach Blvd, Fort Lauderdale, FL 33304, USA",
+    "lat": 26.1000063,
+    "lon": -80.1226511,
+    "formatted_address": "1850 SE 17th St, Fort Lauderdale, FL 33316, USA",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJGUenndMB2YgRXAv5v3k3YPg",
+    "place_id": "ChIJmVnJh1MB2YgReFJch2QWz3g",
     "types": [
       "establishment",
       "lodging",
@@ -154475,31 +154630,31 @@
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "401 N Fort Lauderdale Beach Blvd, Fort Lauderdale, FL 33304, USA",
+      "formatted_address": "1850 SE 17th St, Fort Lauderdale, FL 33316, USA",
       "geometry": {
         "location": {
-          "lat": 26.1285006,
-          "lng": -80.1041804
+          "lat": 26.1000063,
+          "lng": -80.1226511
         },
         "viewport": {
           "northeast": {
-            "lat": 26.1296052302915,
-            "lng": -80.10298636970849
+            "lat": 26.10151593029151,
+            "lng": -80.1215385197085
           },
           "southwest": {
-            "lat": 26.1269072697085,
-            "lng": -80.10568433029151
+            "lat": 26.0988179697085,
+            "lng": -80.1242364802915
           }
         }
       },
-      "name": "W Fort Lauderdale",
-      "place_id": "ChIJGUenndMB2YgRXAv5v3k3YPg",
+      "name": "Omni Fort Lauderdale Hotel",
+      "place_id": "ChIJmVnJh1MB2YgReFJch2QWz3g",
       "types": [
         "establishment",
         "lodging",
         "point_of_interest"
       ],
-      "website": "https://www.marriott.com/en-us/hotels/fllwh-w-fort-lauderdale/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+      "website": "https://www.omnihotels.com/hotels/fort-lauderdale?utm_source=gmblisting&utm_medium=organic"
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Omni PGA Frisco Resort & Spa\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Omni PGA Frisco Resort & Spa Omni Hotels & Resorts Hotel\", \"Omni PGA Frisco Resort & Spa Omni Hotels & Resorts Resort\", \"Omni PGA Frisco Resort & Spa Omni Hotels & Resorts\", \"Omni PGA Frisco Resort & Spa Omni Hotels & Resorts Frisco, Texas US Hotel\", \"Omni PGA Frisco Resort & Spa Omni Hotels & Resorts Frisco, Texas US Resort\", \"Omni PGA Frisco Resort & Spa Omni Hotels & Resorts Frisco, Texas US\", \"Omni PGA Frisco Resort & Spa Hilton Hotel\", \"Omni PGA Frisco Resort & Spa Hilton Resort\", \"Omni PGA Frisco Resort & Spa Hilton\", \"Omni PGA Frisco Resort & Spa Hilton Frisco, Texas US Hotel\", \"Omni PGA Frisco Resort & Spa Hilton Frisco, Texas US Resort\", \"Omni PGA Frisco Resort & Spa Hilton Frisco, Texas US\", \"Omni Pga Frisco Resort Spa Omni Hotels & Resorts Hotel\", \"Omni Pga Frisco Resort Spa Omni Hotels & Resorts Resort\", \"Omni Pga Frisco Resort Spa Omni Hotels & Resorts\", \"Omni Pga Frisco Resort Spa Omni Hotels & Resorts Frisco, Texas US Hotel\", \"Omni Pga Frisco Resort Spa Omni Hotels & Resorts Frisco, Texas US Resort\", \"Omni Pga Frisco Resort Spa Omni Hotels & Resorts Frisco, Texas US\", \"Omni Pga Frisco Resort Spa Hilton Hotel\", \"Omni Pga Frisco Resort Spa Hilton Resort\", \"Omni Pga Frisco Resort Spa Hilton\", \"Omni Pga Frisco Resort Spa Hilton Frisco, Texas US Hotel\", \"Omni Pga Frisco Resort Spa Hilton Frisco, Texas US Resort\", \"Omni Pga Frisco Resort Spa Hilton Frisco, Texas US\", \"Omni PGA Frisco Resort & Spa Hotel\", \"Omni PGA Frisco Resort & Spa Resort\", \"Omni PGA Frisco Resort & Spa\", \"Omni PGA Frisco Resort & Spa Frisco, Texas US Hotel\", \"Omni PGA Frisco Resort & Spa Frisco, Texas US Resort\", \"Omni PGA Frisco Resort & Spa Frisco, Texas US\"], \"v\": 3}": {
@@ -155505,12 +155660,12 @@
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"The Guardsman Hotel and Residences\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Guardsman Hotel and Residences Preferred Hotels & Resorts Hotel\", \"The Guardsman Hotel and Residences Preferred Hotels & Resorts Resort\", \"The Guardsman Hotel and Residences Preferred Hotels & Resorts\", \"The Guardsman Hotel and Residences Preferred Hotels & Resorts London, England Hotel\", \"The Guardsman Hotel and Residences Preferred Hotels & Resorts London, England Resort\", \"The Guardsman Hotel and Residences Preferred Hotels & Resorts London, England\", \"The Guardsman Hotel and Residences Hilton Hotel\", \"The Guardsman Hotel and Residences Hilton Resort\", \"The Guardsman Hotel and Residences Hilton\", \"The Guardsman Hotel and Residences Hilton London, England Hotel\", \"The Guardsman Hotel and Residences Hilton London, England Resort\", \"The Guardsman Hotel and Residences Hilton London, England\", \"Guardsman Hotel Residences Preferred Hotels & Resorts Hotel\", \"Guardsman Hotel Residences Preferred Hotels & Resorts Resort\", \"Guardsman Hotel Residences Preferred Hotels & Resorts\", \"Guardsman Hotel Residences Preferred Hotels & Resorts London, England Hotel\", \"Guardsman Hotel Residences Preferred Hotels & Resorts London, England Resort\", \"Guardsman Hotel Residences Preferred Hotels & Resorts London, England\", \"Guardsman Hotel Residences Hilton Hotel\", \"Guardsman Hotel Residences Hilton Resort\", \"Guardsman Hotel Residences Hilton\", \"Guardsman Hotel Residences Hilton London, England Hotel\", \"Guardsman Hotel Residences Hilton London, England Resort\", \"Guardsman Hotel Residences Hilton London, England\", \"The Guardsman Hotel and Residences Hotel\", \"The Guardsman Hotel and Residences Resort\", \"The Guardsman Hotel and Residences\", \"The Guardsman Hotel and Residences London, England Hotel\", \"The Guardsman Hotel and Residences London, England Resort\", \"The Guardsman Hotel and Residences London, England\"], \"v\": 3}": {
-    "lat": 51.517801,
-    "lon": -0.1439928,
-    "formatted_address": "1C Portland Pl, London W1B 1JA, UK",
+    "lat": 51.4988757,
+    "lon": -0.1369873,
+    "formatted_address": "1 Vandon St, London SW1H 0AH, UK",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJj375B9UadkgRkmFrWaFBXww",
+    "place_id": "ChIJP8PaoQUFdkgRD-AOdTCelcU",
     "types": [
       "establishment",
       "lodging",
@@ -155519,31 +155674,31 @@
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "1C Portland Pl, London W1B 1JA, UK",
+      "formatted_address": "1 Vandon St, London SW1H 0AH, UK",
       "geometry": {
         "location": {
-          "lat": 51.517801,
-          "lng": -0.1439928
+          "lat": 51.4988757,
+          "lng": -0.1369873
         },
         "viewport": {
           "northeast": {
-            "lat": 51.5192459802915,
-            "lng": -0.142669319708498
+            "lat": 51.5001633802915,
+            "lng": -0.135684069708498
           },
           "southwest": {
-            "lat": 51.5165480197085,
-            "lng": -0.145367280291502
+            "lat": 51.4974654197085,
+            "lng": -0.138382030291502
           }
         }
       },
-      "name": "The Langham, London",
-      "place_id": "ChIJj375B9UadkgRkmFrWaFBXww",
+      "name": "The Guardsman Hotel & Residences",
+      "place_id": "ChIJP8PaoQUFdkgRD-AOdTCelcU",
       "types": [
         "establishment",
         "lodging",
         "point_of_interest"
       ],
-      "website": "http://www.langhamhotels.com/en/the-langham/london/?htl=tllon&src=organic&eng=google&size=na&cid=hotel_yext_profile&y_source=1_MTAxMjgwNTktNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+      "website": "https://www.guardsmanhotel.com/"
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Virgin Hotels London-Shoreditch\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Virgin Hotels London-Shoreditch Preferred Hotels & Resorts Hotel\", \"Virgin Hotels London-Shoreditch Preferred Hotels & Resorts Resort\", \"Virgin Hotels London-Shoreditch Preferred Hotels & Resorts\", \"Virgin Hotels London-Shoreditch Preferred Hotels & Resorts London, England Hotel\", \"Virgin Hotels London-Shoreditch Preferred Hotels & Resorts London, England Resort\", \"Virgin Hotels London-Shoreditch Preferred Hotels & Resorts London, England\", \"Virgin Hotels London-Shoreditch Hilton Hotel\", \"Virgin Hotels London-Shoreditch Hilton Resort\", \"Virgin Hotels London-Shoreditch Hilton\", \"Virgin Hotels London-Shoreditch Hilton London, England Hotel\", \"Virgin Hotels London-Shoreditch Hilton London, England Resort\", \"Virgin Hotels London-Shoreditch Hilton London, England\", \"Virgin Hotels London shoreditch Preferred Hotels & Resorts Hotel\", \"Virgin Hotels London shoreditch Preferred Hotels & Resorts Resort\", \"Virgin Hotels London shoreditch Preferred Hotels & Resorts\", \"Virgin Hotels London shoreditch Preferred Hotels & Resorts London, England Hotel\", \"Virgin Hotels London shoreditch Preferred Hotels & Resorts London, England Resort\", \"Virgin Hotels London shoreditch Preferred Hotels & Resorts London, England\", \"Virgin Hotels London shoreditch Hilton Hotel\", \"Virgin Hotels London shoreditch Hilton Resort\", \"Virgin Hotels London shoreditch Hilton\", \"Virgin Hotels London shoreditch Hilton London, England Hotel\", \"Virgin Hotels London shoreditch Hilton London, England Resort\", \"Virgin Hotels London shoreditch Hilton London, England\", \"Virgin Hotels London-Shoreditch Hotel\", \"Virgin Hotels London-Shoreditch Resort\", \"Virgin Hotels London-Shoreditch\", \"Virgin Hotels London-Shoreditch London, England Hotel\", \"Virgin Hotels London-Shoreditch London, England Resort\", \"Virgin Hotels London-Shoreditch London, England\"], \"v\": 3}": {
@@ -163161,12 +163316,12 @@
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"W Fort Lauderdale Beach\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"W Fort Lauderdale Beach W Hotels Hotel\", \"W Fort Lauderdale Beach W Hotels Resort\", \"W Fort Lauderdale Beach W Hotels\", \"W Fort Lauderdale Beach W Hotels Fort Lauderdale, Florida US Hotel\", \"W Fort Lauderdale Beach W Hotels Fort Lauderdale, Florida US Resort\", \"W Fort Lauderdale Beach W Hotels Fort Lauderdale, Florida US\", \"W Fort Lauderdale Beach Hilton Hotel\", \"W Fort Lauderdale Beach Hilton Resort\", \"W Fort Lauderdale Beach Hilton\", \"W Fort Lauderdale Beach Hilton Fort Lauderdale, Florida US Hotel\", \"W Fort Lauderdale Beach Hilton Fort Lauderdale, Florida US Resort\", \"W Fort Lauderdale Beach Hilton Fort Lauderdale, Florida US\", \"W Fort Lauderdale Beach Hotel\", \"W Fort Lauderdale Beach Resort\", \"W Fort Lauderdale Beach\", \"W Fort Lauderdale Beach Fort Lauderdale, Florida US Hotel\", \"W Fort Lauderdale Beach Fort Lauderdale, Florida US Resort\", \"W Fort Lauderdale Beach Fort Lauderdale, Florida US\"], \"v\": 3}": {
-    "lat": 26.1308735,
-    "lon": -80.10422319999999,
-    "formatted_address": "551 N Fort Lauderdale Beach Blvd, Fort Lauderdale, FL 33304, USA",
+    "lat": 26.1285006,
+    "lon": -80.1041804,
+    "formatted_address": "401 N Fort Lauderdale Beach Blvd, Fort Lauderdale, FL 33304, USA",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJYzGj5NMB2YgRMg7lRxEE1is",
+    "place_id": "ChIJGUenndMB2YgRXAv5v3k3YPg",
     "types": [
       "establishment",
       "lodging",
@@ -163175,31 +163330,31 @@
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "551 N Fort Lauderdale Beach Blvd, Fort Lauderdale, FL 33304, USA",
+      "formatted_address": "401 N Fort Lauderdale Beach Blvd, Fort Lauderdale, FL 33304, USA",
       "geometry": {
         "location": {
-          "lat": 26.1308735,
-          "lng": -80.10422319999999
+          "lat": 26.1285006,
+          "lng": -80.1041804
         },
         "viewport": {
           "northeast": {
-            "lat": 26.1322588802915,
-            "lng": -80.10247251970848
+            "lat": 26.1296052302915,
+            "lng": -80.10298636970849
           },
           "southwest": {
-            "lat": 26.1295609197085,
-            "lng": -80.10517048029149
+            "lat": 26.1269072697085,
+            "lng": -80.10568433029151
           }
         }
       },
-      "name": "Conrad Fort Lauderdale Beach",
-      "place_id": "ChIJYzGj5NMB2YgRMg7lRxEE1is",
+      "name": "W Fort Lauderdale Beach",
+      "place_id": "ChIJGUenndMB2YgRXAv5v3k3YPg",
       "types": [
         "establishment",
         "lodging",
         "point_of_interest"
       ],
-      "website": "https://www.hilton.com/en/hotels/fllcici-conrad-fort-lauderdale-beach/?SEO_id=GMB-AMER-CN-FLLCICI&y_source=1_ODIyMDkyMC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+      "website": "https://www.marriott.com/en-us/hotels/fllwh-w-fort-lauderdale-beach/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"W Bali - Seminyak\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"W Bali - Seminyak W Hotels Hotel\", \"W Bali - Seminyak W Hotels Resort\", \"W Bali - Seminyak W Hotels\", \"W Bali - Seminyak W Hotels Seminyak, Indonesia Hotel\", \"W Bali - Seminyak W Hotels Seminyak, Indonesia Resort\", \"W Bali - Seminyak W Hotels Seminyak, Indonesia\", \"W Bali - Seminyak Hilton Hotel\", \"W Bali - Seminyak Hilton Resort\", \"W Bali - Seminyak Hilton\", \"W Bali - Seminyak Hilton Seminyak, Indonesia Hotel\", \"W Bali - Seminyak Hilton Seminyak, Indonesia Resort\", \"W Bali - Seminyak Hilton Seminyak, Indonesia\", \"W Bali Seminyak W Hotels Hotel\", \"W Bali Seminyak W Hotels Resort\", \"W Bali Seminyak W Hotels\", \"W Bali Seminyak W Hotels Seminyak, Indonesia Hotel\", \"W Bali Seminyak W Hotels Seminyak, Indonesia Resort\", \"W Bali Seminyak W Hotels Seminyak, Indonesia\", \"W Bali Seminyak Hilton Hotel\", \"W Bali Seminyak Hilton Resort\", \"W Bali Seminyak Hilton\", \"W Bali Seminyak Hilton Seminyak, Indonesia Hotel\", \"W Bali Seminyak Hilton Seminyak, Indonesia Resort\", \"W Bali Seminyak Hilton Seminyak, Indonesia\", \"W Bali - Seminyak Hotel\", \"W Bali - Seminyak Resort\", \"W Bali - Seminyak\", \"W Bali - Seminyak Seminyak, Indonesia Hotel\", \"W Bali - Seminyak Seminyak, Indonesia Resort\", \"W Bali - Seminyak Seminyak, Indonesia\"], \"v\": 3}": {

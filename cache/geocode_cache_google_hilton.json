@@ -19173,47 +19173,45 @@
     }
   },
   "{\"brand\": \"Hilton Hotels & Resorts\", \"hotel_name\": \"Hilton Dubai The Walk\", \"input_format\": \"hilton\", \"provider\": \"google_places_first\", \"queries\": [\"Hilton Dubai The Walk Hilton Hotels & Resorts Hotel\", \"Hilton Dubai The Walk Hilton Hotels & Resorts Resort\", \"Hilton Dubai The Walk Hilton Hotels & Resorts\", \"Hilton Dubai The Walk Hilton Hotel\", \"Hilton Dubai The Walk Hilton Resort\", \"Hilton Dubai The Walk Hilton\", \"dxbbrhi Hilton dubai walk Hilton Hotels & Resorts Hotel\", \"dxbbrhi Hilton dubai walk Hilton Hotels & Resorts Resort\", \"dxbbrhi Hilton dubai walk Hilton Hotels & Resorts\", \"dxbbrhi Hilton dubai walk Hilton Hotel\", \"dxbbrhi Hilton dubai walk Hilton Resort\", \"dxbbrhi Hilton dubai walk Hilton\", \"Hilton Dubai The Walk Hotel\", \"Hilton Dubai The Walk Resort\", \"Hilton Dubai The Walk\"], \"v\": 3}": {
-    "lat": 25.1057115,
-    "lon": 55.147307,
-    "formatted_address": "Palm West Beach - The Palm Jumeirah - Dubai - United Arab Emirates",
+    "lat": 25.0782225,
+    "lon": 55.1345563,
+    "formatted_address": "Tower B - The Walk - Marsa Dubai - Jumeirah Beach Residence - Dubai - United Arab Emirates",
     "provider": "google_places",
     "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJl4gaDFhrXz4RQg1McAKQOMw",
+    "place_id": "ChIJP-9NbQ5CXz4R0Wg66uejtYk",
     "types": [
       "establishment",
       "lodging",
-      "point_of_interest",
-      "spa"
+      "point_of_interest"
     ],
     "partial_match": false,
     "raw": {
       "business_status": "OPERATIONAL",
-      "formatted_address": "Palm West Beach - The Palm Jumeirah - Dubai - United Arab Emirates",
+      "formatted_address": "Tower B - The Walk - Marsa Dubai - Jumeirah Beach Residence - Dubai - United Arab Emirates",
       "geometry": {
         "location": {
-          "lat": 25.1057115,
-          "lng": 55.147307
+          "lat": 25.0782225,
+          "lng": 55.1345563
         },
         "viewport": {
           "northeast": {
-            "lat": 25.1072171802915,
-            "lng": 55.1485174302915
+            "lat": 25.0795860802915,
+            "lng": 55.1358044302915
           },
           "southwest": {
-            "lat": 25.10451921970849,
-            "lng": 55.1458194697085
+            "lat": 25.0768881197085,
+            "lng": 55.1331064697085
           }
         }
       },
-      "name": "Hilton Dubai Palm Jumeirah",
-      "place_id": "ChIJl4gaDFhrXz4RQg1McAKQOMw",
+      "name": "Hilton Dubai The Walk",
+      "place_id": "ChIJP-9NbQ5CXz4R0Wg66uejtYk",
       "types": [
         "establishment",
         "lodging",
-        "point_of_interest",
-        "spa"
+        "point_of_interest"
       ],
-      "website": "https://www.hilton.com/en/hotels/dxbpjhi-hilton-dubai-palm-jumeirah/?SEO_id=GMB-EMEA-HI-DXBPJHI"
+      "website": "https://www.hilton.com/en/hotels/dxbbrhi-hilton-dubai-the-walk/?SEO_id=GMB-EMEA-HI-DXBBRHI"
     }
   },
   "{\"brand\": \"Hilton Hotels & Resorts\", \"hotel_name\": \"Hilton Fiji Beach Resort and Spa\", \"input_format\": \"hilton\", \"provider\": \"google_places_first\", \"queries\": [\"Hilton Fiji Beach Resort and Spa Hilton Hotels & Resorts Hotel\", \"Hilton Fiji Beach Resort and Spa Hilton Hotels & Resorts Resort\", \"Hilton Fiji Beach Resort and Spa Hilton Hotels & Resorts\", \"Hilton Fiji Beach Resort and Spa Hilton Hotel\", \"Hilton Fiji Beach Resort and Spa Hilton Resort\", \"Hilton Fiji Beach Resort and Spa Hilton\", \"nanhihi Hilton fiji beach resort spa Hilton Hotels & Resorts Hotel\", \"nanhihi Hilton fiji beach resort spa Hilton Hotels & Resorts Resort\", \"nanhihi Hilton fiji beach resort spa Hilton Hotels & Resorts\", \"nanhihi Hilton fiji beach resort spa Hilton Hotel\", \"nanhihi Hilton fiji beach resort spa Hilton Resort\", \"nanhihi Hilton fiji beach resort spa Hilton\", \"Hilton Fiji Beach Resort and Spa Hotel\", \"Hilton Fiji Beach Resort and Spa Resort\", \"Hilton Fiji Beach Resort and Spa\"], \"v\": 3}": {
