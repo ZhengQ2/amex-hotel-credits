@@ -214750,5 +214750,130 @@
       ],
       "website": "https://lareserve-zurich.com/"
     }
+  },
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Langham Huntington, Pasadena, Los Angeles\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Langham Huntington, Pasadena, Los Angeles Langham Hotels and Resorts Hotel\", \"Langham Huntington, Pasadena, Los Angeles Langham Hotels and Resorts Resort\", \"Langham Huntington, Pasadena, Los Angeles Langham Hotels and Resorts\", \"Langham Huntington, Pasadena, Los Angeles Langham Hotels and Resorts Pasadena, California US Hotel\", \"Langham Huntington, Pasadena, Los Angeles Langham Hotels and Resorts Pasadena, California US Resort\", \"Langham Huntington, Pasadena, Los Angeles Langham Hotels and Resorts Pasadena, California US\", \"Langham Huntington, Pasadena, Los Angeles Hilton Hotel\", \"Langham Huntington, Pasadena, Los Angeles Hilton Resort\", \"Langham Huntington, Pasadena, Los Angeles Hilton\", \"Langham Huntington, Pasadena, Los Angeles Hilton Pasadena, California US Hotel\", \"Langham Huntington, Pasadena, Los Angeles Hilton Pasadena, California US Resort\", \"Langham Huntington, Pasadena, Los Angeles Hilton Pasadena, California US\", \"Langham Huntington Pasadena Los Angeles Langham Hotels and Resorts Hotel\", \"Langham Huntington Pasadena Los Angeles Langham Hotels and Resorts Resort\", \"Langham Huntington Pasadena Los Angeles Langham Hotels and Resorts\", \"Langham Huntington Pasadena Los Angeles Langham Hotels and Resorts Pasadena, California US Hotel\", \"Langham Huntington Pasadena Los Angeles Langham Hotels and Resorts Pasadena, California US Resort\", \"Langham Huntington Pasadena Los Angeles Langham Hotels and Resorts Pasadena, California US\", \"Langham Huntington Pasadena Los Angeles Hilton Hotel\", \"Langham Huntington Pasadena Los Angeles Hilton Resort\", \"Langham Huntington Pasadena Los Angeles Hilton\", \"Langham Huntington Pasadena Los Angeles Hilton Pasadena, California US Hotel\", \"Langham Huntington Pasadena Los Angeles Hilton Pasadena, California US Resort\", \"Langham Huntington Pasadena Los Angeles Hilton Pasadena, California US\", \"Langham Huntington, Pasadena, Los Angeles Hotel\", \"Langham Huntington, Pasadena, Los Angeles Resort\", \"Langham Huntington, Pasadena, Los Angeles\", \"Langham Huntington, Pasadena, Los Angeles Pasadena, California US Hotel\", \"Langham Huntington, Pasadena, Los Angeles Pasadena, California US Resort\", \"Langham Huntington, Pasadena, Los Angeles Pasadena, California US\"], \"v\": 3}": {
+    "lat": 34.1208521,
+    "lon": -118.1333997,
+    "formatted_address": "1401 S Oak Knoll Ave, Pasadena, CA 91106, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJw-P2b77EwoARMLLi0Xxs97E",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "1401 S Oak Knoll Ave, Pasadena, CA 91106, USA",
+      "geometry": {
+        "location": {
+          "lat": 34.1208521,
+          "lng": -118.1333997
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 34.1222088302915,
+            "lng": -118.1320311197085
+          },
+          "southwest": {
+            "lat": 34.1195108697085,
+            "lng": -118.1347290802915
+          }
+        }
+      },
+      "name": "The Langham Huntington, Pasadena",
+      "place_id": "ChIJw-P2b77EwoARMLLi0Xxs97E",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "http://www.langhamhotels.com/en/the-langham/pasadena/?htl=tllax&src=organic&eng=google&size=na&cid=yext_profile&y_source=1_MTAwNjI1OTQtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+    }
+  },
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"One&Only Le Saint G\\u00e9ran\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"One&Only Le Saint G\\u00e9ran One&Only Hotel\", \"One&Only Le Saint G\\u00e9ran One&Only Resort\", \"One&Only Le Saint G\\u00e9ran One&Only\", \"One&Only Le Saint G\\u00e9ran One&Only Flacq, Mauritius Hotel\", \"One&Only Le Saint G\\u00e9ran One&Only Flacq, Mauritius Resort\", \"One&Only Le Saint G\\u00e9ran One&Only Flacq, Mauritius\", \"One&Only Le Saint G\\u00e9ran Hilton Hotel\", \"One&Only Le Saint G\\u00e9ran Hilton Resort\", \"One&Only Le Saint G\\u00e9ran Hilton\", \"One&Only Le Saint G\\u00e9ran Hilton Flacq, Mauritius Hotel\", \"One&Only Le Saint G\\u00e9ran Hilton Flacq, Mauritius Resort\", \"One&Only Le Saint G\\u00e9ran Hilton Flacq, Mauritius\", \"Oneonly Le Saint Geran One&Only Hotel\", \"Oneonly Le Saint Geran One&Only Resort\", \"Oneonly Le Saint Geran One&Only\", \"Oneonly Le Saint Geran One&Only Flacq, Mauritius Hotel\", \"Oneonly Le Saint Geran One&Only Flacq, Mauritius Resort\", \"Oneonly Le Saint Geran One&Only Flacq, Mauritius\", \"Oneonly Le Saint Geran Hilton Hotel\", \"Oneonly Le Saint Geran Hilton Resort\", \"Oneonly Le Saint Geran Hilton\", \"Oneonly Le Saint Geran Hilton Flacq, Mauritius Hotel\", \"Oneonly Le Saint Geran Hilton Flacq, Mauritius Resort\", \"Oneonly Le Saint Geran Hilton Flacq, Mauritius\", \"One&Only Le Saint G\\u00e9ran Hotel\", \"One&Only Le Saint G\\u00e9ran Resort\", \"One&Only Le Saint G\\u00e9ran\", \"One&Only Le Saint G\\u00e9ran Flacq, Mauritius Hotel\", \"One&Only Le Saint G\\u00e9ran Flacq, Mauritius Resort\", \"One&Only Le Saint G\\u00e9ran Flacq, Mauritius\"], \"v\": 3}": {
+    "lat": -20.1605098,
+    "lon": 57.7562809,
+    "formatted_address": "Pointe de Flacq, Poste de Flacq 41518, Mauritius",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJvWg2rBL8fCERLclUxOarcBg",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Pointe de Flacq, Poste de Flacq 41518, Mauritius",
+      "geometry": {
+        "location": {
+          "lat": -20.1605098,
+          "lng": 57.7562809
+        },
+        "viewport": {
+          "northeast": {
+            "lat": -20.1593358697085,
+            "lng": 57.7577773302915
+          },
+          "southwest": {
+            "lat": -20.1620338302915,
+            "lng": 57.75507936970849
+          }
+        }
+      },
+      "name": "One&Only Le Saint Géran",
+      "place_id": "ChIJvWg2rBL8fCERLclUxOarcBg",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.oneandonlyresorts.com/le-saint-geran?utm_medium=organic-search&utm_source=gbp&utm_campaign=gbp_ao_y_oolsg_row_wt__ao__kz&utm_content=__&utm_term=one-and-only-le-saint-geran&utm_id=yifxhp"
+    }
+  },
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"The Sanchaya\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Sanchaya The Leading Hotels of the World Hotel\", \"The Sanchaya The Leading Hotels of the World Resort\", \"The Sanchaya The Leading Hotels of the World\", \"The Sanchaya The Leading Hotels of the World Bintan, Indonesia Hotel\", \"The Sanchaya The Leading Hotels of the World Bintan, Indonesia Resort\", \"The Sanchaya The Leading Hotels of the World Bintan, Indonesia\", \"The Sanchaya Hilton Hotel\", \"The Sanchaya Hilton Resort\", \"The Sanchaya Hilton\", \"The Sanchaya Hilton Bintan, Indonesia Hotel\", \"The Sanchaya Hilton Bintan, Indonesia Resort\", \"The Sanchaya Hilton Bintan, Indonesia\", \"The Sanchaya Hotel\", \"The Sanchaya Resort\", \"The Sanchaya\", \"The Sanchaya Bintan, Indonesia Hotel\", \"The Sanchaya Bintan, Indonesia Resort\", \"The Sanchaya Bintan, Indonesia\"], \"v\": 3}": {
+    "lat": 1.1774665,
+    "lon": 104.3682292,
+    "formatted_address": "Lagoi Bay, Jl. Gurindam Duabelas No.Plot 5, Sebong Lagoi, Kec. Tlk. Sebong, Kabupaten Bintan, Kepulauan Riau 29155, Indonesia",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJKXlN8grW2zERrN4heoRCOp4",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Lagoi Bay, Jl. Gurindam Duabelas No.Plot 5, Sebong Lagoi, Kec. Tlk. Sebong, Kabupaten Bintan, Kepulauan Riau 29155, Indonesia",
+      "geometry": {
+        "location": {
+          "lat": 1.1774665,
+          "lng": 104.3682292
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 1.178678580291502,
+            "lng": 104.3696412802915
+          },
+          "southwest": {
+            "lat": 1.175980619708498,
+            "lng": 104.3669433197085
+          }
+        }
+      },
+      "name": "The Sanchaya - The Leading Hotels of The World",
+      "place_id": "ChIJKXlN8grW2zERrN4heoRCOp4",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ]
+    }
   }
 }

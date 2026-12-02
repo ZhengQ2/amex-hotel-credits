@@ -101405,48 +101405,6 @@
       "website": "https://www.ihg.com/intercontinental/hotels/us/en/tokyo/tyohc/hoteldetail?cm_mmc=GoogleMaps-_-IC-_-JP-_-TYOHC"
     }
   },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"The Strings by InterContinental Tokyo\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Strings by InterContinental Tokyo IHG Hotels & Resorts Hotel\", \"The Strings by InterContinental Tokyo IHG Hotels & Resorts Resort\", \"The Strings by InterContinental Tokyo IHG Hotels & Resorts\", \"The Strings by InterContinental Tokyo IHG Hotels & Resorts Tokyo, Japan Hotel\", \"The Strings by InterContinental Tokyo IHG Hotels & Resorts Tokyo, Japan Resort\", \"The Strings by InterContinental Tokyo IHG Hotels & Resorts Tokyo, Japan\", \"The Strings by InterContinental Tokyo Hilton Hotel\", \"The Strings by InterContinental Tokyo Hilton Resort\", \"The Strings by InterContinental Tokyo Hilton\", \"The Strings by InterContinental Tokyo Hilton Tokyo, Japan Hotel\", \"The Strings by InterContinental Tokyo Hilton Tokyo, Japan Resort\", \"The Strings by InterContinental Tokyo Hilton Tokyo, Japan\", \"Strings Intercontinental Tokyo IHG Hotels & Resorts Hotel\", \"Strings Intercontinental Tokyo IHG Hotels & Resorts Resort\", \"Strings Intercontinental Tokyo IHG Hotels & Resorts\", \"Strings Intercontinental Tokyo IHG Hotels & Resorts Tokyo, Japan Hotel\", \"Strings Intercontinental Tokyo IHG Hotels & Resorts Tokyo, Japan Resort\", \"Strings Intercontinental Tokyo IHG Hotels & Resorts Tokyo, Japan\", \"Strings Intercontinental Tokyo Hilton Hotel\", \"Strings Intercontinental Tokyo Hilton Resort\", \"Strings Intercontinental Tokyo Hilton\", \"Strings Intercontinental Tokyo Hilton Tokyo, Japan Hotel\", \"Strings Intercontinental Tokyo Hilton Tokyo, Japan Resort\", \"Strings Intercontinental Tokyo Hilton Tokyo, Japan\", \"The Strings by InterContinental Tokyo Hotel\", \"The Strings by InterContinental Tokyo Resort\", \"The Strings by InterContinental Tokyo\", \"The Strings by InterContinental Tokyo Tokyo, Japan Hotel\", \"The Strings by InterContinental Tokyo Tokyo, Japan Resort\", \"The Strings by InterContinental Tokyo Tokyo, Japan\"], \"v\": 3}": {
-    "lat": 35.6278741,
-    "lon": 139.74077,
-    "formatted_address": "2-16, F Shinagawa East One Tower, 32, ２丁目-26-1 港南 港区 東京都 108-8282, Japan",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJn_YF4VqKGGAROenyMwD_ico",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "2-16, F Shinagawa East One Tower, 32, ２丁目-26-1 港南 港区 東京都 108-8282, Japan",
-      "geometry": {
-        "location": {
-          "lat": 35.6278741,
-          "lng": 139.74077
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 35.6291100302915,
-            "lng": 139.7418200802915
-          },
-          "southwest": {
-            "lat": 35.6264120697085,
-            "lng": 139.7391221197085
-          }
-        }
-      },
-      "name": "InterContinental the Strings Tokyo by IHG",
-      "place_id": "ChIJn_YF4VqKGGAROenyMwD_ico",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.ihg.com/intercontinental/hotels/us/en/tokyo/tyose/hoteldetail?cm_mmc=GoogleMaps-_-IC-_-JP-_-TYOSE"
-    }
-  },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"InterContinental Washington D.C. - The Wharf\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"InterContinental Washington D.C. - The Wharf IHG Hotels & Resorts Hotel\", \"InterContinental Washington D.C. - The Wharf IHG Hotels & Resorts Resort\", \"InterContinental Washington D.C. - The Wharf IHG Hotels & Resorts\", \"InterContinental Washington D.C. - The Wharf IHG Hotels & Resorts Washington, District of Columbia US Hotel\", \"InterContinental Washington D.C. - The Wharf IHG Hotels & Resorts Washington, District of Columbia US Resort\", \"InterContinental Washington D.C. - The Wharf IHG Hotels & Resorts Washington, District of Columbia US\", \"InterContinental Washington D.C. - The Wharf Hilton Hotel\", \"InterContinental Washington D.C. - The Wharf Hilton Resort\", \"InterContinental Washington D.C. - The Wharf Hilton\", \"InterContinental Washington D.C. - The Wharf Hilton Washington, District of Columbia US Hotel\", \"InterContinental Washington D.C. - The Wharf Hilton Washington, District of Columbia US Resort\", \"InterContinental Washington D.C. - The Wharf Hilton Washington, District of Columbia US\", \"Intercontinental Washington Dc Wharf IHG Hotels & Resorts Hotel\", \"Intercontinental Washington Dc Wharf IHG Hotels & Resorts Resort\", \"Intercontinental Washington Dc Wharf IHG Hotels & Resorts\", \"Intercontinental Washington Dc Wharf IHG Hotels & Resorts Washington, District of Columbia US Hotel\", \"Intercontinental Washington Dc Wharf IHG Hotels & Resorts Washington, District of Columbia US Resort\", \"Intercontinental Washington Dc Wharf IHG Hotels & Resorts Washington, District of Columbia US\", \"Intercontinental Washington Dc Wharf Hilton Hotel\", \"Intercontinental Washington Dc Wharf Hilton Resort\", \"Intercontinental Washington Dc Wharf Hilton\", \"Intercontinental Washington Dc Wharf Hilton Washington, District of Columbia US Hotel\", \"Intercontinental Washington Dc Wharf Hilton Washington, District of Columbia US Resort\", \"Intercontinental Washington Dc Wharf Hilton Washington, District of Columbia US\", \"InterContinental Washington D.C. - The Wharf Hotel\", \"InterContinental Washington D.C. - The Wharf Resort\", \"InterContinental Washington D.C. - The Wharf\", \"InterContinental Washington D.C. - The Wharf Washington, District of Columbia US Hotel\", \"InterContinental Washington D.C. - The Wharf Washington, District of Columbia US Resort\", \"InterContinental Washington D.C. - The Wharf Washington, District of Columbia US\"], \"v\": 3}": {
     "lat": 38.8793442,
     "lon": -77.02497149999999,
@@ -147689,48 +147647,6 @@
       "website": "https://www.ihg.com/intercontinental/hotels/us/en/tokyo/tyohc/hoteldetail?cm_mmc=GoogleMaps-_-IC-_-JP-_-TYOHC"
     }
   },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"The Strings by InterContinental Tokyo by IHG\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Strings by InterContinental Tokyo by IHG IHG Hotels & Resorts Hotel\", \"The Strings by InterContinental Tokyo by IHG IHG Hotels & Resorts Resort\", \"The Strings by InterContinental Tokyo by IHG IHG Hotels & Resorts\", \"The Strings by InterContinental Tokyo by IHG IHG Hotels & Resorts Tokyo, Japan Hotel\", \"The Strings by InterContinental Tokyo by IHG IHG Hotels & Resorts Tokyo, Japan Resort\", \"The Strings by InterContinental Tokyo by IHG IHG Hotels & Resorts Tokyo, Japan\", \"The Strings by InterContinental Tokyo by IHG Hilton Hotel\", \"The Strings by InterContinental Tokyo by IHG Hilton Resort\", \"The Strings by InterContinental Tokyo by IHG Hilton\", \"The Strings by InterContinental Tokyo by IHG Hilton Tokyo, Japan Hotel\", \"The Strings by InterContinental Tokyo by IHG Hilton Tokyo, Japan Resort\", \"The Strings by InterContinental Tokyo by IHG Hilton Tokyo, Japan\", \"Strings Intercontinental Tokyo Ihg IHG Hotels & Resorts Hotel\", \"Strings Intercontinental Tokyo Ihg IHG Hotels & Resorts Resort\", \"Strings Intercontinental Tokyo Ihg IHG Hotels & Resorts\", \"Strings Intercontinental Tokyo Ihg IHG Hotels & Resorts Tokyo, Japan Hotel\", \"Strings Intercontinental Tokyo Ihg IHG Hotels & Resorts Tokyo, Japan Resort\", \"Strings Intercontinental Tokyo Ihg IHG Hotels & Resorts Tokyo, Japan\", \"Strings Intercontinental Tokyo Ihg Hilton Hotel\", \"Strings Intercontinental Tokyo Ihg Hilton Resort\", \"Strings Intercontinental Tokyo Ihg Hilton\", \"Strings Intercontinental Tokyo Ihg Hilton Tokyo, Japan Hotel\", \"Strings Intercontinental Tokyo Ihg Hilton Tokyo, Japan Resort\", \"Strings Intercontinental Tokyo Ihg Hilton Tokyo, Japan\", \"The Strings by InterContinental Tokyo by IHG Hotel\", \"The Strings by InterContinental Tokyo by IHG Resort\", \"The Strings by InterContinental Tokyo by IHG\", \"The Strings by InterContinental Tokyo by IHG Tokyo, Japan Hotel\", \"The Strings by InterContinental Tokyo by IHG Tokyo, Japan Resort\", \"The Strings by InterContinental Tokyo by IHG Tokyo, Japan\"], \"v\": 3}": {
-    "lat": 35.6278741,
-    "lon": 139.74077,
-    "formatted_address": "2-16, F Shinagawa East One Tower, 32, ２丁目-26-1 港南 港区 東京都 108-8282, Japan",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJn_YF4VqKGGAROenyMwD_ico",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "2-16, F Shinagawa East One Tower, 32, ２丁目-26-1 港南 港区 東京都 108-8282, Japan",
-      "geometry": {
-        "location": {
-          "lat": 35.6278741,
-          "lng": 139.74077
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 35.6291100302915,
-            "lng": 139.7418200802915
-          },
-          "southwest": {
-            "lat": 35.6264120697085,
-            "lng": 139.7391221197085
-          }
-        }
-      },
-      "name": "InterContinental the Strings Tokyo by IHG",
-      "place_id": "ChIJn_YF4VqKGGAROenyMwD_ico",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.ihg.com/intercontinental/hotels/us/en/tokyo/tyose/hoteldetail?cm_mmc=GoogleMaps-_-IC-_-JP-_-TYOSE"
-    }
-  },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"InterContinental Washington D.C. - The Wharf by IHG\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"InterContinental Washington D.C. - The Wharf by IHG IHG Hotels & Resorts Hotel\", \"InterContinental Washington D.C. - The Wharf by IHG IHG Hotels & Resorts Resort\", \"InterContinental Washington D.C. - The Wharf by IHG IHG Hotels & Resorts\", \"InterContinental Washington D.C. - The Wharf by IHG IHG Hotels & Resorts Washington, District of Columbia US Hotel\", \"InterContinental Washington D.C. - The Wharf by IHG IHG Hotels & Resorts Washington, District of Columbia US Resort\", \"InterContinental Washington D.C. - The Wharf by IHG IHG Hotels & Resorts Washington, District of Columbia US\", \"InterContinental Washington D.C. - The Wharf by IHG Hilton Hotel\", \"InterContinental Washington D.C. - The Wharf by IHG Hilton Resort\", \"InterContinental Washington D.C. - The Wharf by IHG Hilton\", \"InterContinental Washington D.C. - The Wharf by IHG Hilton Washington, District of Columbia US Hotel\", \"InterContinental Washington D.C. - The Wharf by IHG Hilton Washington, District of Columbia US Resort\", \"InterContinental Washington D.C. - The Wharf by IHG Hilton Washington, District of Columbia US\", \"Intercontinental Washington Dc Wharf Ihg IHG Hotels & Resorts Hotel\", \"Intercontinental Washington Dc Wharf Ihg IHG Hotels & Resorts Resort\", \"Intercontinental Washington Dc Wharf Ihg IHG Hotels & Resorts\", \"Intercontinental Washington Dc Wharf Ihg IHG Hotels & Resorts Washington, District of Columbia US Hotel\", \"Intercontinental Washington Dc Wharf Ihg IHG Hotels & Resorts Washington, District of Columbia US Resort\", \"Intercontinental Washington Dc Wharf Ihg IHG Hotels & Resorts Washington, District of Columbia US\", \"Intercontinental Washington Dc Wharf Ihg Hilton Hotel\", \"Intercontinental Washington Dc Wharf Ihg Hilton Resort\", \"Intercontinental Washington Dc Wharf Ihg Hilton\", \"Intercontinental Washington Dc Wharf Ihg Hilton Washington, District of Columbia US Hotel\", \"Intercontinental Washington Dc Wharf Ihg Hilton Washington, District of Columbia US Resort\", \"Intercontinental Washington Dc Wharf Ihg Hilton Washington, District of Columbia US\", \"InterContinental Washington D.C. - The Wharf by IHG Hotel\", \"InterContinental Washington D.C. - The Wharf by IHG Resort\", \"InterContinental Washington D.C. - The Wharf by IHG\", \"InterContinental Washington D.C. - The Wharf by IHG Washington, District of Columbia US Hotel\", \"InterContinental Washington D.C. - The Wharf by IHG Washington, District of Columbia US Resort\", \"InterContinental Washington D.C. - The Wharf by IHG Washington, District of Columbia US\"], \"v\": 3}": {
     "lat": 38.8793442,
     "lon": -77.02497149999999,
@@ -164239,6 +164155,268 @@
         "point_of_interest"
       ],
       "website": "https://www.themayfairhotel.co.uk/"
+    }
+  },
+  "{\"brand\": \"THC\", \"hotel_name\": \"Montauk Yacht Club\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Montauk Yacht Club\"], \"v\": 3}": null,
+  "{\"brand\": \"THC\", \"hotel_name\": \"Intercontinental Tokyo Shinagawa\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Intercontinental Tokyo Shinagawa\"], \"v\": 3}": null,
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Montauk Yacht Club\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Montauk Yacht Club Hotel\", \"Montauk Yacht Club Resort\", \"Montauk Yacht Club\", \"Montauk Yacht Club Montauk, New York US Hotel\", \"Montauk Yacht Club Montauk, New York US Resort\", \"Montauk Yacht Club Montauk, New York US\"], \"v\": 3}": {
+    "lat": 41.0691804,
+    "lon": -71.9325127,
+    "formatted_address": "32 Star Island Rd, Montauk, NY 11954, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJ_afXehxV74kR-x2fhiGPvJo",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "CLOSED_TEMPORARILY",
+      "formatted_address": "32 Star Island Rd, Montauk, NY 11954, USA",
+      "geometry": {
+        "location": {
+          "lat": 41.0691804,
+          "lng": -71.9325127
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 41.07078853029149,
+            "lng": -71.9318526197085
+          },
+          "southwest": {
+            "lat": 41.0680905697085,
+            "lng": -71.93455058029151
+          }
+        }
+      },
+      "name": "Montauk Yacht Club",
+      "place_id": "ChIJ_afXehxV74kR-x2fhiGPvJo",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://montaukyachtclub.com/"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Domes Aulus Elounda, All-Inclusive Resort, Curio Collection by Hilton - Adults Only\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Domes Aulus Elounda, All-Inclusive Resort, Curio Collection by Hilton - Adults Only Curio Collection Hotel\", \"Domes Aulus Elounda, All-Inclusive Resort, Curio Collection by Hilton - Adults Only Curio Collection Resort\", \"Domes Aulus Elounda, All-Inclusive Resort, Curio Collection by Hilton - Adults Only Curio Collection\", \"Domes Aulus Elounda, All-Inclusive Resort, Curio Collection by Hilton - Adults Only Curio Collection Elounda, Greece Hotel\", \"Domes Aulus Elounda, All-Inclusive Resort, Curio Collection by Hilton - Adults Only Curio Collection Elounda, Greece Resort\", \"Domes Aulus Elounda, All-Inclusive Resort, Curio Collection by Hilton - Adults Only Curio Collection Elounda, Greece\", \"Domes Aulus Elounda, All-Inclusive Resort, Curio Collection by Hilton - Adults Only Hilton Hotel\", \"Domes Aulus Elounda, All-Inclusive Resort, Curio Collection by Hilton - Adults Only Hilton Resort\", \"Domes Aulus Elounda, All-Inclusive Resort, Curio Collection by Hilton - Adults Only Hilton\", \"Domes Aulus Elounda, All-Inclusive Resort, Curio Collection by Hilton - Adults Only Hilton Elounda, Greece Hotel\", \"Domes Aulus Elounda, All-Inclusive Resort, Curio Collection by Hilton - Adults Only Hilton Elounda, Greece Resort\", \"Domes Aulus Elounda, All-Inclusive Resort, Curio Collection by Hilton - Adults Only Hilton Elounda, Greece\", \"Domes Aulus Elounda All inclusive Resort Curio Collection Hilton Adults Only Curio Collection Hotel\", \"Domes Aulus Elounda All inclusive Resort Curio Collection Hilton Adults Only Curio Collection Resort\", \"Domes Aulus Elounda All inclusive Resort Curio Collection Hilton Adults Only Curio Collection\", \"Domes Aulus Elounda All inclusive Resort Curio Collection Hilton Adults Only Curio Collection Elounda, Greece Hotel\", \"Domes Aulus Elounda All inclusive Resort Curio Collection Hilton Adults Only Curio Collection Elounda, Greece Resort\", \"Domes Aulus Elounda All inclusive Resort Curio Collection Hilton Adults Only Curio Collection Elounda, Greece\", \"Domes Aulus Elounda All inclusive Resort Curio Collection Hilton Adults Only Hilton Hotel\", \"Domes Aulus Elounda All inclusive Resort Curio Collection Hilton Adults Only Hilton Resort\", \"Domes Aulus Elounda All inclusive Resort Curio Collection Hilton Adults Only Hilton\", \"Domes Aulus Elounda All inclusive Resort Curio Collection Hilton Adults Only Hilton Elounda, Greece Hotel\", \"Domes Aulus Elounda All inclusive Resort Curio Collection Hilton Adults Only Hilton Elounda, Greece Resort\", \"Domes Aulus Elounda All inclusive Resort Curio Collection Hilton Adults Only Hilton Elounda, Greece\", \"Domes Aulus Elounda, All-Inclusive Resort, Curio Collection by Hilton - Adults Only Hotel\", \"Domes Aulus Elounda, All-Inclusive Resort, Curio Collection by Hilton - Adults Only Resort\", \"Domes Aulus Elounda, All-Inclusive Resort, Curio Collection by Hilton - Adults Only\", \"Domes Aulus Elounda, All-Inclusive Resort, Curio Collection by Hilton - Adults Only Elounda, Greece Hotel\", \"Domes Aulus Elounda, All-Inclusive Resort, Curio Collection by Hilton - Adults Only Elounda, Greece Resort\", \"Domes Aulus Elounda, All-Inclusive Resort, Curio Collection by Hilton - Adults Only Elounda, Greece\"], \"v\": 3}": {
+    "lat": 35.277694,
+    "lon": 25.7232969,
+    "formatted_address": "Aghia Paraskevi, Schisma Elountas 720 53, Greece",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJH2FY6TGDkBQRK8M-D8ZrGrM",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest",
+      "spa"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Aghia Paraskevi, Schisma Elountas 720 53, Greece",
+      "geometry": {
+        "location": {
+          "lat": 35.277694,
+          "lng": 25.7232969
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 35.2790019302915,
+            "lng": 25.7249015302915
+          },
+          "southwest": {
+            "lat": 35.2763039697085,
+            "lng": 25.7222035697085
+          }
+        }
+      },
+      "name": "Domes Aulus Elounda Resort, Curio Collection by Hilton",
+      "place_id": "ChIJH2FY6TGDkBQRK8M-D8ZrGrM",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest",
+        "spa"
+      ],
+      "website": "https://www.hilton.com/en/hotels/herbsqq-domes-aulus-elounda-resort/?SEO_id=GMB-EMEA-QQ-HERBSQQ"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Hotel Zaza Houston Museum District\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Hotel Zaza Houston Museum District Hotel Zaza Hotel\", \"Hotel Zaza Houston Museum District Hotel Zaza Resort\", \"Hotel Zaza Houston Museum District Hotel Zaza\", \"Hotel Zaza Houston Museum District Hotel Zaza Houston, Texas US Hotel\", \"Hotel Zaza Houston Museum District Hotel Zaza Houston, Texas US Resort\", \"Hotel Zaza Houston Museum District Hotel Zaza Houston, Texas US\", \"Hotel Zaza Houston Museum District Hilton Hotel\", \"Hotel Zaza Houston Museum District Hilton Resort\", \"Hotel Zaza Houston Museum District Hilton\", \"Hotel Zaza Houston Museum District Hilton Houston, Texas US Hotel\", \"Hotel Zaza Houston Museum District Hilton Houston, Texas US Resort\", \"Hotel Zaza Houston Museum District Hilton Houston, Texas US\", \"Hotel Zaza Houston Museum District Hotel\", \"Hotel Zaza Houston Museum District Resort\", \"Hotel Zaza Houston Museum District\", \"Hotel Zaza Houston Museum District Houston, Texas US Hotel\", \"Hotel Zaza Houston Museum District Houston, Texas US Resort\", \"Hotel Zaza Houston Museum District Houston, Texas US\"], \"v\": 3}": {
+    "lat": 29.7244072,
+    "lon": -95.3903381,
+    "formatted_address": "5701 Main St, Houston, TX 77005, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJTeRJv4G_QIYRi40tu_gfEsk",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "5701 Main St, Houston, TX 77005, USA",
+      "geometry": {
+        "location": {
+          "lat": 29.7244072,
+          "lng": -95.3903381
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 29.7256114802915,
+            "lng": -95.38877126970849
+          },
+          "southwest": {
+            "lat": 29.7229135197085,
+            "lng": -95.3914692302915
+          }
+        }
+      },
+      "name": "Hotel ZaZa Houston Museum District",
+      "place_id": "ChIJTeRJv4G_QIYRi40tu_gfEsk",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.hotelzaza.com/houston-museum-district?utm_campaign=Google%20My%20Business&utm_source=google&utm_medium=Local%20Search"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Intercontinental Tokyo Shinagawa\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Intercontinental Tokyo Shinagawa IHG Hotels & Resorts Hotel\", \"Intercontinental Tokyo Shinagawa IHG Hotels & Resorts Resort\", \"Intercontinental Tokyo Shinagawa IHG Hotels & Resorts\", \"Intercontinental Tokyo Shinagawa IHG Hotels & Resorts Tokyo, Japan Hotel\", \"Intercontinental Tokyo Shinagawa IHG Hotels & Resorts Tokyo, Japan Resort\", \"Intercontinental Tokyo Shinagawa IHG Hotels & Resorts Tokyo, Japan\", \"Intercontinental Tokyo Shinagawa Hilton Hotel\", \"Intercontinental Tokyo Shinagawa Hilton Resort\", \"Intercontinental Tokyo Shinagawa Hilton\", \"Intercontinental Tokyo Shinagawa Hilton Tokyo, Japan Hotel\", \"Intercontinental Tokyo Shinagawa Hilton Tokyo, Japan Resort\", \"Intercontinental Tokyo Shinagawa Hilton Tokyo, Japan\", \"Intercontinental Tokyo Shinagawa Hotel\", \"Intercontinental Tokyo Shinagawa Resort\", \"Intercontinental Tokyo Shinagawa\", \"Intercontinental Tokyo Shinagawa Tokyo, Japan Hotel\", \"Intercontinental Tokyo Shinagawa Tokyo, Japan Resort\", \"Intercontinental Tokyo Shinagawa Tokyo, Japan\"], \"v\": 3}": {
+    "lat": 35.6280222,
+    "lon": 139.7407323,
+    "formatted_address": "Shinagawa East One Tower 26F, 32F, 2-chōme-16-1 Kōnan, Minato City, Tokyo 108-8282, Japan",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJn_YF4VqKGGAROenyMwD_ico",
+    "types": [
+      "establishment",
+      "food",
+      "lodging",
+      "point_of_interest",
+      "restaurant",
+      "spa"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Shinagawa East One Tower 26F, 32F, 2-chōme-16-1 Kōnan, Minato City, Tokyo 108-8282, Japan",
+      "geometry": {
+        "location": {
+          "lat": 35.6280222,
+          "lng": 139.7407323
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 35.62918408029149,
+            "lng": 139.7418012302915
+          },
+          "southwest": {
+            "lat": 35.6264861197085,
+            "lng": 139.7391032697085
+          }
+        }
+      },
+      "name": "InterContinental the Strings Tokyo by IHG",
+      "place_id": "ChIJn_YF4VqKGGAROenyMwD_ico",
+      "types": [
+        "establishment",
+        "food",
+        "lodging",
+        "point_of_interest",
+        "restaurant",
+        "spa"
+      ],
+      "website": "https://www.ihg.com/intercontinental/hotels/us/en/tokyo/tyose/hoteldetail?cm_mmc=GoogleMaps-_-IC-_-JP-_-TYOSE"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Kimpton Surfcomber Hotel by IHG\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Kimpton Surfcomber Hotel by IHG Kimpton Hotels & Restaurants Hotel\", \"Kimpton Surfcomber Hotel by IHG Kimpton Hotels & Restaurants Resort\", \"Kimpton Surfcomber Hotel by IHG Kimpton Hotels & Restaurants\", \"Kimpton Surfcomber Hotel by IHG Kimpton Hotels & Restaurants Miami Beach, Florida US Hotel\", \"Kimpton Surfcomber Hotel by IHG Kimpton Hotels & Restaurants Miami Beach, Florida US Resort\", \"Kimpton Surfcomber Hotel by IHG Kimpton Hotels & Restaurants Miami Beach, Florida US\", \"Kimpton Surfcomber Hotel by IHG Hilton Hotel\", \"Kimpton Surfcomber Hotel by IHG Hilton Resort\", \"Kimpton Surfcomber Hotel by IHG Hilton\", \"Kimpton Surfcomber Hotel by IHG Hilton Miami Beach, Florida US Hotel\", \"Kimpton Surfcomber Hotel by IHG Hilton Miami Beach, Florida US Resort\", \"Kimpton Surfcomber Hotel by IHG Hilton Miami Beach, Florida US\", \"Kimpton Surfcomber Hotel Ihg Kimpton Hotels & Restaurants Hotel\", \"Kimpton Surfcomber Hotel Ihg Kimpton Hotels & Restaurants Resort\", \"Kimpton Surfcomber Hotel Ihg Kimpton Hotels & Restaurants\", \"Kimpton Surfcomber Hotel Ihg Kimpton Hotels & Restaurants Miami Beach, Florida US Hotel\", \"Kimpton Surfcomber Hotel Ihg Kimpton Hotels & Restaurants Miami Beach, Florida US Resort\", \"Kimpton Surfcomber Hotel Ihg Kimpton Hotels & Restaurants Miami Beach, Florida US\", \"Kimpton Surfcomber Hotel Ihg Hilton Hotel\", \"Kimpton Surfcomber Hotel Ihg Hilton Resort\", \"Kimpton Surfcomber Hotel Ihg Hilton\", \"Kimpton Surfcomber Hotel Ihg Hilton Miami Beach, Florida US Hotel\", \"Kimpton Surfcomber Hotel Ihg Hilton Miami Beach, Florida US Resort\", \"Kimpton Surfcomber Hotel Ihg Hilton Miami Beach, Florida US\", \"Kimpton Surfcomber Hotel by IHG Hotel\", \"Kimpton Surfcomber Hotel by IHG Resort\", \"Kimpton Surfcomber Hotel by IHG\", \"Kimpton Surfcomber Hotel by IHG Miami Beach, Florida US Hotel\", \"Kimpton Surfcomber Hotel by IHG Miami Beach, Florida US Resort\", \"Kimpton Surfcomber Hotel by IHG Miami Beach, Florida US\"], \"v\": 3}": {
+    "lat": 25.7928502,
+    "lon": -80.1293924,
+    "formatted_address": "1717 Collins Ave, Miami Beach, FL 33139, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJqVoHd5u02YgREY2u2yRDZWM",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "1717 Collins Ave, Miami Beach, FL 33139, USA",
+      "geometry": {
+        "location": {
+          "lat": 25.7928502,
+          "lng": -80.1293924
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 25.7941974802915,
+            "lng": -80.1280891197085
+          },
+          "southwest": {
+            "lat": 25.7914995197085,
+            "lng": -80.13078708029151
+          }
+        }
+      },
+      "name": "Kimpton Surfcomber Hotel",
+      "place_id": "ChIJqVoHd5u02YgREY2u2yRDZWM",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.surfcomber.com/?&cm_mmc=WEB-_-KI-_-AMER-_-EN-_-EV-_-Google%20Business%20Profile-_-DD-_-surfcomber"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"The Westin Maui Resort & Spa, Ka'anapali\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Westin Maui Resort & Spa, Ka'anapali Marriott Hotel\", \"The Westin Maui Resort & Spa, Ka'anapali Marriott Resort\", \"The Westin Maui Resort & Spa, Ka'anapali Marriott\", \"The Westin Maui Resort & Spa, Ka'anapali Marriott Lahaina, Hawaii US Hotel\", \"The Westin Maui Resort & Spa, Ka'anapali Marriott Lahaina, Hawaii US Resort\", \"The Westin Maui Resort & Spa, Ka'anapali Marriott Lahaina, Hawaii US\", \"The Westin Maui Resort & Spa, Ka'anapali Hilton Hotel\", \"The Westin Maui Resort & Spa, Ka'anapali Hilton Resort\", \"The Westin Maui Resort & Spa, Ka'anapali Hilton\", \"The Westin Maui Resort & Spa, Ka'anapali Hilton Lahaina, Hawaii US Hotel\", \"The Westin Maui Resort & Spa, Ka'anapali Hilton Lahaina, Hawaii US Resort\", \"The Westin Maui Resort & Spa, Ka'anapali Hilton Lahaina, Hawaii US\", \"Westin Maui Resort Spa Kaanapali Marriott Hotel\", \"Westin Maui Resort Spa Kaanapali Marriott Resort\", \"Westin Maui Resort Spa Kaanapali Marriott\", \"Westin Maui Resort Spa Kaanapali Marriott Lahaina, Hawaii US Hotel\", \"Westin Maui Resort Spa Kaanapali Marriott Lahaina, Hawaii US Resort\", \"Westin Maui Resort Spa Kaanapali Marriott Lahaina, Hawaii US\", \"Westin Maui Resort Spa Kaanapali Hilton Hotel\", \"Westin Maui Resort Spa Kaanapali Hilton Resort\", \"Westin Maui Resort Spa Kaanapali Hilton\", \"Westin Maui Resort Spa Kaanapali Hilton Lahaina, Hawaii US Hotel\", \"Westin Maui Resort Spa Kaanapali Hilton Lahaina, Hawaii US Resort\", \"Westin Maui Resort Spa Kaanapali Hilton Lahaina, Hawaii US\", \"The Westin Maui Resort & Spa, Ka'anapali Hotel\", \"The Westin Maui Resort & Spa, Ka'anapali Resort\", \"The Westin Maui Resort & Spa, Ka'anapali\", \"The Westin Maui Resort & Spa, Ka'anapali Lahaina, Hawaii US Hotel\", \"The Westin Maui Resort & Spa, Ka'anapali Lahaina, Hawaii US Resort\", \"The Westin Maui Resort & Spa, Ka'anapali Lahaina, Hawaii US\"], \"v\": 3}": {
+    "lat": 20.919752,
+    "lon": -156.6950079,
+    "formatted_address": "2365 Kaanapali Pkwy, Lahaina, HI 96761, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJW8h2iUErVXkR_1-CkEVVPxc",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "2365 Kaanapali Pkwy, Lahaina, HI 96761, USA",
+      "geometry": {
+        "location": {
+          "lat": 20.919752,
+          "lng": -156.6950079
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 20.9211278802915,
+            "lng": -156.6934963697085
+          },
+          "southwest": {
+            "lat": 20.9184299197085,
+            "lng": -156.6961943302915
+          }
+        }
+      },
+      "name": "The Westin Maui Resort & Spa, Ka'anapali",
+      "place_id": "ChIJW8h2iUErVXkR_1-CkEVVPxc",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.marriott.com/en-us/hotels/hnmwi-the-westin-maui-resort-and-spa-kaanapali/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
     }
   }
 }
