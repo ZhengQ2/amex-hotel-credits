@@ -38061,48 +38061,6 @@
       "website": "https://www.regenttaiwan.com/"
     }
   },
-  "{\"brand\": \"Regent\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Regent Porto Montenegro Regent Hotel\", \"Regent Porto Montenegro Regent Resort\", \"Regent Porto Montenegro Regent\", \"Regent Porto Montenegro Regent Tivat, Montenegro Hotel\", \"Regent Porto Montenegro Regent Tivat, Montenegro Resort\", \"Regent Porto Montenegro Regent Tivat, Montenegro\", \"Regent Porto Montenegro Hilton Hotel\", \"Regent Porto Montenegro Hilton Resort\", \"Regent Porto Montenegro Hilton\", \"Regent Porto Montenegro Hilton Tivat, Montenegro Hotel\", \"Regent Porto Montenegro Hilton Tivat, Montenegro Resort\", \"Regent Porto Montenegro Hilton Tivat, Montenegro\", \"Regent Porto Montenegro Hotel\", \"Regent Porto Montenegro Resort\", \"Regent Porto Montenegro\", \"Regent Porto Montenegro Tivat, Montenegro Hotel\", \"Regent Porto Montenegro Tivat, Montenegro Resort\", \"Regent Porto Montenegro Tivat, Montenegro\"], \"v\": 3}": {
-    "lat": 42.4334,
-    "lon": 18.6935,
-    "formatted_address": "Porto Montenegro, Obala Bb, Tivat 85320, Montenegro",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJM2f96XUxTBMRcWxZjTQ4pSo",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "Porto Montenegro, Obala Bb, Tivat 85320, Montenegro",
-      "geometry": {
-        "location": {
-          "lat": 42.4334,
-          "lng": 18.6935
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 42.43508608029151,
-            "lng": 18.6947725802915
-          },
-          "southwest": {
-            "lat": 42.43238811970851,
-            "lng": 18.6920746197085
-          }
-        }
-      },
-      "name": "Regent Porto Montenegro",
-      "place_id": "ChIJM2f96XUxTBMRcWxZjTQ4pSo",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.ihg.com/regent/hotels/us/en/porto-montenegro/tivpm/hoteldetail?cm_mmc=GoogleMaps-_-RE-_-ME-_-TIVPM"
-    }
-  },
   "{\"brand\": \"Relais & Ch\\u00e2teaux\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Little Nell Relais & Ch\\u00e2teaux Hotel\", \"The Little Nell Relais & Ch\\u00e2teaux Resort\", \"The Little Nell Relais & Ch\\u00e2teaux\", \"The Little Nell Relais & Ch\\u00e2teaux Aspen, Colorado US Hotel\", \"The Little Nell Relais & Ch\\u00e2teaux Aspen, Colorado US Resort\", \"The Little Nell Relais & Ch\\u00e2teaux Aspen, Colorado US\", \"The Little Nell Hilton Hotel\", \"The Little Nell Hilton Resort\", \"The Little Nell Hilton\", \"The Little Nell Hilton Aspen, Colorado US Hotel\", \"The Little Nell Hilton Aspen, Colorado US Resort\", \"The Little Nell Hilton Aspen, Colorado US\", \"The Little Nell Hotel\", \"The Little Nell Resort\", \"The Little Nell\", \"The Little Nell Aspen, Colorado US Hotel\", \"The Little Nell Aspen, Colorado US Resort\", \"The Little Nell Aspen, Colorado US\"], \"v\": 3}": {
     "lat": 39.1863817,
     "lon": -106.8174229,
@@ -148839,48 +148797,6 @@
       "website": "https://www.regenttaiwan.com/"
     }
   },
-  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Regent Porto Montenegro\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Regent Porto Montenegro Regent Hotel\", \"Regent Porto Montenegro Regent Resort\", \"Regent Porto Montenegro Regent\", \"Regent Porto Montenegro Regent Tivat, Montenegro Hotel\", \"Regent Porto Montenegro Regent Tivat, Montenegro Resort\", \"Regent Porto Montenegro Regent Tivat, Montenegro\", \"Regent Porto Montenegro Hilton Hotel\", \"Regent Porto Montenegro Hilton Resort\", \"Regent Porto Montenegro Hilton\", \"Regent Porto Montenegro Hilton Tivat, Montenegro Hotel\", \"Regent Porto Montenegro Hilton Tivat, Montenegro Resort\", \"Regent Porto Montenegro Hilton Tivat, Montenegro\", \"Regent Porto Montenegro Hotel\", \"Regent Porto Montenegro Resort\", \"Regent Porto Montenegro\", \"Regent Porto Montenegro Tivat, Montenegro Hotel\", \"Regent Porto Montenegro Tivat, Montenegro Resort\", \"Regent Porto Montenegro Tivat, Montenegro\"], \"v\": 3}": {
-    "lat": 42.4334,
-    "lon": 18.6935,
-    "formatted_address": "Porto Montenegro, Obala Bb, Tivat 85320, Montenegro",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJM2f96XUxTBMRcWxZjTQ4pSo",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "Porto Montenegro, Obala Bb, Tivat 85320, Montenegro",
-      "geometry": {
-        "location": {
-          "lat": 42.4334,
-          "lng": 18.6935
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 42.43508608029151,
-            "lng": 18.6947725802915
-          },
-          "southwest": {
-            "lat": 42.43238811970851,
-            "lng": 18.6920746197085
-          }
-        }
-      },
-      "name": "Regent Porto Montenegro",
-      "place_id": "ChIJM2f96XUxTBMRcWxZjTQ4pSo",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.ihg.com/regent/hotels/us/en/porto-montenegro/tivpm/hoteldetail?cm_mmc=GoogleMaps-_-RE-_-ME-_-TIVPM"
-    }
-  },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"The Little Nell\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Little Nell Relais & Ch\\u00e2teaux Hotel\", \"The Little Nell Relais & Ch\\u00e2teaux Resort\", \"The Little Nell Relais & Ch\\u00e2teaux\", \"The Little Nell Relais & Ch\\u00e2teaux Aspen, Colorado US Hotel\", \"The Little Nell Relais & Ch\\u00e2teaux Aspen, Colorado US Resort\", \"The Little Nell Relais & Ch\\u00e2teaux Aspen, Colorado US\", \"The Little Nell Hilton Hotel\", \"The Little Nell Hilton Resort\", \"The Little Nell Hilton\", \"The Little Nell Hilton Aspen, Colorado US Hotel\", \"The Little Nell Hilton Aspen, Colorado US Resort\", \"The Little Nell Hilton Aspen, Colorado US\", \"The Little Nell Hotel\", \"The Little Nell Resort\", \"The Little Nell\", \"The Little Nell Aspen, Colorado US Hotel\", \"The Little Nell Aspen, Colorado US Resort\", \"The Little Nell Aspen, Colorado US\"], \"v\": 3}": {
     "lat": 39.1863817,
     "lon": -106.8174229,
@@ -214874,6 +214790,49 @@
         "lodging",
         "point_of_interest"
       ]
+    }
+  },
+  "{\"brand\": \"FHR\", \"hotel_name\": \"The Quince, Porto Montenegro\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Quince, Porto Montenegro\"], \"v\": 3}": null,
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"The Quince, Porto Montenegro\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Quince, Porto Montenegro Regent Hotel\", \"The Quince, Porto Montenegro Regent Resort\", \"The Quince, Porto Montenegro Regent\", \"The Quince, Porto Montenegro Regent Tivat, Montenegro Hotel\", \"The Quince, Porto Montenegro Regent Tivat, Montenegro Resort\", \"The Quince, Porto Montenegro Regent Tivat, Montenegro\", \"The Quince, Porto Montenegro Hilton Hotel\", \"The Quince, Porto Montenegro Hilton Resort\", \"The Quince, Porto Montenegro Hilton\", \"The Quince, Porto Montenegro Hilton Tivat, Montenegro Hotel\", \"The Quince, Porto Montenegro Hilton Tivat, Montenegro Resort\", \"The Quince, Porto Montenegro Hilton Tivat, Montenegro\", \"Quince Porto Montenegro Regent Hotel\", \"Quince Porto Montenegro Regent Resort\", \"Quince Porto Montenegro Regent\", \"Quince Porto Montenegro Regent Tivat, Montenegro Hotel\", \"Quince Porto Montenegro Regent Tivat, Montenegro Resort\", \"Quince Porto Montenegro Regent Tivat, Montenegro\", \"Quince Porto Montenegro Hilton Hotel\", \"Quince Porto Montenegro Hilton Resort\", \"Quince Porto Montenegro Hilton\", \"Quince Porto Montenegro Hilton Tivat, Montenegro Hotel\", \"Quince Porto Montenegro Hilton Tivat, Montenegro Resort\", \"Quince Porto Montenegro Hilton Tivat, Montenegro\", \"The Quince, Porto Montenegro Hotel\", \"The Quince, Porto Montenegro Resort\", \"The Quince, Porto Montenegro\", \"The Quince, Porto Montenegro Tivat, Montenegro Hotel\", \"The Quince, Porto Montenegro Tivat, Montenegro Resort\", \"The Quince, Porto Montenegro Tivat, Montenegro\"], \"v\": 3}": {
+    "lat": 42.4333941,
+    "lon": 18.693509,
+    "formatted_address": "Obala Bb, Tivat 85320, Montenegro",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJ_dR-fgAxTBMRF6WPNy89vnI",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Obala Bb, Tivat 85320, Montenegro",
+      "geometry": {
+        "location": {
+          "lat": 42.4333941,
+          "lng": 18.693509
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 42.4350869302915,
+            "lng": 18.69478013029151
+          },
+          "southwest": {
+            "lat": 42.43238896970851,
+            "lng": 18.6920821697085
+          }
+        }
+      },
+      "name": "The Quince Hotel, Porto Montenegro",
+      "place_id": "ChIJ_dR-fgAxTBMRF6WPNy89vnI",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.thequince.com/"
     }
   }
 }
