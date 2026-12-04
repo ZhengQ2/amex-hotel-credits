@@ -29081,50 +29081,6 @@
       "website": "https://bellagio.mgmresorts.com/en.html?ecid=GMB_BE_HO"
     }
   },
-  "{\"brand\": \"MGM Resorts International\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Cosmopolitan Of Las Vegas MGM Resorts International Hotel\", \"Cosmopolitan Of Las Vegas MGM Resorts International Resort\", \"Cosmopolitan Of Las Vegas MGM Resorts International\", \"Cosmopolitan Of Las Vegas MGM Resorts International Las Vegas, Nevada US Hotel\", \"Cosmopolitan Of Las Vegas MGM Resorts International Las Vegas, Nevada US Resort\", \"Cosmopolitan Of Las Vegas MGM Resorts International Las Vegas, Nevada US\", \"Cosmopolitan Of Las Vegas Hilton Hotel\", \"Cosmopolitan Of Las Vegas Hilton Resort\", \"Cosmopolitan Of Las Vegas Hilton\", \"Cosmopolitan Of Las Vegas Hilton Las Vegas, Nevada US Hotel\", \"Cosmopolitan Of Las Vegas Hilton Las Vegas, Nevada US Resort\", \"Cosmopolitan Of Las Vegas Hilton Las Vegas, Nevada US\", \"The Cosmopolitan of Las Vegas MGM Resorts International Hotel\", \"The Cosmopolitan of Las Vegas MGM Resorts International Resort\", \"The Cosmopolitan of Las Vegas MGM Resorts International\", \"The Cosmopolitan of Las Vegas MGM Resorts International Las Vegas, Nevada US Hotel\", \"The Cosmopolitan of Las Vegas MGM Resorts International Las Vegas, Nevada US Resort\", \"The Cosmopolitan of Las Vegas MGM Resorts International Las Vegas, Nevada US\", \"The Cosmopolitan of Las Vegas Hilton Hotel\", \"The Cosmopolitan of Las Vegas Hilton Resort\", \"The Cosmopolitan of Las Vegas Hilton\", \"The Cosmopolitan of Las Vegas Hilton Las Vegas, Nevada US Hotel\", \"The Cosmopolitan of Las Vegas Hilton Las Vegas, Nevada US Resort\", \"The Cosmopolitan of Las Vegas Hilton Las Vegas, Nevada US\", \"The Cosmopolitan of Las Vegas Hotel\", \"The Cosmopolitan of Las Vegas Resort\", \"The Cosmopolitan of Las Vegas\", \"The Cosmopolitan of Las Vegas Las Vegas, Nevada US Hotel\", \"The Cosmopolitan of Las Vegas Las Vegas, Nevada US Resort\", \"The Cosmopolitan of Las Vegas Las Vegas, Nevada US\"], \"v\": 3}": {
-    "lat": 36.10996,
-    "lon": -115.1754159,
-    "formatted_address": "3708 Las Vegas Blvd S, Las Vegas, NV 89109, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJT__BBTHEyIARSHye841eD20",
-    "types": [
-      "casino",
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "3708 Las Vegas Blvd S, Las Vegas, NV 89109, USA",
-      "geometry": {
-        "location": {
-          "lat": 36.10996,
-          "lng": -115.1754159
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 36.11121238029151,
-            "lng": -115.1729251197085
-          },
-          "southwest": {
-            "lat": 36.10851441970851,
-            "lng": -115.1756230802915
-          }
-        }
-      },
-      "name": "The Cosmopolitan of Las Vegas",
-      "place_id": "ChIJT__BBTHEyIARSHye841eD20",
-      "types": [
-        "casino",
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.cosmopolitanlasvegas.com/"
-    }
-  },
   "{\"brand\": \"Mondrian\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Mondrian Bordeaux Les Carmes Mondrian Hotel\", \"Mondrian Bordeaux Les Carmes Mondrian Resort\", \"Mondrian Bordeaux Les Carmes Mondrian\", \"Mondrian Bordeaux Les Carmes Mondrian Bordeaux, France Hotel\", \"Mondrian Bordeaux Les Carmes Mondrian Bordeaux, France Resort\", \"Mondrian Bordeaux Les Carmes Mondrian Bordeaux, France\", \"Mondrian Bordeaux Les Carmes Hilton Hotel\", \"Mondrian Bordeaux Les Carmes Hilton Resort\", \"Mondrian Bordeaux Les Carmes Hilton\", \"Mondrian Bordeaux Les Carmes Hilton Bordeaux, France Hotel\", \"Mondrian Bordeaux Les Carmes Hilton Bordeaux, France Resort\", \"Mondrian Bordeaux Les Carmes Hilton Bordeaux, France\", \"Mondrian Bordeaux Les Carmes Hotel\", \"Mondrian Bordeaux Les Carmes Resort\", \"Mondrian Bordeaux Les Carmes\", \"Mondrian Bordeaux Les Carmes Bordeaux, France Hotel\", \"Mondrian Bordeaux Les Carmes Bordeaux, France Resort\", \"Mondrian Bordeaux Les Carmes Bordeaux, France\"], \"v\": 3}": {
     "lat": 44.8599293,
     "lon": -0.5683332,
@@ -83097,50 +83053,6 @@
         "point_of_interest"
       ],
       "website": "https://www.melia.com/en/hotels/malta/st-julians/me-malta?utm_campaign=google&utm_content=6491&utm_medium=organic&utm_source=directories"
-    }
-  },
-  "{\"brand\": \"MGM Resorts International\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Cosmopolitan of Las Vegas MGM Resorts International Hotel\", \"The Cosmopolitan of Las Vegas MGM Resorts International Resort\", \"The Cosmopolitan of Las Vegas MGM Resorts International\", \"The Cosmopolitan of Las Vegas MGM Resorts International Las Vegas, Nevada US Hotel\", \"The Cosmopolitan of Las Vegas MGM Resorts International Las Vegas, Nevada US Resort\", \"The Cosmopolitan of Las Vegas MGM Resorts International Las Vegas, Nevada US\", \"The Cosmopolitan of Las Vegas Hilton Hotel\", \"The Cosmopolitan of Las Vegas Hilton Resort\", \"The Cosmopolitan of Las Vegas Hilton\", \"The Cosmopolitan of Las Vegas Hilton Las Vegas, Nevada US Hotel\", \"The Cosmopolitan of Las Vegas Hilton Las Vegas, Nevada US Resort\", \"The Cosmopolitan of Las Vegas Hilton Las Vegas, Nevada US\", \"Cosmopolitan Of Las Vegas MGM Resorts International Hotel\", \"Cosmopolitan Of Las Vegas MGM Resorts International Resort\", \"Cosmopolitan Of Las Vegas MGM Resorts International\", \"Cosmopolitan Of Las Vegas MGM Resorts International Las Vegas, Nevada US Hotel\", \"Cosmopolitan Of Las Vegas MGM Resorts International Las Vegas, Nevada US Resort\", \"Cosmopolitan Of Las Vegas MGM Resorts International Las Vegas, Nevada US\", \"Cosmopolitan Of Las Vegas Hilton Hotel\", \"Cosmopolitan Of Las Vegas Hilton Resort\", \"Cosmopolitan Of Las Vegas Hilton\", \"Cosmopolitan Of Las Vegas Hilton Las Vegas, Nevada US Hotel\", \"Cosmopolitan Of Las Vegas Hilton Las Vegas, Nevada US Resort\", \"Cosmopolitan Of Las Vegas Hilton Las Vegas, Nevada US\", \"The Cosmopolitan of Las Vegas Hotel\", \"The Cosmopolitan of Las Vegas Resort\", \"The Cosmopolitan of Las Vegas\", \"The Cosmopolitan of Las Vegas Las Vegas, Nevada US Hotel\", \"The Cosmopolitan of Las Vegas Las Vegas, Nevada US Resort\", \"The Cosmopolitan of Las Vegas Las Vegas, Nevada US\"], \"v\": 3}": {
-    "lat": 36.10996,
-    "lon": -115.1754159,
-    "formatted_address": "3708 Las Vegas Blvd S, Las Vegas, NV 89109, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJT__BBTHEyIARSHye841eD20",
-    "types": [
-      "casino",
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "3708 Las Vegas Blvd S, Las Vegas, NV 89109, USA",
-      "geometry": {
-        "location": {
-          "lat": 36.10996,
-          "lng": -115.1754159
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 36.11121238029151,
-            "lng": -115.1729251197085
-          },
-          "southwest": {
-            "lat": 36.10851441970851,
-            "lng": -115.1756230802915
-          }
-        }
-      },
-      "name": "The Cosmopolitan of Las Vegas",
-      "place_id": "ChIJT__BBTHEyIARSHye841eD20",
-      "types": [
-        "casino",
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.cosmopolitanlasvegas.com/"
     }
   },
   "{\"brand\": \"Noble House Hotels & Resorts\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Chatham Inn Relais & Chateaux Noble House Hotels & Resorts Hotel\", \"Chatham Inn Relais & Chateaux Noble House Hotels & Resorts Resort\", \"Chatham Inn Relais & Chateaux Noble House Hotels & Resorts\", \"Chatham Inn Relais & Chateaux Noble House Hotels & Resorts Chatham, Massachusetts US Hotel\", \"Chatham Inn Relais & Chateaux Noble House Hotels & Resorts Chatham, Massachusetts US Resort\", \"Chatham Inn Relais & Chateaux Noble House Hotels & Resorts Chatham, Massachusetts US\", \"Chatham Inn Relais & Chateaux Hilton Hotel\", \"Chatham Inn Relais & Chateaux Hilton Resort\", \"Chatham Inn Relais & Chateaux Hilton\", \"Chatham Inn Relais & Chateaux Hilton Chatham, Massachusetts US Hotel\", \"Chatham Inn Relais & Chateaux Hilton Chatham, Massachusetts US Resort\", \"Chatham Inn Relais & Chateaux Hilton Chatham, Massachusetts US\", \"Chatham Inn Relais Chateaux Noble House Hotels & Resorts Hotel\", \"Chatham Inn Relais Chateaux Noble House Hotels & Resorts Resort\", \"Chatham Inn Relais Chateaux Noble House Hotels & Resorts\", \"Chatham Inn Relais Chateaux Noble House Hotels & Resorts Chatham, Massachusetts US Hotel\", \"Chatham Inn Relais Chateaux Noble House Hotels & Resorts Chatham, Massachusetts US Resort\", \"Chatham Inn Relais Chateaux Noble House Hotels & Resorts Chatham, Massachusetts US\", \"Chatham Inn Relais Chateaux Hilton Hotel\", \"Chatham Inn Relais Chateaux Hilton Resort\", \"Chatham Inn Relais Chateaux Hilton\", \"Chatham Inn Relais Chateaux Hilton Chatham, Massachusetts US Hotel\", \"Chatham Inn Relais Chateaux Hilton Chatham, Massachusetts US Resort\", \"Chatham Inn Relais Chateaux Hilton Chatham, Massachusetts US\", \"Chatham Inn Relais & Chateaux Hotel\", \"Chatham Inn Relais & Chateaux Resort\", \"Chatham Inn Relais & Chateaux\", \"Chatham Inn Relais & Chateaux Chatham, Massachusetts US Hotel\", \"Chatham Inn Relais & Chateaux Chatham, Massachusetts US Resort\", \"Chatham Inn Relais & Chateaux Chatham, Massachusetts US\"], \"v\": 3}": {
@@ -139681,50 +139593,6 @@
         "point_of_interest"
       ],
       "website": "https://bellagio.mgmresorts.com/en.html?ecid=GMB_BE_HO"
-    }
-  },
-  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"The Cosmopolitan of Las Vegas\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Cosmopolitan of Las Vegas MGM Resorts International Hotel\", \"The Cosmopolitan of Las Vegas MGM Resorts International Resort\", \"The Cosmopolitan of Las Vegas MGM Resorts International\", \"The Cosmopolitan of Las Vegas MGM Resorts International Las Vegas, Nevada US Hotel\", \"The Cosmopolitan of Las Vegas MGM Resorts International Las Vegas, Nevada US Resort\", \"The Cosmopolitan of Las Vegas MGM Resorts International Las Vegas, Nevada US\", \"The Cosmopolitan of Las Vegas Hilton Hotel\", \"The Cosmopolitan of Las Vegas Hilton Resort\", \"The Cosmopolitan of Las Vegas Hilton\", \"The Cosmopolitan of Las Vegas Hilton Las Vegas, Nevada US Hotel\", \"The Cosmopolitan of Las Vegas Hilton Las Vegas, Nevada US Resort\", \"The Cosmopolitan of Las Vegas Hilton Las Vegas, Nevada US\", \"Cosmopolitan Of Las Vegas MGM Resorts International Hotel\", \"Cosmopolitan Of Las Vegas MGM Resorts International Resort\", \"Cosmopolitan Of Las Vegas MGM Resorts International\", \"Cosmopolitan Of Las Vegas MGM Resorts International Las Vegas, Nevada US Hotel\", \"Cosmopolitan Of Las Vegas MGM Resorts International Las Vegas, Nevada US Resort\", \"Cosmopolitan Of Las Vegas MGM Resorts International Las Vegas, Nevada US\", \"Cosmopolitan Of Las Vegas Hilton Hotel\", \"Cosmopolitan Of Las Vegas Hilton Resort\", \"Cosmopolitan Of Las Vegas Hilton\", \"Cosmopolitan Of Las Vegas Hilton Las Vegas, Nevada US Hotel\", \"Cosmopolitan Of Las Vegas Hilton Las Vegas, Nevada US Resort\", \"Cosmopolitan Of Las Vegas Hilton Las Vegas, Nevada US\", \"The Cosmopolitan of Las Vegas Hotel\", \"The Cosmopolitan of Las Vegas Resort\", \"The Cosmopolitan of Las Vegas\", \"The Cosmopolitan of Las Vegas Las Vegas, Nevada US Hotel\", \"The Cosmopolitan of Las Vegas Las Vegas, Nevada US Resort\", \"The Cosmopolitan of Las Vegas Las Vegas, Nevada US\"], \"v\": 3}": {
-    "lat": 36.10996,
-    "lon": -115.1754159,
-    "formatted_address": "3708 Las Vegas Blvd S, Las Vegas, NV 89109, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJT__BBTHEyIARSHye841eD20",
-    "types": [
-      "casino",
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "3708 Las Vegas Blvd S, Las Vegas, NV 89109, USA",
-      "geometry": {
-        "location": {
-          "lat": 36.10996,
-          "lng": -115.1754159
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 36.11121238029151,
-            "lng": -115.1729251197085
-          },
-          "southwest": {
-            "lat": 36.10851441970851,
-            "lng": -115.1756230802915
-          }
-        }
-      },
-      "name": "The Cosmopolitan of Las Vegas",
-      "place_id": "ChIJT__BBTHEyIARSHye841eD20",
-      "types": [
-        "casino",
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.cosmopolitanlasvegas.com/"
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Mondrian Bordeaux Les Carmes\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Mondrian Bordeaux Les Carmes Mondrian Hotel\", \"Mondrian Bordeaux Les Carmes Mondrian Resort\", \"Mondrian Bordeaux Les Carmes Mondrian\", \"Mondrian Bordeaux Les Carmes Mondrian Bordeaux, France Hotel\", \"Mondrian Bordeaux Les Carmes Mondrian Bordeaux, France Resort\", \"Mondrian Bordeaux Les Carmes Mondrian Bordeaux, France\", \"Mondrian Bordeaux Les Carmes Hilton Hotel\", \"Mondrian Bordeaux Les Carmes Hilton Resort\", \"Mondrian Bordeaux Les Carmes Hilton\", \"Mondrian Bordeaux Les Carmes Hilton Bordeaux, France Hotel\", \"Mondrian Bordeaux Les Carmes Hilton Bordeaux, France Resort\", \"Mondrian Bordeaux Les Carmes Hilton Bordeaux, France\", \"Mondrian Bordeaux Les Carmes Hotel\", \"Mondrian Bordeaux Les Carmes Resort\", \"Mondrian Bordeaux Les Carmes\", \"Mondrian Bordeaux Les Carmes Bordeaux, France Hotel\", \"Mondrian Bordeaux Les Carmes Bordeaux, France Resort\", \"Mondrian Bordeaux Les Carmes Bordeaux, France\"], \"v\": 3}": {
@@ -214833,6 +214701,359 @@
         "point_of_interest"
       ],
       "website": "https://www.thequince.com/"
+    }
+  },
+  "{\"brand\": \"FHR\", \"hotel_name\": \"The Cosmopolitan by MGM\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Cosmopolitan by MGM\"], \"v\": 3}": null,
+  "{\"brand\": \"FHR\", \"hotel_name\": \"The Ritz-Carlton Rabat, Dar Es Salam\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Ritz-Carlton Rabat, Dar Es Salam\"], \"v\": 3}": null,
+  "{\"brand\": \"FHR\", \"hotel_name\": \"THE AMNIS, a Luxury Collection Hotel, Kaohsiung\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"THE AMNIS, a Luxury Collection Hotel, Kaohsiung\"], \"v\": 3}": null,
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Bellagio by MGM\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Bellagio by MGM MGM Resorts International Hotel\", \"Bellagio by MGM MGM Resorts International Resort\", \"Bellagio by MGM MGM Resorts International\", \"Bellagio by MGM MGM Resorts International Las Vegas, Nevada US Hotel\", \"Bellagio by MGM MGM Resorts International Las Vegas, Nevada US Resort\", \"Bellagio by MGM MGM Resorts International Las Vegas, Nevada US\", \"Bellagio by MGM Hilton Hotel\", \"Bellagio by MGM Hilton Resort\", \"Bellagio by MGM Hilton\", \"Bellagio by MGM Hilton Las Vegas, Nevada US Hotel\", \"Bellagio by MGM Hilton Las Vegas, Nevada US Resort\", \"Bellagio by MGM Hilton Las Vegas, Nevada US\", \"Bellagio By Mgm MGM Resorts International Hotel\", \"Bellagio By Mgm MGM Resorts International Resort\", \"Bellagio By Mgm MGM Resorts International\", \"Bellagio By Mgm MGM Resorts International Las Vegas, Nevada US Hotel\", \"Bellagio By Mgm MGM Resorts International Las Vegas, Nevada US Resort\", \"Bellagio By Mgm MGM Resorts International Las Vegas, Nevada US\", \"Bellagio By Mgm Hilton Hotel\", \"Bellagio By Mgm Hilton Resort\", \"Bellagio By Mgm Hilton\", \"Bellagio By Mgm Hilton Las Vegas, Nevada US Hotel\", \"Bellagio By Mgm Hilton Las Vegas, Nevada US Resort\", \"Bellagio By Mgm Hilton Las Vegas, Nevada US\", \"Bellagio by MGM Hotel\", \"Bellagio by MGM Resort\", \"Bellagio by MGM\", \"Bellagio by MGM Las Vegas, Nevada US Hotel\", \"Bellagio by MGM Las Vegas, Nevada US Resort\", \"Bellagio by MGM Las Vegas, Nevada US\"], \"v\": 3}": {
+    "lat": 36.1129455,
+    "lon": -115.1765067,
+    "formatted_address": "3600 S Las Vegas Blvd, Las Vegas, NV 89109, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJvUdRyzDEyIARhA3R2cXH8oI",
+    "types": [
+      "casino",
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "3600 S Las Vegas Blvd, Las Vegas, NV 89109, USA",
+      "geometry": {
+        "location": {
+          "lat": 36.1129455,
+          "lng": -115.1765067
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 36.1138399802915,
+            "lng": -115.1745055697085
+          },
+          "southwest": {
+            "lat": 36.1111420197085,
+            "lng": -115.1772035302915
+          }
+        }
+      },
+      "name": "Bellagio Hotel & Casino",
+      "place_id": "ChIJvUdRyzDEyIARhA3R2cXH8oI",
+      "types": [
+        "casino",
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://bellagio.mgmresorts.com/en.html?ecid=GMB_BE_HO"
+    }
+  },
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"The Cosmopolitan by MGM\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Cosmopolitan by MGM MGM Resorts International Hotel\", \"The Cosmopolitan by MGM MGM Resorts International Resort\", \"The Cosmopolitan by MGM MGM Resorts International\", \"The Cosmopolitan by MGM MGM Resorts International Las Vegas, Nevada US Hotel\", \"The Cosmopolitan by MGM MGM Resorts International Las Vegas, Nevada US Resort\", \"The Cosmopolitan by MGM MGM Resorts International Las Vegas, Nevada US\", \"The Cosmopolitan by MGM Hilton Hotel\", \"The Cosmopolitan by MGM Hilton Resort\", \"The Cosmopolitan by MGM Hilton\", \"The Cosmopolitan by MGM Hilton Las Vegas, Nevada US Hotel\", \"The Cosmopolitan by MGM Hilton Las Vegas, Nevada US Resort\", \"The Cosmopolitan by MGM Hilton Las Vegas, Nevada US\", \"Cosmopolitan Mgm MGM Resorts International Hotel\", \"Cosmopolitan Mgm MGM Resorts International Resort\", \"Cosmopolitan Mgm MGM Resorts International\", \"Cosmopolitan Mgm MGM Resorts International Las Vegas, Nevada US Hotel\", \"Cosmopolitan Mgm MGM Resorts International Las Vegas, Nevada US Resort\", \"Cosmopolitan Mgm MGM Resorts International Las Vegas, Nevada US\", \"Cosmopolitan Mgm Hilton Hotel\", \"Cosmopolitan Mgm Hilton Resort\", \"Cosmopolitan Mgm Hilton\", \"Cosmopolitan Mgm Hilton Las Vegas, Nevada US Hotel\", \"Cosmopolitan Mgm Hilton Las Vegas, Nevada US Resort\", \"Cosmopolitan Mgm Hilton Las Vegas, Nevada US\", \"The Cosmopolitan by MGM Hotel\", \"The Cosmopolitan by MGM Resort\", \"The Cosmopolitan by MGM\", \"The Cosmopolitan by MGM Las Vegas, Nevada US Hotel\", \"The Cosmopolitan by MGM Las Vegas, Nevada US Resort\", \"The Cosmopolitan by MGM Las Vegas, Nevada US\"], \"v\": 3}": {
+    "lat": 36.1036224,
+    "lon": -115.1675744,
+    "formatted_address": "3799 S Las Vegas Blvd, Las Vegas, NV 89109, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJJQ6Ck8zFyIARfxB2vQVF2Z0",
+    "types": [
+      "casino",
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "3799 S Las Vegas Blvd, Las Vegas, NV 89109, USA",
+      "geometry": {
+        "location": {
+          "lat": 36.1036224,
+          "lng": -115.1675744
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 36.10374728029149,
+            "lng": -115.1639587
+          },
+          "southwest": {
+            "lat": 36.1010493197085,
+            "lng": -115.1724987
+          }
+        }
+      },
+      "name": "MGM Grand",
+      "place_id": "ChIJJQ6Ck8zFyIARfxB2vQVF2Z0",
+      "types": [
+        "casino",
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://mgmgrand.mgmresorts.com/en.html"
+    }
+  },
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Ara Maris Hotel\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Ara Maris Hotel Preferred Hotels & Resorts Hotel\", \"Ara Maris Hotel Preferred Hotels & Resorts Resort\", \"Ara Maris Hotel Preferred Hotels & Resorts\", \"Ara Maris Hotel Preferred Hotels & Resorts Sorrento, Italy Hotel\", \"Ara Maris Hotel Preferred Hotels & Resorts Sorrento, Italy Resort\", \"Ara Maris Hotel Preferred Hotels & Resorts Sorrento, Italy\", \"Ara Maris Hotel Hilton Hotel\", \"Ara Maris Hotel Hilton Resort\", \"Ara Maris Hotel Hilton\", \"Ara Maris Hotel Hilton Sorrento, Italy Hotel\", \"Ara Maris Hotel Hilton Sorrento, Italy Resort\", \"Ara Maris Hotel Hilton Sorrento, Italy\", \"Ara Maris Hotel Hotel\", \"Ara Maris Hotel Resort\", \"Ara Maris Hotel\", \"Ara Maris Hotel Sorrento, Italy Hotel\", \"Ara Maris Hotel Sorrento, Italy Resort\", \"Ara Maris Hotel Sorrento, Italy\"], \"v\": 3}": {
+    "lat": 40.6272148,
+    "lon": 14.3769343,
+    "formatted_address": "Via Correale, 15, 80067 Sorrento NA, Italy",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJtzgCgzefOxMRzM69gg_deSI",
+    "types": [
+      "establishment",
+      "food",
+      "lodging",
+      "point_of_interest",
+      "restaurant",
+      "spa"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Via Correale, 15, 80067 Sorrento NA, Italy",
+      "geometry": {
+        "location": {
+          "lat": 40.6272148,
+          "lng": 14.3769343
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 40.62859553029149,
+            "lng": 14.3782477802915
+          },
+          "southwest": {
+            "lat": 40.62589756970849,
+            "lng": 14.37554981970849
+          }
+        }
+      },
+      "name": "Ara Maris",
+      "place_id": "ChIJtzgCgzefOxMRzM69gg_deSI",
+      "types": [
+        "establishment",
+        "food",
+        "lodging",
+        "point_of_interest",
+        "restaurant",
+        "spa"
+      ],
+      "website": "https://www.aramarishotel.com/"
+    }
+  },
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"CHABL\\u00c9 YUCATAN - Partner of ALL Accor\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"CHABL\\u00c9 YUCATAN - Partner of ALL Accor The Leading Hotels of the World Hotel\", \"CHABL\\u00c9 YUCATAN - Partner of ALL Accor The Leading Hotels of the World Resort\", \"CHABL\\u00c9 YUCATAN - Partner of ALL Accor The Leading Hotels of the World\", \"CHABL\\u00c9 YUCATAN - Partner of ALL Accor The Leading Hotels of the World Chochola, Yucat\\u00e1n MX Hotel\", \"CHABL\\u00c9 YUCATAN - Partner of ALL Accor The Leading Hotels of the World Chochola, Yucat\\u00e1n MX Resort\", \"CHABL\\u00c9 YUCATAN - Partner of ALL Accor The Leading Hotels of the World Chochola, Yucat\\u00e1n MX\", \"CHABL\\u00c9 YUCATAN - Partner of ALL Accor Hilton Hotel\", \"CHABL\\u00c9 YUCATAN - Partner of ALL Accor Hilton Resort\", \"CHABL\\u00c9 YUCATAN - Partner of ALL Accor Hilton\", \"CHABL\\u00c9 YUCATAN - Partner of ALL Accor Hilton Chochola, Yucat\\u00e1n MX Hotel\", \"CHABL\\u00c9 YUCATAN - Partner of ALL Accor Hilton Chochola, Yucat\\u00e1n MX Resort\", \"CHABL\\u00c9 YUCATAN - Partner of ALL Accor Hilton Chochola, Yucat\\u00e1n MX\", \"Chable Yucatan Partner Of All Accor The Leading Hotels of the World Hotel\", \"Chable Yucatan Partner Of All Accor The Leading Hotels of the World Resort\", \"Chable Yucatan Partner Of All Accor The Leading Hotels of the World\", \"Chable Yucatan Partner Of All Accor The Leading Hotels of the World Chochola, Yucat\\u00e1n MX Hotel\", \"Chable Yucatan Partner Of All Accor The Leading Hotels of the World Chochola, Yucat\\u00e1n MX Resort\", \"Chable Yucatan Partner Of All Accor The Leading Hotels of the World Chochola, Yucat\\u00e1n MX\", \"Chable Yucatan Partner Of All Accor Hilton Hotel\", \"Chable Yucatan Partner Of All Accor Hilton Resort\", \"Chable Yucatan Partner Of All Accor Hilton\", \"Chable Yucatan Partner Of All Accor Hilton Chochola, Yucat\\u00e1n MX Hotel\", \"Chable Yucatan Partner Of All Accor Hilton Chochola, Yucat\\u00e1n MX Resort\", \"Chable Yucatan Partner Of All Accor Hilton Chochola, Yucat\\u00e1n MX\", \"CHABL\\u00c9 YUCATAN - Partner of ALL Accor Hotel\", \"CHABL\\u00c9 YUCATAN - Partner of ALL Accor Resort\", \"CHABL\\u00c9 YUCATAN - Partner of ALL Accor\", \"CHABL\\u00c9 YUCATAN - Partner of ALL Accor Chochola, Yucat\\u00e1n MX Hotel\", \"CHABL\\u00c9 YUCATAN - Partner of ALL Accor Chochola, Yucat\\u00e1n MX Resort\", \"CHABL\\u00c9 YUCATAN - Partner of ALL Accor Chochola, Yucat\\u00e1n MX\"], \"v\": 3}": {
+    "lat": 20.754219,
+    "lon": -89.8614384,
+    "formatted_address": "Tablaje 642, San Antonio Chablé, 97816 Chocholá, Yuc., Mexico",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJmxz8vjUYVo8RM54REwRBoZc",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest",
+      "spa"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Tablaje 642, San Antonio Chablé, 97816 Chocholá, Yuc., Mexico",
+      "geometry": {
+        "location": {
+          "lat": 20.754219,
+          "lng": -89.8614384
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 20.7555535302915,
+            "lng": -89.86016296970848
+          },
+          "southwest": {
+            "lat": 20.7528555697085,
+            "lng": -89.8628609302915
+          }
+        }
+      },
+      "name": "Chablé Yucatán",
+      "place_id": "ChIJmxz8vjUYVo8RM54REwRBoZc",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest",
+        "spa"
+      ],
+      "website": "https://yucatan.chablehotels.com/"
+    }
+  },
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"La Reserve Geneve\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"La Reserve Geneve The Leading Hotels of the World Hotel\", \"La Reserve Geneve The Leading Hotels of the World Resort\", \"La Reserve Geneve The Leading Hotels of the World\", \"La Reserve Geneve The Leading Hotels of the World Geneva, Switzerland Hotel\", \"La Reserve Geneve The Leading Hotels of the World Geneva, Switzerland Resort\", \"La Reserve Geneve The Leading Hotels of the World Geneva, Switzerland\", \"La Reserve Geneve Hilton Hotel\", \"La Reserve Geneve Hilton Resort\", \"La Reserve Geneve Hilton\", \"La Reserve Geneve Hilton Geneva, Switzerland Hotel\", \"La Reserve Geneve Hilton Geneva, Switzerland Resort\", \"La Reserve Geneve Hilton Geneva, Switzerland\", \"La Reserve Geneve Hotel\", \"La Reserve Geneve Resort\", \"La Reserve Geneve\", \"La Reserve Geneve Geneva, Switzerland Hotel\", \"La Reserve Geneve Geneva, Switzerland Resort\", \"La Reserve Geneve Geneva, Switzerland\"], \"v\": 3}": {
+    "lat": 46.2505944,
+    "lon": 6.149497999999999,
+    "formatted_address": "Rte de Lausanne 301, 1293 Bellevue, Switzerland",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJqeLiF0tkjEcRGJ5eBSA--tQ",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest",
+      "spa"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Rte de Lausanne 301, 1293 Bellevue, Switzerland",
+      "geometry": {
+        "location": {
+          "lat": 46.2505944,
+          "lng": 6.149497999999999
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 46.25194578029149,
+            "lng": 6.150692530291503
+          },
+          "southwest": {
+            "lat": 46.2492478197085,
+            "lng": 6.147994569708499
+          }
+        }
+      },
+      "name": "La Réserve Genève",
+      "place_id": "ChIJqeLiF0tkjEcRGJ5eBSA--tQ",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest",
+        "spa"
+      ],
+      "website": "https://www.lareserve-geneve.com/en/?utm_source=google&utm_medium=local&utm_campaign=la-reserve-geneve"
+    }
+  },
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Chable Maroma - Partner of ALL Accor\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Chable Maroma - Partner of ALL Accor The Leading Hotels of the World Hotel\", \"Chable Maroma - Partner of ALL Accor The Leading Hotels of the World Resort\", \"Chable Maroma - Partner of ALL Accor The Leading Hotels of the World\", \"Chable Maroma - Partner of ALL Accor The Leading Hotels of the World Punta Maroma, Quintana Roo MX Hotel\", \"Chable Maroma - Partner of ALL Accor The Leading Hotels of the World Punta Maroma, Quintana Roo MX Resort\", \"Chable Maroma - Partner of ALL Accor The Leading Hotels of the World Punta Maroma, Quintana Roo MX\", \"Chable Maroma - Partner of ALL Accor Hilton Hotel\", \"Chable Maroma - Partner of ALL Accor Hilton Resort\", \"Chable Maroma - Partner of ALL Accor Hilton\", \"Chable Maroma - Partner of ALL Accor Hilton Punta Maroma, Quintana Roo MX Hotel\", \"Chable Maroma - Partner of ALL Accor Hilton Punta Maroma, Quintana Roo MX Resort\", \"Chable Maroma - Partner of ALL Accor Hilton Punta Maroma, Quintana Roo MX\", \"Chable Maroma Partner Of All Accor The Leading Hotels of the World Hotel\", \"Chable Maroma Partner Of All Accor The Leading Hotels of the World Resort\", \"Chable Maroma Partner Of All Accor The Leading Hotels of the World\", \"Chable Maroma Partner Of All Accor The Leading Hotels of the World Punta Maroma, Quintana Roo MX Hotel\", \"Chable Maroma Partner Of All Accor The Leading Hotels of the World Punta Maroma, Quintana Roo MX Resort\", \"Chable Maroma Partner Of All Accor The Leading Hotels of the World Punta Maroma, Quintana Roo MX\", \"Chable Maroma Partner Of All Accor Hilton Hotel\", \"Chable Maroma Partner Of All Accor Hilton Resort\", \"Chable Maroma Partner Of All Accor Hilton\", \"Chable Maroma Partner Of All Accor Hilton Punta Maroma, Quintana Roo MX Hotel\", \"Chable Maroma Partner Of All Accor Hilton Punta Maroma, Quintana Roo MX Resort\", \"Chable Maroma Partner Of All Accor Hilton Punta Maroma, Quintana Roo MX\", \"Chable Maroma - Partner of ALL Accor Hotel\", \"Chable Maroma - Partner of ALL Accor Resort\", \"Chable Maroma - Partner of ALL Accor\", \"Chable Maroma - Partner of ALL Accor Punta Maroma, Quintana Roo MX Hotel\", \"Chable Maroma - Partner of ALL Accor Punta Maroma, Quintana Roo MX Resort\", \"Chable Maroma - Partner of ALL Accor Punta Maroma, Quintana Roo MX\"], \"v\": 3}": {
+    "lat": 20.7292858,
+    "lon": -86.97111579999999,
+    "formatted_address": "Camino predio Manzana 002 Lote 006, 77710 Punta Maroma, Q.R., Mexico",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJMW6RRtxhTo8RQ3IVh75HJfY",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Camino predio Manzana 002 Lote 006, 77710 Punta Maroma, Q.R., Mexico",
+      "geometry": {
+        "location": {
+          "lat": 20.7292858,
+          "lng": -86.97111579999999
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 20.73062648029151,
+            "lng": -86.96976071970849
+          },
+          "southwest": {
+            "lat": 20.7279285197085,
+            "lng": -86.9724586802915
+          }
+        }
+      },
+      "name": "Chablé Maroma",
+      "place_id": "ChIJMW6RRtxhTo8RQ3IVh75HJfY",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://maroma.chablehotels.com/es/inicio/"
+    }
+  },
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"THE AMNIS, a Luxury Collection Hotel, Kaohsiung\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"THE AMNIS, a Luxury Collection Hotel, Kaohsiung The Luxury Collection Hotel\", \"THE AMNIS, a Luxury Collection Hotel, Kaohsiung The Luxury Collection Resort\", \"THE AMNIS, a Luxury Collection Hotel, Kaohsiung The Luxury Collection\", \"THE AMNIS, a Luxury Collection Hotel, Kaohsiung The Luxury Collection Kaohsiung, Taiwan Hotel\", \"THE AMNIS, a Luxury Collection Hotel, Kaohsiung The Luxury Collection Kaohsiung, Taiwan Resort\", \"THE AMNIS, a Luxury Collection Hotel, Kaohsiung The Luxury Collection Kaohsiung, Taiwan\", \"THE AMNIS, a Luxury Collection Hotel, Kaohsiung Hilton Hotel\", \"THE AMNIS, a Luxury Collection Hotel, Kaohsiung Hilton Resort\", \"THE AMNIS, a Luxury Collection Hotel, Kaohsiung Hilton\", \"THE AMNIS, a Luxury Collection Hotel, Kaohsiung Hilton Kaohsiung, Taiwan Hotel\", \"THE AMNIS, a Luxury Collection Hotel, Kaohsiung Hilton Kaohsiung, Taiwan Resort\", \"THE AMNIS, a Luxury Collection Hotel, Kaohsiung Hilton Kaohsiung, Taiwan\", \"Amnis a Luxury Collection Hotel Kaohsiung The Luxury Collection Hotel\", \"Amnis a Luxury Collection Hotel Kaohsiung The Luxury Collection Resort\", \"Amnis a Luxury Collection Hotel Kaohsiung The Luxury Collection\", \"Amnis a Luxury Collection Hotel Kaohsiung The Luxury Collection Kaohsiung, Taiwan Hotel\", \"Amnis a Luxury Collection Hotel Kaohsiung The Luxury Collection Kaohsiung, Taiwan Resort\", \"Amnis a Luxury Collection Hotel Kaohsiung The Luxury Collection Kaohsiung, Taiwan\", \"Amnis a Luxury Collection Hotel Kaohsiung Hilton Hotel\", \"Amnis a Luxury Collection Hotel Kaohsiung Hilton Resort\", \"Amnis a Luxury Collection Hotel Kaohsiung Hilton\", \"Amnis a Luxury Collection Hotel Kaohsiung Hilton Kaohsiung, Taiwan Hotel\", \"Amnis a Luxury Collection Hotel Kaohsiung Hilton Kaohsiung, Taiwan Resort\", \"Amnis a Luxury Collection Hotel Kaohsiung Hilton Kaohsiung, Taiwan\", \"THE AMNIS, a Luxury Collection Hotel, Kaohsiung Hotel\", \"THE AMNIS, a Luxury Collection Hotel, Kaohsiung Resort\", \"THE AMNIS, a Luxury Collection Hotel, Kaohsiung\", \"THE AMNIS, a Luxury Collection Hotel, Kaohsiung Kaohsiung, Taiwan Hotel\", \"THE AMNIS, a Luxury Collection Hotel, Kaohsiung Kaohsiung, Taiwan Resort\", \"THE AMNIS, a Luxury Collection Hotel, Kaohsiung Kaohsiung, Taiwan\"], \"v\": 3}": {
+    "lat": 22.6104726,
+    "lon": 120.3055197,
+    "formatted_address": "No. 199, Zhongshan 2nd Rd, Zhenxing Village, Cianjhen District, Kaohsiung City, Taiwan 80661",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJD2nSenwDbjQR-vBvRB7nhC8",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "No. 199, Zhongshan 2nd Rd, Zhenxing Village, Cianjhen District, Kaohsiung City, Taiwan 80661",
+      "geometry": {
+        "location": {
+          "lat": 22.6104726,
+          "lng": 120.3055197
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 22.6117146302915,
+            "lng": 120.3067895302915
+          },
+          "southwest": {
+            "lat": 22.6090166697085,
+            "lng": 120.3040915697085
+          }
+        }
+      },
+      "name": "THE AMNIS, a Luxury Collection Hotel, Kaohsiung",
+      "place_id": "ChIJD2nSenwDbjQR-vBvRB7nhC8",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.marriott.com/en-us/hotels/khhlc-the-amnis-a-luxury-collection-hotel-kaohsiung/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+    }
+  },
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"The Ritz-Carlton Rabat, Dar Es Salam\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Ritz-Carlton Rabat, Dar Es Salam The Ritz-Carlton Hotel\", \"The Ritz-Carlton Rabat, Dar Es Salam The Ritz-Carlton Resort\", \"The Ritz-Carlton Rabat, Dar Es Salam The Ritz-Carlton\", \"The Ritz-Carlton Rabat, Dar Es Salam The Ritz-Carlton Rabat, Morocco Hotel\", \"The Ritz-Carlton Rabat, Dar Es Salam The Ritz-Carlton Rabat, Morocco Resort\", \"The Ritz-Carlton Rabat, Dar Es Salam The Ritz-Carlton Rabat, Morocco\", \"The Ritz-Carlton Rabat, Dar Es Salam Hilton Hotel\", \"The Ritz-Carlton Rabat, Dar Es Salam Hilton Resort\", \"The Ritz-Carlton Rabat, Dar Es Salam Hilton\", \"The Ritz-Carlton Rabat, Dar Es Salam Hilton Rabat, Morocco Hotel\", \"The Ritz-Carlton Rabat, Dar Es Salam Hilton Rabat, Morocco Resort\", \"The Ritz-Carlton Rabat, Dar Es Salam Hilton Rabat, Morocco\", \"Ritz carlton Rabat Dar Es Salam The Ritz-Carlton Hotel\", \"Ritz carlton Rabat Dar Es Salam The Ritz-Carlton Resort\", \"Ritz carlton Rabat Dar Es Salam The Ritz-Carlton\", \"Ritz carlton Rabat Dar Es Salam The Ritz-Carlton Rabat, Morocco Hotel\", \"Ritz carlton Rabat Dar Es Salam The Ritz-Carlton Rabat, Morocco Resort\", \"Ritz carlton Rabat Dar Es Salam The Ritz-Carlton Rabat, Morocco\", \"Ritz carlton Rabat Dar Es Salam Hilton Hotel\", \"Ritz carlton Rabat Dar Es Salam Hilton Resort\", \"Ritz carlton Rabat Dar Es Salam Hilton\", \"Ritz carlton Rabat Dar Es Salam Hilton Rabat, Morocco Hotel\", \"Ritz carlton Rabat Dar Es Salam Hilton Rabat, Morocco Resort\", \"Ritz carlton Rabat Dar Es Salam Hilton Rabat, Morocco\", \"The Ritz-Carlton Rabat, Dar Es Salam Hotel\", \"The Ritz-Carlton Rabat, Dar Es Salam Resort\", \"The Ritz-Carlton Rabat, Dar Es Salam\", \"The Ritz-Carlton Rabat, Dar Es Salam Rabat, Morocco Hotel\", \"The Ritz-Carlton Rabat, Dar Es Salam Rabat, Morocco Resort\", \"The Ritz-Carlton Rabat, Dar Es Salam Rabat, Morocco\"], \"v\": 3}": {
+    "lat": 33.9202062,
+    "lon": -6.840898999999999,
+    "formatted_address": "KM9 Avenue Mohammed VI, Dar Essalam, Route, Rabat 10170, Morocco",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJ2Sb-gcgTpw0RqwgaObobhj8",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "KM9 Avenue Mohammed VI, Dar Essalam, Route, Rabat 10170, Morocco",
+      "geometry": {
+        "location": {
+          "lat": 33.9202062,
+          "lng": -6.840898999999999
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 33.9217190302915,
+            "lng": -6.839687169708498
+          },
+          "southwest": {
+            "lat": 33.9190210697085,
+            "lng": -6.842385130291502
+          }
+        }
+      },
+      "name": "The Ritz-Carlton Rabat, Dar Es Salam",
+      "place_id": "ChIJ2Sb-gcgTpw0RqwgaObobhj8",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.ritzcarlton.com/en/hotels/rbarz-the-ritz-carlton-rabat-dar-es-salam/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
     }
   }
 }

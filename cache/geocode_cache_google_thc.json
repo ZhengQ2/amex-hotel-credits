@@ -30984,94 +30984,6 @@
       "website": "https://mgallery.accor.com/hotels/8232?merchantid=seo-maps-FR-8232&sourceid=aw-cen&utm_source=google+Maps&utm_medium=seo+maps&utm_campaign=seo+maps&utm_term=MGallery-Launch"
     }
   },
-  "{\"brand\": \"MGM Resorts International\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Aria Resort Casino MGM Resorts International Hotel\", \"Aria Resort Casino MGM Resorts International Resort\", \"Aria Resort Casino MGM Resorts International\", \"Aria Resort Casino MGM Resorts International Las Vegas, Nevada US Hotel\", \"Aria Resort Casino MGM Resorts International Las Vegas, Nevada US Resort\", \"Aria Resort Casino MGM Resorts International Las Vegas, Nevada US\", \"Aria Resort Casino Hilton Hotel\", \"Aria Resort Casino Hilton Resort\", \"Aria Resort Casino Hilton\", \"Aria Resort Casino Hilton Las Vegas, Nevada US Hotel\", \"Aria Resort Casino Hilton Las Vegas, Nevada US Resort\", \"Aria Resort Casino Hilton Las Vegas, Nevada US\", \"ARIA Resort & Casino MGM Resorts International Hotel\", \"ARIA Resort & Casino MGM Resorts International Resort\", \"ARIA Resort & Casino MGM Resorts International\", \"ARIA Resort & Casino MGM Resorts International Las Vegas, Nevada US Hotel\", \"ARIA Resort & Casino MGM Resorts International Las Vegas, Nevada US Resort\", \"ARIA Resort & Casino MGM Resorts International Las Vegas, Nevada US\", \"ARIA Resort & Casino Hilton Hotel\", \"ARIA Resort & Casino Hilton Resort\", \"ARIA Resort & Casino Hilton\", \"ARIA Resort & Casino Hilton Las Vegas, Nevada US Hotel\", \"ARIA Resort & Casino Hilton Las Vegas, Nevada US Resort\", \"ARIA Resort & Casino Hilton Las Vegas, Nevada US\", \"ARIA Resort & Casino Hotel\", \"ARIA Resort & Casino Resort\", \"ARIA Resort & Casino\", \"ARIA Resort & Casino Las Vegas, Nevada US Hotel\", \"ARIA Resort & Casino Las Vegas, Nevada US Resort\", \"ARIA Resort & Casino Las Vegas, Nevada US\"], \"v\": 3}": {
-    "lat": 36.1073702,
-    "lon": -115.1767526,
-    "formatted_address": "3730 S Las Vegas Blvd, Las Vegas, NV 89158, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJhWQVHS7EyIARbwWzRC-I8y4",
-    "types": [
-      "casino",
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "3730 S Las Vegas Blvd, Las Vegas, NV 89158, USA",
-      "geometry": {
-        "location": {
-          "lat": 36.1073702,
-          "lng": -115.1767526
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 36.10906793029149,
-            "lng": -115.1752858197085
-          },
-          "southwest": {
-            "lat": 36.1063699697085,
-            "lng": -115.1779837802915
-          }
-        }
-      },
-      "name": "ARIA Resort & Casino",
-      "place_id": "ChIJhWQVHS7EyIARbwWzRC-I8y4",
-      "types": [
-        "casino",
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://aria.mgmresorts.com/en.html?ecid=GMB_AR_HO"
-    }
-  },
-  "{\"brand\": \"MGM Resorts International\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Mandalay Bay Resort Casino MGM Resorts International Hotel\", \"Mandalay Bay Resort Casino MGM Resorts International Resort\", \"Mandalay Bay Resort Casino MGM Resorts International\", \"Mandalay Bay Resort Casino MGM Resorts International Las Vegas, Nevada US Hotel\", \"Mandalay Bay Resort Casino MGM Resorts International Las Vegas, Nevada US Resort\", \"Mandalay Bay Resort Casino MGM Resorts International Las Vegas, Nevada US\", \"Mandalay Bay Resort Casino Hilton Hotel\", \"Mandalay Bay Resort Casino Hilton Resort\", \"Mandalay Bay Resort Casino Hilton\", \"Mandalay Bay Resort Casino Hilton Las Vegas, Nevada US Hotel\", \"Mandalay Bay Resort Casino Hilton Las Vegas, Nevada US Resort\", \"Mandalay Bay Resort Casino Hilton Las Vegas, Nevada US\", \"Mandalay Bay Resort & Casino MGM Resorts International Hotel\", \"Mandalay Bay Resort & Casino MGM Resorts International Resort\", \"Mandalay Bay Resort & Casino MGM Resorts International\", \"Mandalay Bay Resort & Casino MGM Resorts International Las Vegas, Nevada US Hotel\", \"Mandalay Bay Resort & Casino MGM Resorts International Las Vegas, Nevada US Resort\", \"Mandalay Bay Resort & Casino MGM Resorts International Las Vegas, Nevada US\", \"Mandalay Bay Resort & Casino Hilton Hotel\", \"Mandalay Bay Resort & Casino Hilton Resort\", \"Mandalay Bay Resort & Casino Hilton\", \"Mandalay Bay Resort & Casino Hilton Las Vegas, Nevada US Hotel\", \"Mandalay Bay Resort & Casino Hilton Las Vegas, Nevada US Resort\", \"Mandalay Bay Resort & Casino Hilton Las Vegas, Nevada US\", \"Mandalay Bay Resort & Casino Hotel\", \"Mandalay Bay Resort & Casino Resort\", \"Mandalay Bay Resort & Casino\", \"Mandalay Bay Resort & Casino Las Vegas, Nevada US Hotel\", \"Mandalay Bay Resort & Casino Las Vegas, Nevada US Resort\", \"Mandalay Bay Resort & Casino Las Vegas, Nevada US\"], \"v\": 3}": {
-    "lat": 36.1036224,
-    "lon": -115.1675744,
-    "formatted_address": "3799 S Las Vegas Blvd, Las Vegas, NV 89109, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJJQ6Ck8zFyIARfxB2vQVF2Z0",
-    "types": [
-      "casino",
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "3799 S Las Vegas Blvd, Las Vegas, NV 89109, USA",
-      "geometry": {
-        "location": {
-          "lat": 36.1036224,
-          "lng": -115.1675744
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 36.10374728029149,
-            "lng": -115.1639587
-          },
-          "southwest": {
-            "lat": 36.1010493197085,
-            "lng": -115.1724987
-          }
-        }
-      },
-      "name": "MGM Grand",
-      "place_id": "ChIJJQ6Ck8zFyIARfxB2vQVF2Z0",
-      "types": [
-        "casino",
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://mgmgrand.mgmresorts.com/en.html"
-    }
-  },
   "{\"brand\": \"MGM Resorts International\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Mgm Grand Hotel Casino MGM Resorts International Hotel\", \"Mgm Grand Hotel Casino MGM Resorts International Resort\", \"Mgm Grand Hotel Casino MGM Resorts International\", \"Mgm Grand Hotel Casino MGM Resorts International Las Vegas, Nevada US Hotel\", \"Mgm Grand Hotel Casino MGM Resorts International Las Vegas, Nevada US Resort\", \"Mgm Grand Hotel Casino MGM Resorts International Las Vegas, Nevada US\", \"Mgm Grand Hotel Casino Hilton Hotel\", \"Mgm Grand Hotel Casino Hilton Resort\", \"Mgm Grand Hotel Casino Hilton\", \"Mgm Grand Hotel Casino Hilton Las Vegas, Nevada US Hotel\", \"Mgm Grand Hotel Casino Hilton Las Vegas, Nevada US Resort\", \"Mgm Grand Hotel Casino Hilton Las Vegas, Nevada US\", \"MGM Grand Hotel & Casino MGM Resorts International Hotel\", \"MGM Grand Hotel & Casino MGM Resorts International Resort\", \"MGM Grand Hotel & Casino MGM Resorts International\", \"MGM Grand Hotel & Casino MGM Resorts International Las Vegas, Nevada US Hotel\", \"MGM Grand Hotel & Casino MGM Resorts International Las Vegas, Nevada US Resort\", \"MGM Grand Hotel & Casino MGM Resorts International Las Vegas, Nevada US\", \"MGM Grand Hotel & Casino Hilton Hotel\", \"MGM Grand Hotel & Casino Hilton Resort\", \"MGM Grand Hotel & Casino Hilton\", \"MGM Grand Hotel & Casino Hilton Las Vegas, Nevada US Hotel\", \"MGM Grand Hotel & Casino Hilton Las Vegas, Nevada US Resort\", \"MGM Grand Hotel & Casino Hilton Las Vegas, Nevada US\", \"MGM Grand Hotel & Casino Hotel\", \"MGM Grand Hotel & Casino Resort\", \"MGM Grand Hotel & Casino\", \"MGM Grand Hotel & Casino Las Vegas, Nevada US Hotel\", \"MGM Grand Hotel & Casino Las Vegas, Nevada US Resort\", \"MGM Grand Hotel & Casino Las Vegas, Nevada US\"], \"v\": 3}": {
     "lat": 36.1036224,
     "lon": -115.1675744,
@@ -62298,94 +62210,6 @@
         "point_of_interest"
       ],
       "website": "https://mgallery.accor.com/hotels/8232?merchantid=seo-maps-FR-8232&sourceid=aw-cen&utm_source=google+Maps&utm_medium=seo+maps&utm_campaign=seo+maps&utm_term=MGallery-Launch"
-    }
-  },
-  "{\"brand\": \"MGM Resorts International\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"ARIA Resort & Casino MGM Resorts International Hotel\", \"ARIA Resort & Casino MGM Resorts International Resort\", \"ARIA Resort & Casino MGM Resorts International\", \"ARIA Resort & Casino MGM Resorts International Las Vegas, Nevada US Hotel\", \"ARIA Resort & Casino MGM Resorts International Las Vegas, Nevada US Resort\", \"ARIA Resort & Casino MGM Resorts International Las Vegas, Nevada US\", \"ARIA Resort & Casino Hilton Hotel\", \"ARIA Resort & Casino Hilton Resort\", \"ARIA Resort & Casino Hilton\", \"ARIA Resort & Casino Hilton Las Vegas, Nevada US Hotel\", \"ARIA Resort & Casino Hilton Las Vegas, Nevada US Resort\", \"ARIA Resort & Casino Hilton Las Vegas, Nevada US\", \"Aria Resort Casino MGM Resorts International Hotel\", \"Aria Resort Casino MGM Resorts International Resort\", \"Aria Resort Casino MGM Resorts International\", \"Aria Resort Casino MGM Resorts International Las Vegas, Nevada US Hotel\", \"Aria Resort Casino MGM Resorts International Las Vegas, Nevada US Resort\", \"Aria Resort Casino MGM Resorts International Las Vegas, Nevada US\", \"Aria Resort Casino Hilton Hotel\", \"Aria Resort Casino Hilton Resort\", \"Aria Resort Casino Hilton\", \"Aria Resort Casino Hilton Las Vegas, Nevada US Hotel\", \"Aria Resort Casino Hilton Las Vegas, Nevada US Resort\", \"Aria Resort Casino Hilton Las Vegas, Nevada US\", \"ARIA Resort & Casino Hotel\", \"ARIA Resort & Casino Resort\", \"ARIA Resort & Casino\", \"ARIA Resort & Casino Las Vegas, Nevada US Hotel\", \"ARIA Resort & Casino Las Vegas, Nevada US Resort\", \"ARIA Resort & Casino Las Vegas, Nevada US\"], \"v\": 3}": {
-    "lat": 36.1073702,
-    "lon": -115.1767526,
-    "formatted_address": "3730 S Las Vegas Blvd, Las Vegas, NV 89158, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJhWQVHS7EyIARbwWzRC-I8y4",
-    "types": [
-      "casino",
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "3730 S Las Vegas Blvd, Las Vegas, NV 89158, USA",
-      "geometry": {
-        "location": {
-          "lat": 36.1073702,
-          "lng": -115.1767526
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 36.10906793029149,
-            "lng": -115.1752858197085
-          },
-          "southwest": {
-            "lat": 36.1063699697085,
-            "lng": -115.1779837802915
-          }
-        }
-      },
-      "name": "ARIA Resort & Casino",
-      "place_id": "ChIJhWQVHS7EyIARbwWzRC-I8y4",
-      "types": [
-        "casino",
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://aria.mgmresorts.com/en.html?ecid=GMB_AR_HO"
-    }
-  },
-  "{\"brand\": \"MGM Resorts International\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Mandalay Bay Resort & Casino MGM Resorts International Hotel\", \"Mandalay Bay Resort & Casino MGM Resorts International Resort\", \"Mandalay Bay Resort & Casino MGM Resorts International\", \"Mandalay Bay Resort & Casino MGM Resorts International Las Vegas, Nevada US Hotel\", \"Mandalay Bay Resort & Casino MGM Resorts International Las Vegas, Nevada US Resort\", \"Mandalay Bay Resort & Casino MGM Resorts International Las Vegas, Nevada US\", \"Mandalay Bay Resort & Casino Hilton Hotel\", \"Mandalay Bay Resort & Casino Hilton Resort\", \"Mandalay Bay Resort & Casino Hilton\", \"Mandalay Bay Resort & Casino Hilton Las Vegas, Nevada US Hotel\", \"Mandalay Bay Resort & Casino Hilton Las Vegas, Nevada US Resort\", \"Mandalay Bay Resort & Casino Hilton Las Vegas, Nevada US\", \"Mandalay Bay Resort Casino MGM Resorts International Hotel\", \"Mandalay Bay Resort Casino MGM Resorts International Resort\", \"Mandalay Bay Resort Casino MGM Resorts International\", \"Mandalay Bay Resort Casino MGM Resorts International Las Vegas, Nevada US Hotel\", \"Mandalay Bay Resort Casino MGM Resorts International Las Vegas, Nevada US Resort\", \"Mandalay Bay Resort Casino MGM Resorts International Las Vegas, Nevada US\", \"Mandalay Bay Resort Casino Hilton Hotel\", \"Mandalay Bay Resort Casino Hilton Resort\", \"Mandalay Bay Resort Casino Hilton\", \"Mandalay Bay Resort Casino Hilton Las Vegas, Nevada US Hotel\", \"Mandalay Bay Resort Casino Hilton Las Vegas, Nevada US Resort\", \"Mandalay Bay Resort Casino Hilton Las Vegas, Nevada US\", \"Mandalay Bay Resort & Casino Hotel\", \"Mandalay Bay Resort & Casino Resort\", \"Mandalay Bay Resort & Casino\", \"Mandalay Bay Resort & Casino Las Vegas, Nevada US Hotel\", \"Mandalay Bay Resort & Casino Las Vegas, Nevada US Resort\", \"Mandalay Bay Resort & Casino Las Vegas, Nevada US\"], \"v\": 3}": {
-    "lat": 36.0921847,
-    "lon": -115.1748583,
-    "formatted_address": "3950 S Las Vegas Blvd, Las Vegas, NV 89119, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJYUKC-8_FyIAR7920xSWK9pc",
-    "types": [
-      "casino",
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "3950 S Las Vegas Blvd, Las Vegas, NV 89119, USA",
-      "geometry": {
-        "location": {
-          "lat": 36.0921847,
-          "lng": -115.1748583
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 36.0940784302915,
-            "lng": -115.1736067697085
-          },
-          "southwest": {
-            "lat": 36.0913804697085,
-            "lng": -115.1763047302915
-          }
-        }
-      },
-      "name": "Mandalay Bay",
-      "place_id": "ChIJYUKC-8_FyIAR7920xSWK9pc",
-      "types": [
-        "casino",
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://mandalaybay.mgmresorts.com/en.html"
     }
   },
   "{\"brand\": \"MGM Resorts International\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"MGM Grand Hotel & Casino MGM Resorts International Hotel\", \"MGM Grand Hotel & Casino MGM Resorts International Resort\", \"MGM Grand Hotel & Casino MGM Resorts International\", \"MGM Grand Hotel & Casino MGM Resorts International Las Vegas, Nevada US Hotel\", \"MGM Grand Hotel & Casino MGM Resorts International Las Vegas, Nevada US Resort\", \"MGM Grand Hotel & Casino MGM Resorts International Las Vegas, Nevada US\", \"MGM Grand Hotel & Casino Hilton Hotel\", \"MGM Grand Hotel & Casino Hilton Resort\", \"MGM Grand Hotel & Casino Hilton\", \"MGM Grand Hotel & Casino Hilton Las Vegas, Nevada US Hotel\", \"MGM Grand Hotel & Casino Hilton Las Vegas, Nevada US Resort\", \"MGM Grand Hotel & Casino Hilton Las Vegas, Nevada US\", \"Mgm Grand Hotel Casino MGM Resorts International Hotel\", \"Mgm Grand Hotel Casino MGM Resorts International Resort\", \"Mgm Grand Hotel Casino MGM Resorts International\", \"Mgm Grand Hotel Casino MGM Resorts International Las Vegas, Nevada US Hotel\", \"Mgm Grand Hotel Casino MGM Resorts International Las Vegas, Nevada US Resort\", \"Mgm Grand Hotel Casino MGM Resorts International Las Vegas, Nevada US\", \"Mgm Grand Hotel Casino Hilton Hotel\", \"Mgm Grand Hotel Casino Hilton Resort\", \"Mgm Grand Hotel Casino Hilton\", \"Mgm Grand Hotel Casino Hilton Las Vegas, Nevada US Hotel\", \"Mgm Grand Hotel Casino Hilton Las Vegas, Nevada US Resort\", \"Mgm Grand Hotel Casino Hilton Las Vegas, Nevada US\", \"MGM Grand Hotel & Casino Hotel\", \"MGM Grand Hotel & Casino Resort\", \"MGM Grand Hotel & Casino\", \"MGM Grand Hotel & Casino Las Vegas, Nevada US Hotel\", \"MGM Grand Hotel & Casino Las Vegas, Nevada US Resort\", \"MGM Grand Hotel & Casino Las Vegas, Nevada US\"], \"v\": 3}": {
@@ -108302,94 +108126,6 @@
       "website": "https://mgallery.accor.com/hotels/8232?merchantid=seo-maps-FR-8232&sourceid=aw-cen&utm_source=google+Maps&utm_medium=seo+maps&utm_campaign=seo+maps&utm_term=MGallery-Launch"
     }
   },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"ARIA Resort & Casino\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"ARIA Resort & Casino MGM Resorts International Hotel\", \"ARIA Resort & Casino MGM Resorts International Resort\", \"ARIA Resort & Casino MGM Resorts International\", \"ARIA Resort & Casino MGM Resorts International Las Vegas, Nevada US Hotel\", \"ARIA Resort & Casino MGM Resorts International Las Vegas, Nevada US Resort\", \"ARIA Resort & Casino MGM Resorts International Las Vegas, Nevada US\", \"ARIA Resort & Casino Hilton Hotel\", \"ARIA Resort & Casino Hilton Resort\", \"ARIA Resort & Casino Hilton\", \"ARIA Resort & Casino Hilton Las Vegas, Nevada US Hotel\", \"ARIA Resort & Casino Hilton Las Vegas, Nevada US Resort\", \"ARIA Resort & Casino Hilton Las Vegas, Nevada US\", \"Aria Resort Casino MGM Resorts International Hotel\", \"Aria Resort Casino MGM Resorts International Resort\", \"Aria Resort Casino MGM Resorts International\", \"Aria Resort Casino MGM Resorts International Las Vegas, Nevada US Hotel\", \"Aria Resort Casino MGM Resorts International Las Vegas, Nevada US Resort\", \"Aria Resort Casino MGM Resorts International Las Vegas, Nevada US\", \"Aria Resort Casino Hilton Hotel\", \"Aria Resort Casino Hilton Resort\", \"Aria Resort Casino Hilton\", \"Aria Resort Casino Hilton Las Vegas, Nevada US Hotel\", \"Aria Resort Casino Hilton Las Vegas, Nevada US Resort\", \"Aria Resort Casino Hilton Las Vegas, Nevada US\", \"ARIA Resort & Casino Hotel\", \"ARIA Resort & Casino Resort\", \"ARIA Resort & Casino\", \"ARIA Resort & Casino Las Vegas, Nevada US Hotel\", \"ARIA Resort & Casino Las Vegas, Nevada US Resort\", \"ARIA Resort & Casino Las Vegas, Nevada US\"], \"v\": 3}": {
-    "lat": 36.1073702,
-    "lon": -115.1767526,
-    "formatted_address": "3730 S Las Vegas Blvd, Las Vegas, NV 89158, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJhWQVHS7EyIARbwWzRC-I8y4",
-    "types": [
-      "casino",
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "3730 S Las Vegas Blvd, Las Vegas, NV 89158, USA",
-      "geometry": {
-        "location": {
-          "lat": 36.1073702,
-          "lng": -115.1767526
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 36.10906793029149,
-            "lng": -115.1752858197085
-          },
-          "southwest": {
-            "lat": 36.1063699697085,
-            "lng": -115.1779837802915
-          }
-        }
-      },
-      "name": "ARIA Resort & Casino",
-      "place_id": "ChIJhWQVHS7EyIARbwWzRC-I8y4",
-      "types": [
-        "casino",
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://aria.mgmresorts.com/en.html?ecid=GMB_AR_HO"
-    }
-  },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Mandalay Bay Resort & Casino\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Mandalay Bay Resort & Casino MGM Resorts International Hotel\", \"Mandalay Bay Resort & Casino MGM Resorts International Resort\", \"Mandalay Bay Resort & Casino MGM Resorts International\", \"Mandalay Bay Resort & Casino MGM Resorts International Las Vegas, Nevada US Hotel\", \"Mandalay Bay Resort & Casino MGM Resorts International Las Vegas, Nevada US Resort\", \"Mandalay Bay Resort & Casino MGM Resorts International Las Vegas, Nevada US\", \"Mandalay Bay Resort & Casino Hilton Hotel\", \"Mandalay Bay Resort & Casino Hilton Resort\", \"Mandalay Bay Resort & Casino Hilton\", \"Mandalay Bay Resort & Casino Hilton Las Vegas, Nevada US Hotel\", \"Mandalay Bay Resort & Casino Hilton Las Vegas, Nevada US Resort\", \"Mandalay Bay Resort & Casino Hilton Las Vegas, Nevada US\", \"Mandalay Bay Resort Casino MGM Resorts International Hotel\", \"Mandalay Bay Resort Casino MGM Resorts International Resort\", \"Mandalay Bay Resort Casino MGM Resorts International\", \"Mandalay Bay Resort Casino MGM Resorts International Las Vegas, Nevada US Hotel\", \"Mandalay Bay Resort Casino MGM Resorts International Las Vegas, Nevada US Resort\", \"Mandalay Bay Resort Casino MGM Resorts International Las Vegas, Nevada US\", \"Mandalay Bay Resort Casino Hilton Hotel\", \"Mandalay Bay Resort Casino Hilton Resort\", \"Mandalay Bay Resort Casino Hilton\", \"Mandalay Bay Resort Casino Hilton Las Vegas, Nevada US Hotel\", \"Mandalay Bay Resort Casino Hilton Las Vegas, Nevada US Resort\", \"Mandalay Bay Resort Casino Hilton Las Vegas, Nevada US\", \"Mandalay Bay Resort & Casino Hotel\", \"Mandalay Bay Resort & Casino Resort\", \"Mandalay Bay Resort & Casino\", \"Mandalay Bay Resort & Casino Las Vegas, Nevada US Hotel\", \"Mandalay Bay Resort & Casino Las Vegas, Nevada US Resort\", \"Mandalay Bay Resort & Casino Las Vegas, Nevada US\"], \"v\": 3}": {
-    "lat": 36.1036224,
-    "lon": -115.1675744,
-    "formatted_address": "3799 S Las Vegas Blvd, Las Vegas, NV 89109, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJJQ6Ck8zFyIARfxB2vQVF2Z0",
-    "types": [
-      "casino",
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "3799 S Las Vegas Blvd, Las Vegas, NV 89109, USA",
-      "geometry": {
-        "location": {
-          "lat": 36.1036224,
-          "lng": -115.1675744
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 36.10374728029149,
-            "lng": -115.1639587
-          },
-          "southwest": {
-            "lat": 36.1010493197085,
-            "lng": -115.1724987
-          }
-        }
-      },
-      "name": "MGM Grand",
-      "place_id": "ChIJJQ6Ck8zFyIARfxB2vQVF2Z0",
-      "types": [
-        "casino",
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://mgmgrand.mgmresorts.com/en.html"
-    }
-  },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"MGM Grand Hotel & Casino\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"MGM Grand Hotel & Casino MGM Resorts International Hotel\", \"MGM Grand Hotel & Casino MGM Resorts International Resort\", \"MGM Grand Hotel & Casino MGM Resorts International\", \"MGM Grand Hotel & Casino MGM Resorts International Las Vegas, Nevada US Hotel\", \"MGM Grand Hotel & Casino MGM Resorts International Las Vegas, Nevada US Resort\", \"MGM Grand Hotel & Casino MGM Resorts International Las Vegas, Nevada US\", \"MGM Grand Hotel & Casino Hilton Hotel\", \"MGM Grand Hotel & Casino Hilton Resort\", \"MGM Grand Hotel & Casino Hilton\", \"MGM Grand Hotel & Casino Hilton Las Vegas, Nevada US Hotel\", \"MGM Grand Hotel & Casino Hilton Las Vegas, Nevada US Resort\", \"MGM Grand Hotel & Casino Hilton Las Vegas, Nevada US\", \"Mgm Grand Hotel Casino MGM Resorts International Hotel\", \"Mgm Grand Hotel Casino MGM Resorts International Resort\", \"Mgm Grand Hotel Casino MGM Resorts International\", \"Mgm Grand Hotel Casino MGM Resorts International Las Vegas, Nevada US Hotel\", \"Mgm Grand Hotel Casino MGM Resorts International Las Vegas, Nevada US Resort\", \"Mgm Grand Hotel Casino MGM Resorts International Las Vegas, Nevada US\", \"Mgm Grand Hotel Casino Hilton Hotel\", \"Mgm Grand Hotel Casino Hilton Resort\", \"Mgm Grand Hotel Casino Hilton\", \"Mgm Grand Hotel Casino Hilton Las Vegas, Nevada US Hotel\", \"Mgm Grand Hotel Casino Hilton Las Vegas, Nevada US Resort\", \"Mgm Grand Hotel Casino Hilton Las Vegas, Nevada US\", \"MGM Grand Hotel & Casino Hotel\", \"MGM Grand Hotel & Casino Resort\", \"MGM Grand Hotel & Casino\", \"MGM Grand Hotel & Casino Las Vegas, Nevada US Hotel\", \"MGM Grand Hotel & Casino Las Vegas, Nevada US Resort\", \"MGM Grand Hotel & Casino Las Vegas, Nevada US\"], \"v\": 3}": {
     "lat": 36.1036224,
     "lon": -115.1675744,
@@ -153217,50 +152953,6 @@
       "website": "https://mgallery.accor.com/hotels/8232?merchantid=seo-maps-FR-8232&sourceid=aw-cen&utm_source=google+Maps&utm_medium=seo+maps&utm_campaign=seo+maps&utm_term=MGallery-Launch"
     }
   },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Mandalay Bay Resort And Casino\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Mandalay Bay Resort And Casino MGM Resorts International Hotel\", \"Mandalay Bay Resort And Casino MGM Resorts International Resort\", \"Mandalay Bay Resort And Casino MGM Resorts International\", \"Mandalay Bay Resort And Casino MGM Resorts International Las Vegas, Nevada US Hotel\", \"Mandalay Bay Resort And Casino MGM Resorts International Las Vegas, Nevada US Resort\", \"Mandalay Bay Resort And Casino MGM Resorts International Las Vegas, Nevada US\", \"Mandalay Bay Resort And Casino Hilton Hotel\", \"Mandalay Bay Resort And Casino Hilton Resort\", \"Mandalay Bay Resort And Casino Hilton\", \"Mandalay Bay Resort And Casino Hilton Las Vegas, Nevada US Hotel\", \"Mandalay Bay Resort And Casino Hilton Las Vegas, Nevada US Resort\", \"Mandalay Bay Resort And Casino Hilton Las Vegas, Nevada US\", \"Mandalay Bay Resort Casino MGM Resorts International Hotel\", \"Mandalay Bay Resort Casino MGM Resorts International Resort\", \"Mandalay Bay Resort Casino MGM Resorts International\", \"Mandalay Bay Resort Casino MGM Resorts International Las Vegas, Nevada US Hotel\", \"Mandalay Bay Resort Casino MGM Resorts International Las Vegas, Nevada US Resort\", \"Mandalay Bay Resort Casino MGM Resorts International Las Vegas, Nevada US\", \"Mandalay Bay Resort Casino Hilton Hotel\", \"Mandalay Bay Resort Casino Hilton Resort\", \"Mandalay Bay Resort Casino Hilton\", \"Mandalay Bay Resort Casino Hilton Las Vegas, Nevada US Hotel\", \"Mandalay Bay Resort Casino Hilton Las Vegas, Nevada US Resort\", \"Mandalay Bay Resort Casino Hilton Las Vegas, Nevada US\", \"Mandalay Bay Resort And Casino Hotel\", \"Mandalay Bay Resort And Casino Resort\", \"Mandalay Bay Resort And Casino\", \"Mandalay Bay Resort And Casino Las Vegas, Nevada US Hotel\", \"Mandalay Bay Resort And Casino Las Vegas, Nevada US Resort\", \"Mandalay Bay Resort And Casino Las Vegas, Nevada US\"], \"v\": 3}": {
-    "lat": 36.0921847,
-    "lon": -115.1748583,
-    "formatted_address": "3950 S Las Vegas Blvd, Las Vegas, NV 89119, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJYUKC-8_FyIAR7920xSWK9pc",
-    "types": [
-      "casino",
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "3950 S Las Vegas Blvd, Las Vegas, NV 89119, USA",
-      "geometry": {
-        "location": {
-          "lat": 36.0921847,
-          "lng": -115.1748583
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 36.0940784302915,
-            "lng": -115.1736067697085
-          },
-          "southwest": {
-            "lat": 36.0913804697085,
-            "lng": -115.1763047302915
-          }
-        }
-      },
-      "name": "Mandalay Bay",
-      "place_id": "ChIJYUKC-8_FyIAR7920xSWK9pc",
-      "types": [
-        "casino",
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://mandalaybay.mgmresorts.com/en.html"
-    }
-  },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"NH Collection Barcelona Gran Hotel Calder\\u00f3n\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"NH Collection Barcelona Gran Hotel Calder\\u00f3n NH Collection Hotels Hotel\", \"NH Collection Barcelona Gran Hotel Calder\\u00f3n NH Collection Hotels Resort\", \"NH Collection Barcelona Gran Hotel Calder\\u00f3n NH Collection Hotels\", \"NH Collection Barcelona Gran Hotel Calder\\u00f3n NH Collection Hotels Barcelona, Spain Hotel\", \"NH Collection Barcelona Gran Hotel Calder\\u00f3n NH Collection Hotels Barcelona, Spain Resort\", \"NH Collection Barcelona Gran Hotel Calder\\u00f3n NH Collection Hotels Barcelona, Spain\", \"NH Collection Barcelona Gran Hotel Calder\\u00f3n Hilton Hotel\", \"NH Collection Barcelona Gran Hotel Calder\\u00f3n Hilton Resort\", \"NH Collection Barcelona Gran Hotel Calder\\u00f3n Hilton\", \"NH Collection Barcelona Gran Hotel Calder\\u00f3n Hilton Barcelona, Spain Hotel\", \"NH Collection Barcelona Gran Hotel Calder\\u00f3n Hilton Barcelona, Spain Resort\", \"NH Collection Barcelona Gran Hotel Calder\\u00f3n Hilton Barcelona, Spain\", \"Nh Collection Barcelona Gran Hotel Calderon NH Collection Hotels Hotel\", \"Nh Collection Barcelona Gran Hotel Calderon NH Collection Hotels Resort\", \"Nh Collection Barcelona Gran Hotel Calderon NH Collection Hotels\", \"Nh Collection Barcelona Gran Hotel Calderon NH Collection Hotels Barcelona, Spain Hotel\", \"Nh Collection Barcelona Gran Hotel Calderon NH Collection Hotels Barcelona, Spain Resort\", \"Nh Collection Barcelona Gran Hotel Calderon NH Collection Hotels Barcelona, Spain\", \"Nh Collection Barcelona Gran Hotel Calderon Hilton Hotel\", \"Nh Collection Barcelona Gran Hotel Calderon Hilton Resort\", \"Nh Collection Barcelona Gran Hotel Calderon Hilton\", \"Nh Collection Barcelona Gran Hotel Calderon Hilton Barcelona, Spain Hotel\", \"Nh Collection Barcelona Gran Hotel Calderon Hilton Barcelona, Spain Resort\", \"Nh Collection Barcelona Gran Hotel Calderon Hilton Barcelona, Spain\", \"NH Collection Barcelona Gran Hotel Calder\\u00f3n Hotel\", \"NH Collection Barcelona Gran Hotel Calder\\u00f3n Resort\", \"NH Collection Barcelona Gran Hotel Calder\\u00f3n\", \"NH Collection Barcelona Gran Hotel Calder\\u00f3n Barcelona, Spain Hotel\", \"NH Collection Barcelona Gran Hotel Calder\\u00f3n Barcelona, Spain Resort\", \"NH Collection Barcelona Gran Hotel Calder\\u00f3n Barcelona, Spain\"], \"v\": 3}": {
     "lat": 41.3893025,
     "lon": 2.16604,
@@ -164417,6 +164109,483 @@
         "point_of_interest"
       ],
       "website": "https://www.marriott.com/en-us/hotels/hnmwi-the-westin-maui-resort-and-spa-kaanapali/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+    }
+  },
+  "{\"brand\": \"THC\", \"hotel_name\": \"Gaylord Rockies Resort\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Gaylord Rockies Resort\"], \"v\": 3}": null,
+  "{\"brand\": \"THC\", \"hotel_name\": \"Grand Hyatt Deer Valley\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Grand Hyatt Deer Valley\"], \"v\": 3}": null,
+  "{\"brand\": \"THC\", \"hotel_name\": \"JW Marriott Reston Station\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"JW Marriott Reston Station\"], \"v\": 3}": null,
+  "{\"brand\": \"THC\", \"hotel_name\": \"JW Marriott Tucson Starr Pass Resort & Spa\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"JW Marriott Tucson Starr Pass Resort & Spa\"], \"v\": 3}": null,
+  "{\"brand\": \"THC\", \"hotel_name\": \"The Stoneleigh, Autograph Collection\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Stoneleigh, Autograph Collection\"], \"v\": 3}": null,
+  "{\"brand\": \"THC\", \"hotel_name\": \"Los Suenos Marriott Ocean & Golf Resort\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Los Suenos Marriott Ocean & Golf Resort\"], \"v\": 3}": null,
+  "{\"brand\": \"THC\", \"hotel_name\": \"Roomers Berlin Steinplatz, Autograph Collection\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Roomers Berlin Steinplatz, Autograph Collection\"], \"v\": 3}": null,
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Lovango Resort & Beach Club\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Lovango Resort & Beach Club Hotel\", \"Lovango Resort & Beach Club Resort\", \"Lovango Resort & Beach Club\", \"Lovango Resort & Beach Club St. John, U.S. Virgin Islands Hotel\", \"Lovango Resort & Beach Club St. John, U.S. Virgin Islands Resort\", \"Lovango Resort & Beach Club St. John, U.S. Virgin Islands\", \"Lovango Resort Beach Club Hotel\", \"Lovango Resort Beach Club Resort\", \"Lovango Resort Beach Club\", \"Lovango Resort Beach Club St. John, U.S. Virgin Islands Hotel\", \"Lovango Resort Beach Club St. John, U.S. Virgin Islands Resort\", \"Lovango Resort Beach Club St. John, U.S. Virgin Islands\"], \"v\": 3}": {
+    "lat": 18.3606258,
+    "lon": -64.8025032,
+    "formatted_address": "1, Lovango Cay, St. John, St John 00830, USVI",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJLXmQKIMNBYwREJ6eVv3g3nY",
+    "types": [
+      "establishment",
+      "food",
+      "lodging",
+      "point_of_interest",
+      "restaurant"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "1, Lovango Cay, St. John, St John 00830, USVI",
+      "geometry": {
+        "location": {
+          "lat": 18.3606258,
+          "lng": -64.8025032
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 18.3619747802915,
+            "lng": -64.80115421970851
+          },
+          "southwest": {
+            "lat": 18.3592768197085,
+            "lng": -64.80385218029151
+          }
+        }
+      },
+      "name": "Lovango Resort & Beach Club, St. John",
+      "place_id": "ChIJLXmQKIMNBYwREJ6eVv3g3nY",
+      "types": [
+        "establishment",
+        "food",
+        "lodging",
+        "point_of_interest",
+        "restaurant"
+      ],
+      "website": "https://www.lovangovi.com/?utm_source=GMB&utm_medium=GMB&utm_campaign=GMB"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Roomers Berlin Steinplatz, Autograph Collection\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Roomers Berlin Steinplatz, Autograph Collection Autograph Collection Hotels Hotel\", \"Roomers Berlin Steinplatz, Autograph Collection Autograph Collection Hotels Resort\", \"Roomers Berlin Steinplatz, Autograph Collection Autograph Collection Hotels\", \"Roomers Berlin Steinplatz, Autograph Collection Autograph Collection Hotels Berlin, Germany Hotel\", \"Roomers Berlin Steinplatz, Autograph Collection Autograph Collection Hotels Berlin, Germany Resort\", \"Roomers Berlin Steinplatz, Autograph Collection Autograph Collection Hotels Berlin, Germany\", \"Roomers Berlin Steinplatz, Autograph Collection Hilton Hotel\", \"Roomers Berlin Steinplatz, Autograph Collection Hilton Resort\", \"Roomers Berlin Steinplatz, Autograph Collection Hilton\", \"Roomers Berlin Steinplatz, Autograph Collection Hilton Berlin, Germany Hotel\", \"Roomers Berlin Steinplatz, Autograph Collection Hilton Berlin, Germany Resort\", \"Roomers Berlin Steinplatz, Autograph Collection Hilton Berlin, Germany\", \"Roomers Berlin Steinplatz Autograph Collection Autograph Collection Hotels Hotel\", \"Roomers Berlin Steinplatz Autograph Collection Autograph Collection Hotels Resort\", \"Roomers Berlin Steinplatz Autograph Collection Autograph Collection Hotels\", \"Roomers Berlin Steinplatz Autograph Collection Autograph Collection Hotels Berlin, Germany Hotel\", \"Roomers Berlin Steinplatz Autograph Collection Autograph Collection Hotels Berlin, Germany Resort\", \"Roomers Berlin Steinplatz Autograph Collection Autograph Collection Hotels Berlin, Germany\", \"Roomers Berlin Steinplatz Autograph Collection Hilton Hotel\", \"Roomers Berlin Steinplatz Autograph Collection Hilton Resort\", \"Roomers Berlin Steinplatz Autograph Collection Hilton\", \"Roomers Berlin Steinplatz Autograph Collection Hilton Berlin, Germany Hotel\", \"Roomers Berlin Steinplatz Autograph Collection Hilton Berlin, Germany Resort\", \"Roomers Berlin Steinplatz Autograph Collection Hilton Berlin, Germany\", \"Roomers Berlin Steinplatz, Autograph Collection Hotel\", \"Roomers Berlin Steinplatz, Autograph Collection Resort\", \"Roomers Berlin Steinplatz, Autograph Collection\", \"Roomers Berlin Steinplatz, Autograph Collection Berlin, Germany Hotel\", \"Roomers Berlin Steinplatz, Autograph Collection Berlin, Germany Resort\", \"Roomers Berlin Steinplatz, Autograph Collection Berlin, Germany\"], \"v\": 3}": {
+    "lat": 52.5081881,
+    "lon": 13.326423,
+    "formatted_address": "Steinpl. 4, 10623 Berlin, Germany",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJN-yFY_1QqEcR7yx4_k1E4Mk",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Steinpl. 4, 10623 Berlin, Germany",
+      "geometry": {
+        "location": {
+          "lat": 52.5081881,
+          "lng": 13.326423
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 52.50959793029149,
+            "lng": 13.3276721802915
+          },
+          "southwest": {
+            "lat": 52.5068999697085,
+            "lng": 13.3249742197085
+          }
+        }
+      },
+      "name": "Roomers Berlin Steinplatz, Autograph Collection",
+      "place_id": "ChIJN-yFY_1QqEcR7yx4_k1E4Mk",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.marriott.com/en-us/hotels/berak-roomers-berlin-steinplatz-autograph-collection/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"The Stoneleigh, Autograph Collection\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Stoneleigh, Autograph Collection Autograph Collection Hotels Hotel\", \"The Stoneleigh, Autograph Collection Autograph Collection Hotels Resort\", \"The Stoneleigh, Autograph Collection Autograph Collection Hotels\", \"The Stoneleigh, Autograph Collection Autograph Collection Hotels Dallas, Texas US Hotel\", \"The Stoneleigh, Autograph Collection Autograph Collection Hotels Dallas, Texas US Resort\", \"The Stoneleigh, Autograph Collection Autograph Collection Hotels Dallas, Texas US\", \"The Stoneleigh, Autograph Collection Hilton Hotel\", \"The Stoneleigh, Autograph Collection Hilton Resort\", \"The Stoneleigh, Autograph Collection Hilton\", \"The Stoneleigh, Autograph Collection Hilton Dallas, Texas US Hotel\", \"The Stoneleigh, Autograph Collection Hilton Dallas, Texas US Resort\", \"The Stoneleigh, Autograph Collection Hilton Dallas, Texas US\", \"Stoneleigh Autograph Collection Autograph Collection Hotels Hotel\", \"Stoneleigh Autograph Collection Autograph Collection Hotels Resort\", \"Stoneleigh Autograph Collection Autograph Collection Hotels\", \"Stoneleigh Autograph Collection Autograph Collection Hotels Dallas, Texas US Hotel\", \"Stoneleigh Autograph Collection Autograph Collection Hotels Dallas, Texas US Resort\", \"Stoneleigh Autograph Collection Autograph Collection Hotels Dallas, Texas US\", \"Stoneleigh Autograph Collection Hilton Hotel\", \"Stoneleigh Autograph Collection Hilton Resort\", \"Stoneleigh Autograph Collection Hilton\", \"Stoneleigh Autograph Collection Hilton Dallas, Texas US Hotel\", \"Stoneleigh Autograph Collection Hilton Dallas, Texas US Resort\", \"Stoneleigh Autograph Collection Hilton Dallas, Texas US\", \"The Stoneleigh, Autograph Collection Hotel\", \"The Stoneleigh, Autograph Collection Resort\", \"The Stoneleigh, Autograph Collection\", \"The Stoneleigh, Autograph Collection Dallas, Texas US Hotel\", \"The Stoneleigh, Autograph Collection Dallas, Texas US Resort\", \"The Stoneleigh, Autograph Collection Dallas, Texas US\"], \"v\": 3}": {
+    "lat": 32.7974743,
+    "lon": -96.8073594,
+    "formatted_address": "2927 Maple Ave, Dallas, TX 75201, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJmZ3OJyuZToYRliUaiAxeJMc",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "2927 Maple Ave, Dallas, TX 75201, USA",
+      "geometry": {
+        "location": {
+          "lat": 32.7974743,
+          "lng": -96.8073594
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 32.7989477802915,
+            "lng": -96.8058631697085
+          },
+          "southwest": {
+            "lat": 32.79624981970851,
+            "lng": -96.80856113029152
+          }
+        }
+      },
+      "name": "The Stoneleigh, Autograph Collection",
+      "place_id": "ChIJmZ3OJyuZToYRliUaiAxeJMc",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.marriott.com/en-us/hotels/dalkl-the-stoneleigh-autograph-collection/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Grand Hyatt Deer Valley\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Grand Hyatt Deer Valley Grand Hyatt Hotel\", \"Grand Hyatt Deer Valley Grand Hyatt Resort\", \"Grand Hyatt Deer Valley Grand Hyatt\", \"Grand Hyatt Deer Valley Grand Hyatt Park City, Utah US Hotel\", \"Grand Hyatt Deer Valley Grand Hyatt Park City, Utah US Resort\", \"Grand Hyatt Deer Valley Grand Hyatt Park City, Utah US\", \"Grand Hyatt Deer Valley Hilton Hotel\", \"Grand Hyatt Deer Valley Hilton Resort\", \"Grand Hyatt Deer Valley Hilton\", \"Grand Hyatt Deer Valley Hilton Park City, Utah US Hotel\", \"Grand Hyatt Deer Valley Hilton Park City, Utah US Resort\", \"Grand Hyatt Deer Valley Hilton Park City, Utah US\", \"Grand Hyatt Deer Valley Hotel\", \"Grand Hyatt Deer Valley Resort\", \"Grand Hyatt Deer Valley\", \"Grand Hyatt Deer Valley Park City, Utah US Hotel\", \"Grand Hyatt Deer Valley Park City, Utah US Resort\", \"Grand Hyatt Deer Valley Park City, Utah US\"], \"v\": 3}": {
+    "lat": 40.62092699999999,
+    "lon": -111.441213,
+    "formatted_address": "1702 Glencoe Mountain Wy, Park City, UT 84060, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJWX_kHuUMUocRJ5F-Isnj4R0",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "1702 Glencoe Mountain Wy, Park City, UT 84060, USA",
+      "geometry": {
+        "location": {
+          "lat": 40.62092699999999,
+          "lng": -111.441213
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 40.62212733029149,
+            "lng": -111.4402544197085
+          },
+          "southwest": {
+            "lat": 40.6194293697085,
+            "lng": -111.4429523802915
+          }
+        }
+      },
+      "name": "Grand Hyatt Deer Valley",
+      "place_id": "ChIJWX_kHuUMUocRJ5F-Isnj4R0",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.hyatt.com/grand-hyatt/en-US/slcgp-grand-hyatt-deer-valley?src=corp_lclb_google_seo_slcgp&utm_source=google&utm_medium=organic&utm_campaign=lmr"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"JW Marriott Reston Station\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"JW Marriott Reston Station JW Marriott Hotel\", \"JW Marriott Reston Station JW Marriott Resort\", \"JW Marriott Reston Station JW Marriott\", \"JW Marriott Reston Station JW Marriott Reston, Virginia US Hotel\", \"JW Marriott Reston Station JW Marriott Reston, Virginia US Resort\", \"JW Marriott Reston Station JW Marriott Reston, Virginia US\", \"JW Marriott Reston Station Hilton Hotel\", \"JW Marriott Reston Station Hilton Resort\", \"JW Marriott Reston Station Hilton\", \"JW Marriott Reston Station Hilton Reston, Virginia US Hotel\", \"JW Marriott Reston Station Hilton Reston, Virginia US Resort\", \"JW Marriott Reston Station Hilton Reston, Virginia US\", \"Jw Marriott Reston Station JW Marriott Hotel\", \"Jw Marriott Reston Station JW Marriott Resort\", \"Jw Marriott Reston Station JW Marriott\", \"Jw Marriott Reston Station JW Marriott Reston, Virginia US Hotel\", \"Jw Marriott Reston Station JW Marriott Reston, Virginia US Resort\", \"Jw Marriott Reston Station JW Marriott Reston, Virginia US\", \"Jw Marriott Reston Station Hilton Hotel\", \"Jw Marriott Reston Station Hilton Resort\", \"Jw Marriott Reston Station Hilton\", \"Jw Marriott Reston Station Hilton Reston, Virginia US Hotel\", \"Jw Marriott Reston Station Hilton Reston, Virginia US Resort\", \"Jw Marriott Reston Station Hilton Reston, Virginia US\", \"JW Marriott Reston Station Hotel\", \"JW Marriott Reston Station Resort\", \"JW Marriott Reston Station\", \"JW Marriott Reston Station Reston, Virginia US Hotel\", \"JW Marriott Reston Station Reston, Virginia US Resort\", \"JW Marriott Reston Station Reston, Virginia US\"], \"v\": 3}": {
+    "lat": 38.9492005,
+    "lon": -77.3369781,
+    "formatted_address": "11350 Reston Station Blvd, Reston, VA 20190, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJZfKLL5ZJtokROpIPKPuvR_8",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "11350 Reston Station Blvd, Reston, VA 20190, USA",
+      "geometry": {
+        "location": {
+          "lat": 38.9492005,
+          "lng": -77.3369781
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 38.9504085802915,
+            "lng": -77.33572231970851
+          },
+          "southwest": {
+            "lat": 38.9477106197085,
+            "lng": -77.33842028029152
+          }
+        }
+      },
+      "name": "JW Marriott Reston Station",
+      "place_id": "ChIJZfKLL5ZJtokROpIPKPuvR_8",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.marriott.com/en-us/hotels/wasrj-jw-marriott-reston-station/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"JW Marriott Tucson Starr Pass Resort & Spa\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"JW Marriott Tucson Starr Pass Resort & Spa JW Marriott Hotel\", \"JW Marriott Tucson Starr Pass Resort & Spa JW Marriott Resort\", \"JW Marriott Tucson Starr Pass Resort & Spa JW Marriott\", \"JW Marriott Tucson Starr Pass Resort & Spa JW Marriott Tucson, Arizona US Hotel\", \"JW Marriott Tucson Starr Pass Resort & Spa JW Marriott Tucson, Arizona US Resort\", \"JW Marriott Tucson Starr Pass Resort & Spa JW Marriott Tucson, Arizona US\", \"JW Marriott Tucson Starr Pass Resort & Spa Hilton Hotel\", \"JW Marriott Tucson Starr Pass Resort & Spa Hilton Resort\", \"JW Marriott Tucson Starr Pass Resort & Spa Hilton\", \"JW Marriott Tucson Starr Pass Resort & Spa Hilton Tucson, Arizona US Hotel\", \"JW Marriott Tucson Starr Pass Resort & Spa Hilton Tucson, Arizona US Resort\", \"JW Marriott Tucson Starr Pass Resort & Spa Hilton Tucson, Arizona US\", \"Jw Marriott Tucson Starr Pass Resort Spa JW Marriott Hotel\", \"Jw Marriott Tucson Starr Pass Resort Spa JW Marriott Resort\", \"Jw Marriott Tucson Starr Pass Resort Spa JW Marriott\", \"Jw Marriott Tucson Starr Pass Resort Spa JW Marriott Tucson, Arizona US Hotel\", \"Jw Marriott Tucson Starr Pass Resort Spa JW Marriott Tucson, Arizona US Resort\", \"Jw Marriott Tucson Starr Pass Resort Spa JW Marriott Tucson, Arizona US\", \"Jw Marriott Tucson Starr Pass Resort Spa Hilton Hotel\", \"Jw Marriott Tucson Starr Pass Resort Spa Hilton Resort\", \"Jw Marriott Tucson Starr Pass Resort Spa Hilton\", \"Jw Marriott Tucson Starr Pass Resort Spa Hilton Tucson, Arizona US Hotel\", \"Jw Marriott Tucson Starr Pass Resort Spa Hilton Tucson, Arizona US Resort\", \"Jw Marriott Tucson Starr Pass Resort Spa Hilton Tucson, Arizona US\", \"JW Marriott Tucson Starr Pass Resort & Spa Hotel\", \"JW Marriott Tucson Starr Pass Resort & Spa Resort\", \"JW Marriott Tucson Starr Pass Resort & Spa\", \"JW Marriott Tucson Starr Pass Resort & Spa Tucson, Arizona US Hotel\", \"JW Marriott Tucson Starr Pass Resort & Spa Tucson, Arizona US Resort\", \"JW Marriott Tucson Starr Pass Resort & Spa Tucson, Arizona US\"], \"v\": 3}": {
+    "lat": 32.2160138,
+    "lon": -111.0502987,
+    "formatted_address": "3800 W Starr Pass Blvd, Tucson, AZ 85745, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJZSKejFZ21oYRIPBM4iFZTZ8",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "3800 W Starr Pass Blvd, Tucson, AZ 85745, USA",
+      "geometry": {
+        "location": {
+          "lat": 32.2160138,
+          "lng": -111.0502987
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 32.2173244802915,
+            "lng": -111.0490169697085
+          },
+          "southwest": {
+            "lat": 32.2146265197085,
+            "lng": -111.0517149302915
+          }
+        }
+      },
+      "name": "JW Marriott Tucson Starr Pass Resort & Spa",
+      "place_id": "ChIJZSKejFZ21oYRIPBM4iFZTZ8",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.marriott.com/en-us/hotels/tussp-jw-marriott-tucson-starr-pass-resort-and-spa/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Gaylord Rockies Resort\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Gaylord Rockies Resort Marriott Hotel\", \"Gaylord Rockies Resort Marriott Resort\", \"Gaylord Rockies Resort Marriott\", \"Gaylord Rockies Resort Marriott Aurora, Colorado US Hotel\", \"Gaylord Rockies Resort Marriott Aurora, Colorado US Resort\", \"Gaylord Rockies Resort Marriott Aurora, Colorado US\", \"Gaylord Rockies Resort Hilton Hotel\", \"Gaylord Rockies Resort Hilton Resort\", \"Gaylord Rockies Resort Hilton\", \"Gaylord Rockies Resort Hilton Aurora, Colorado US Hotel\", \"Gaylord Rockies Resort Hilton Aurora, Colorado US Resort\", \"Gaylord Rockies Resort Hilton Aurora, Colorado US\", \"Gaylord Rockies Resort Hotel\", \"Gaylord Rockies Resort Resort\", \"Gaylord Rockies Resort\", \"Gaylord Rockies Resort Aurora, Colorado US Hotel\", \"Gaylord Rockies Resort Aurora, Colorado US Resort\", \"Gaylord Rockies Resort Aurora, Colorado US\"], \"v\": 3}": {
+    "lat": 39.8175203,
+    "lon": -104.7509235,
+    "formatted_address": "6700 N Gaylord Rockies Blvd, Aurora, CO 80019, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJ3f7seHpmbIcRRW1Y3y_GeV8",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "6700 N Gaylord Rockies Blvd, Aurora, CO 80019, USA",
+      "geometry": {
+        "location": {
+          "lat": 39.8175203,
+          "lng": -104.7509235
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 39.81871618029151,
+            "lng": -104.7497825197085
+          },
+          "southwest": {
+            "lat": 39.81601821970851,
+            "lng": -104.7524804802915
+          }
+        }
+      },
+      "name": "Gaylord Rockies Resort & Convention Center",
+      "place_id": "ChIJ3f7seHpmbIcRRW1Y3y_GeV8",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.marriott.com/en-us/hotels/dengr-gaylord-rockies-resort-and-convention-center/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Los Suenos Marriott Ocean & Golf Resort\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Los Suenos Marriott Ocean & Golf Resort Marriott Hotel\", \"Los Suenos Marriott Ocean & Golf Resort Marriott Resort\", \"Los Suenos Marriott Ocean & Golf Resort Marriott\", \"Los Suenos Marriott Ocean & Golf Resort Marriott Herradura, Costa Rica Hotel\", \"Los Suenos Marriott Ocean & Golf Resort Marriott Herradura, Costa Rica Resort\", \"Los Suenos Marriott Ocean & Golf Resort Marriott Herradura, Costa Rica\", \"Los Suenos Marriott Ocean & Golf Resort Hilton Hotel\", \"Los Suenos Marriott Ocean & Golf Resort Hilton Resort\", \"Los Suenos Marriott Ocean & Golf Resort Hilton\", \"Los Suenos Marriott Ocean & Golf Resort Hilton Herradura, Costa Rica Hotel\", \"Los Suenos Marriott Ocean & Golf Resort Hilton Herradura, Costa Rica Resort\", \"Los Suenos Marriott Ocean & Golf Resort Hilton Herradura, Costa Rica\", \"Los Suenos Marriott Ocean Golf Resort Marriott Hotel\", \"Los Suenos Marriott Ocean Golf Resort Marriott Resort\", \"Los Suenos Marriott Ocean Golf Resort Marriott\", \"Los Suenos Marriott Ocean Golf Resort Marriott Herradura, Costa Rica Hotel\", \"Los Suenos Marriott Ocean Golf Resort Marriott Herradura, Costa Rica Resort\", \"Los Suenos Marriott Ocean Golf Resort Marriott Herradura, Costa Rica\", \"Los Suenos Marriott Ocean Golf Resort Hilton Hotel\", \"Los Suenos Marriott Ocean Golf Resort Hilton Resort\", \"Los Suenos Marriott Ocean Golf Resort Hilton\", \"Los Suenos Marriott Ocean Golf Resort Hilton Herradura, Costa Rica Hotel\", \"Los Suenos Marriott Ocean Golf Resort Hilton Herradura, Costa Rica Resort\", \"Los Suenos Marriott Ocean Golf Resort Hilton Herradura, Costa Rica\", \"Los Suenos Marriott Ocean & Golf Resort Hotel\", \"Los Suenos Marriott Ocean & Golf Resort Resort\", \"Los Suenos Marriott Ocean & Golf Resort\", \"Los Suenos Marriott Ocean & Golf Resort Herradura, Costa Rica Hotel\", \"Los Suenos Marriott Ocean & Golf Resort Herradura, Costa Rica Resort\", \"Los Suenos Marriott Ocean & Golf Resort Herradura, Costa Rica\"], \"v\": 3}": {
+    "lat": 9.6529829,
+    "lon": -84.65976479999999,
+    "formatted_address": "800 meters west of Herradura entrance, Puntarenas Province, Playa Herradura, 60101, Costa Rica",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJK_dD4CXECo8RF-AH0HE4318",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "800 meters west of Herradura entrance, Puntarenas Province, Playa Herradura, 60101, Costa Rica",
+      "geometry": {
+        "location": {
+          "lat": 9.6529829,
+          "lng": -84.65976479999999
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 9.654396230291502,
+            "lng": -84.65831871970849
+          },
+          "southwest": {
+            "lat": 9.651698269708497,
+            "lng": -84.6610166802915
+          }
+        }
+      },
+      "name": "Los Suenos Marriott Ocean & Golf Resort",
+      "place_id": "ChIJK_dD4CXECo8RF-AH0HE4318",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.marriott.com/en-us/hotels/sjols-los-suenos-marriott-ocean-and-golf-resort/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"ARIA by MGM\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"ARIA by MGM MGM Resorts International Hotel\", \"ARIA by MGM MGM Resorts International Resort\", \"ARIA by MGM MGM Resorts International\", \"ARIA by MGM MGM Resorts International Las Vegas, Nevada US Hotel\", \"ARIA by MGM MGM Resorts International Las Vegas, Nevada US Resort\", \"ARIA by MGM MGM Resorts International Las Vegas, Nevada US\", \"ARIA by MGM Hilton Hotel\", \"ARIA by MGM Hilton Resort\", \"ARIA by MGM Hilton\", \"ARIA by MGM Hilton Las Vegas, Nevada US Hotel\", \"ARIA by MGM Hilton Las Vegas, Nevada US Resort\", \"ARIA by MGM Hilton Las Vegas, Nevada US\", \"Aria By Mgm MGM Resorts International Hotel\", \"Aria By Mgm MGM Resorts International Resort\", \"Aria By Mgm MGM Resorts International\", \"Aria By Mgm MGM Resorts International Las Vegas, Nevada US Hotel\", \"Aria By Mgm MGM Resorts International Las Vegas, Nevada US Resort\", \"Aria By Mgm MGM Resorts International Las Vegas, Nevada US\", \"Aria By Mgm Hilton Hotel\", \"Aria By Mgm Hilton Resort\", \"Aria By Mgm Hilton\", \"Aria By Mgm Hilton Las Vegas, Nevada US Hotel\", \"Aria By Mgm Hilton Las Vegas, Nevada US Resort\", \"Aria By Mgm Hilton Las Vegas, Nevada US\", \"ARIA by MGM Hotel\", \"ARIA by MGM Resort\", \"ARIA by MGM\", \"ARIA by MGM Las Vegas, Nevada US Hotel\", \"ARIA by MGM Las Vegas, Nevada US Resort\", \"ARIA by MGM Las Vegas, Nevada US\"], \"v\": 3}": {
+    "lat": 36.1073702,
+    "lon": -115.1767526,
+    "formatted_address": "3730 S Las Vegas Blvd, Las Vegas, NV 89158, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJhWQVHS7EyIARbwWzRC-I8y4",
+    "types": [
+      "casino",
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "3730 S Las Vegas Blvd, Las Vegas, NV 89158, USA",
+      "geometry": {
+        "location": {
+          "lat": 36.1073702,
+          "lng": -115.1767526
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 36.10906793029149,
+            "lng": -115.1752858197085
+          },
+          "southwest": {
+            "lat": 36.1063699697085,
+            "lng": -115.1779837802915
+          }
+        }
+      },
+      "name": "ARIA Resort & Casino",
+      "place_id": "ChIJhWQVHS7EyIARbwWzRC-I8y4",
+      "types": [
+        "casino",
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://aria.mgmresorts.com/en.html?ecid=GMB_AR_HO"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Mandalay Bay by MGM\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Mandalay Bay by MGM MGM Resorts International Hotel\", \"Mandalay Bay by MGM MGM Resorts International Resort\", \"Mandalay Bay by MGM MGM Resorts International\", \"Mandalay Bay by MGM MGM Resorts International Las Vegas, Nevada US Hotel\", \"Mandalay Bay by MGM MGM Resorts International Las Vegas, Nevada US Resort\", \"Mandalay Bay by MGM MGM Resorts International Las Vegas, Nevada US\", \"Mandalay Bay by MGM Hilton Hotel\", \"Mandalay Bay by MGM Hilton Resort\", \"Mandalay Bay by MGM Hilton\", \"Mandalay Bay by MGM Hilton Las Vegas, Nevada US Hotel\", \"Mandalay Bay by MGM Hilton Las Vegas, Nevada US Resort\", \"Mandalay Bay by MGM Hilton Las Vegas, Nevada US\", \"Mandalay Bay Mgm MGM Resorts International Hotel\", \"Mandalay Bay Mgm MGM Resorts International Resort\", \"Mandalay Bay Mgm MGM Resorts International\", \"Mandalay Bay Mgm MGM Resorts International Las Vegas, Nevada US Hotel\", \"Mandalay Bay Mgm MGM Resorts International Las Vegas, Nevada US Resort\", \"Mandalay Bay Mgm MGM Resorts International Las Vegas, Nevada US\", \"Mandalay Bay Mgm Hilton Hotel\", \"Mandalay Bay Mgm Hilton Resort\", \"Mandalay Bay Mgm Hilton\", \"Mandalay Bay Mgm Hilton Las Vegas, Nevada US Hotel\", \"Mandalay Bay Mgm Hilton Las Vegas, Nevada US Resort\", \"Mandalay Bay Mgm Hilton Las Vegas, Nevada US\", \"Mandalay Bay by MGM Hotel\", \"Mandalay Bay by MGM Resort\", \"Mandalay Bay by MGM\", \"Mandalay Bay by MGM Las Vegas, Nevada US Hotel\", \"Mandalay Bay by MGM Las Vegas, Nevada US Resort\", \"Mandalay Bay by MGM Las Vegas, Nevada US\"], \"v\": 3}": {
+    "lat": 36.0921847,
+    "lon": -115.1748583,
+    "formatted_address": "3950 S Las Vegas Blvd, Las Vegas, NV 89119, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJYUKC-8_FyIAR7920xSWK9pc",
+    "types": [
+      "casino",
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "3950 S Las Vegas Blvd, Las Vegas, NV 89119, USA",
+      "geometry": {
+        "location": {
+          "lat": 36.0921847,
+          "lng": -115.1748583
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 36.0940784302915,
+            "lng": -115.1736067697085
+          },
+          "southwest": {
+            "lat": 36.0913804697085,
+            "lng": -115.1763047302915
+          }
+        }
+      },
+      "name": "Mandalay Bay",
+      "place_id": "ChIJYUKC-8_FyIAR7920xSWK9pc",
+      "types": [
+        "casino",
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://mandalaybay.mgmresorts.com/en.html"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"W Singapore - Sentosa Cove\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"W Singapore - Sentosa Cove W Hotels Hotel\", \"W Singapore - Sentosa Cove W Hotels Resort\", \"W Singapore - Sentosa Cove W Hotels\", \"W Singapore - Sentosa Cove W Hotels Singapore, Singapore Hotel\", \"W Singapore - Sentosa Cove W Hotels Singapore, Singapore Resort\", \"W Singapore - Sentosa Cove W Hotels Singapore, Singapore\", \"W Singapore - Sentosa Cove Hilton Hotel\", \"W Singapore - Sentosa Cove Hilton Resort\", \"W Singapore - Sentosa Cove Hilton\", \"W Singapore - Sentosa Cove Hilton Singapore, Singapore Hotel\", \"W Singapore - Sentosa Cove Hilton Singapore, Singapore Resort\", \"W Singapore - Sentosa Cove Hilton Singapore, Singapore\", \"W Singapore Sentosa Cove W Hotels Hotel\", \"W Singapore Sentosa Cove W Hotels Resort\", \"W Singapore Sentosa Cove W Hotels\", \"W Singapore Sentosa Cove W Hotels Singapore, Singapore Hotel\", \"W Singapore Sentosa Cove W Hotels Singapore, Singapore Resort\", \"W Singapore Sentosa Cove W Hotels Singapore, Singapore\", \"W Singapore Sentosa Cove Hilton Hotel\", \"W Singapore Sentosa Cove Hilton Resort\", \"W Singapore Sentosa Cove Hilton\", \"W Singapore Sentosa Cove Hilton Singapore, Singapore Hotel\", \"W Singapore Sentosa Cove Hilton Singapore, Singapore Resort\", \"W Singapore Sentosa Cove Hilton Singapore, Singapore\", \"W Singapore - Sentosa Cove Hotel\", \"W Singapore - Sentosa Cove Resort\", \"W Singapore - Sentosa Cove\", \"W Singapore - Sentosa Cove Singapore, Singapore Hotel\", \"W Singapore - Sentosa Cove Singapore, Singapore Resort\", \"W Singapore - Sentosa Cove Singapore, Singapore\"], \"v\": 3}": {
+    "lat": 1.2461106,
+    "lon": 103.8424732,
+    "formatted_address": "21 Ocean Way, Singapore 098374",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJVV19ebYe2jERR-8J-QgvBlY",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "21 Ocean Way, Singapore 098374",
+      "geometry": {
+        "location": {
+          "lat": 1.2461106,
+          "lng": 103.8424732
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 1.247618330291502,
+            "lng": 103.8437790302915
+          },
+          "southwest": {
+            "lat": 1.244920369708498,
+            "lng": 103.8410810697085
+          }
+        }
+      },
+      "name": "W Singapore - Sentosa Cove",
+      "place_id": "ChIJVV19ebYe2jERR-8J-QgvBlY",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.marriott.com/en-us/hotels/sinwh-w-singapore-sentosa-cove/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
     }
   }
 }
