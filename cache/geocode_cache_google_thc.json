@@ -117153,54 +117153,6 @@
       "website": "https://www.rustyparrot.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp-website-hotel"
     }
   },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"The Lodge at St. Edward State Park Seattle/Kirkland\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Lodge at St. Edward State Park Seattle/Kirkland Small Luxury Hotels of the World Hotel\", \"The Lodge at St. Edward State Park Seattle/Kirkland Small Luxury Hotels of the World Resort\", \"The Lodge at St. Edward State Park Seattle/Kirkland Small Luxury Hotels of the World\", \"The Lodge at St. Edward State Park Seattle/Kirkland Small Luxury Hotels of the World Kenmore, Washington US Hotel\", \"The Lodge at St. Edward State Park Seattle/Kirkland Small Luxury Hotels of the World Kenmore, Washington US Resort\", \"The Lodge at St. Edward State Park Seattle/Kirkland Small Luxury Hotels of the World Kenmore, Washington US\", \"The Lodge at St. Edward State Park Seattle/Kirkland Hilton Hotel\", \"The Lodge at St. Edward State Park Seattle/Kirkland Hilton Resort\", \"The Lodge at St. Edward State Park Seattle/Kirkland Hilton\", \"The Lodge at St. Edward State Park Seattle/Kirkland Hilton Kenmore, Washington US Hotel\", \"The Lodge at St. Edward State Park Seattle/Kirkland Hilton Kenmore, Washington US Resort\", \"The Lodge at St. Edward State Park Seattle/Kirkland Hilton Kenmore, Washington US\", \"Lodge St Edward State Park Seattlekirkland Small Luxury Hotels of the World Hotel\", \"Lodge St Edward State Park Seattlekirkland Small Luxury Hotels of the World Resort\", \"Lodge St Edward State Park Seattlekirkland Small Luxury Hotels of the World\", \"Lodge St Edward State Park Seattlekirkland Small Luxury Hotels of the World Kenmore, Washington US Hotel\", \"Lodge St Edward State Park Seattlekirkland Small Luxury Hotels of the World Kenmore, Washington US Resort\", \"Lodge St Edward State Park Seattlekirkland Small Luxury Hotels of the World Kenmore, Washington US\", \"Lodge St Edward State Park Seattlekirkland Hilton Hotel\", \"Lodge St Edward State Park Seattlekirkland Hilton Resort\", \"Lodge St Edward State Park Seattlekirkland Hilton\", \"Lodge St Edward State Park Seattlekirkland Hilton Kenmore, Washington US Hotel\", \"Lodge St Edward State Park Seattlekirkland Hilton Kenmore, Washington US Resort\", \"Lodge St Edward State Park Seattlekirkland Hilton Kenmore, Washington US\", \"The Lodge at St. Edward State Park Seattle/Kirkland Hotel\", \"The Lodge at St. Edward State Park Seattle/Kirkland Resort\", \"The Lodge at St. Edward State Park Seattle/Kirkland\", \"The Lodge at St. Edward State Park Seattle/Kirkland Kenmore, Washington US Hotel\", \"The Lodge at St. Edward State Park Seattle/Kirkland Kenmore, Washington US Resort\", \"The Lodge at St. Edward State Park Seattle/Kirkland Kenmore, Washington US\"], \"v\": 3}": {
-    "lat": 47.7330749,
-    "lon": -122.2572517,
-    "formatted_address": "14477 Juanita Dr NE, Kenmore, WA 98028, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJFQeb1C4RkFQRd3knhyY2DDU",
-    "types": [
-      "bar",
-      "establishment",
-      "food",
-      "lodging",
-      "point_of_interest",
-      "restaurant"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "14477 Juanita Dr NE, Kenmore, WA 98028, USA",
-      "geometry": {
-        "location": {
-          "lat": 47.7330749,
-          "lng": -122.2572517
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 47.7344454802915,
-            "lng": -122.2553783197085
-          },
-          "southwest": {
-            "lat": 47.7317475197085,
-            "lng": -122.2580762802915
-          }
-        }
-      },
-      "name": "The Lodge at St. Edward Park",
-      "place_id": "ChIJFQeb1C4RkFQRd3knhyY2DDU",
-      "types": [
-        "bar",
-        "establishment",
-        "food",
-        "lodging",
-        "point_of_interest",
-        "restaurant"
-      ],
-      "website": "https://www.thelodgeatstedward.com/"
-    }
-  },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"ULUM Moab\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"ULUM Moab Small Luxury Hotels of the World Hotel\", \"ULUM Moab Small Luxury Hotels of the World Resort\", \"ULUM Moab Small Luxury Hotels of the World\", \"ULUM Moab Small Luxury Hotels of the World La Sal, Utah US Hotel\", \"ULUM Moab Small Luxury Hotels of the World La Sal, Utah US Resort\", \"ULUM Moab Small Luxury Hotels of the World La Sal, Utah US\", \"ULUM Moab Hilton Hotel\", \"ULUM Moab Hilton Resort\", \"ULUM Moab Hilton\", \"ULUM Moab Hilton La Sal, Utah US Hotel\", \"ULUM Moab Hilton La Sal, Utah US Resort\", \"ULUM Moab Hilton La Sal, Utah US\", \"Ulum Moab Small Luxury Hotels of the World Hotel\", \"Ulum Moab Small Luxury Hotels of the World Resort\", \"Ulum Moab Small Luxury Hotels of the World\", \"Ulum Moab Small Luxury Hotels of the World La Sal, Utah US Hotel\", \"Ulum Moab Small Luxury Hotels of the World La Sal, Utah US Resort\", \"Ulum Moab Small Luxury Hotels of the World La Sal, Utah US\", \"Ulum Moab Hilton Hotel\", \"Ulum Moab Hilton Resort\", \"Ulum Moab Hilton\", \"Ulum Moab Hilton La Sal, Utah US Hotel\", \"Ulum Moab Hilton La Sal, Utah US Resort\", \"Ulum Moab Hilton La Sal, Utah US\", \"ULUM Moab Hotel\", \"ULUM Moab Resort\", \"ULUM Moab\", \"ULUM Moab La Sal, Utah US Hotel\", \"ULUM Moab La Sal, Utah US Resort\", \"ULUM Moab La Sal, Utah US\"], \"v\": 3}": {
     "lat": 38.2758332,
     "lon": -109.3992072,
@@ -124191,7 +124143,6 @@
     }
   },
   "{\"brand\": \"THC\", \"hotel_name\": \"Signia by Hilton Diplomat Beach Resort\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Signia by Hilton Diplomat Beach Resort\"], \"v\": 3}": null,
-  "{\"brand\": \"THC\", \"hotel_name\": \"The Lodge at St. Edward State Park Seattle/Kirkland\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Lodge at St. Edward State Park Seattle/Kirkland\"], \"v\": 3}": null,
   "{\"brand\": \"THC\", \"hotel_name\": \"Boscolo H\\u00f4tel & Spa Lyon\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Boscolo H\\u00f4tel & Spa Lyon\"], \"v\": 3}": null,
   "{\"brand\": \"THC\", \"hotel_name\": \"Cliff House Hotel\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Cliff House Hotel\"], \"v\": 3}": null,
   "{\"brand\": \"THC\", \"hotel_name\": \"Hotel Corona d'Oro 1890\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Hotel Corona d'Oro 1890\"], \"v\": 3}": null,
@@ -164586,6 +164537,48 @@
         "point_of_interest"
       ],
       "website": "https://www.marriott.com/en-us/hotels/sinwh-w-singapore-sentosa-cove/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Signia Hilton San Jose\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Signia Hilton San Jose Signia by Hilton Hotel\", \"Signia Hilton San Jose Signia by Hilton Resort\", \"Signia Hilton San Jose Signia by Hilton\", \"Signia Hilton San Jose Signia by Hilton San Jose, California US Hotel\", \"Signia Hilton San Jose Signia by Hilton San Jose, California US Resort\", \"Signia Hilton San Jose Signia by Hilton San Jose, California US\", \"Signia Hilton San Jose Hilton Hotel\", \"Signia Hilton San Jose Hilton Resort\", \"Signia Hilton San Jose Hilton\", \"Signia Hilton San Jose Hilton San Jose, California US Hotel\", \"Signia Hilton San Jose Hilton San Jose, California US Resort\", \"Signia Hilton San Jose Hilton San Jose, California US\", \"Signia Hilton San Jose Hotel\", \"Signia Hilton San Jose Resort\", \"Signia Hilton San Jose\", \"Signia Hilton San Jose San Jose, California US Hotel\", \"Signia Hilton San Jose San Jose, California US Resort\", \"Signia Hilton San Jose San Jose, California US\"], \"v\": 3}": {
+    "lat": 37.3328802,
+    "lon": -121.8893056,
+    "formatted_address": "170 S Market St, San Jose, CA 95113, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJTaXXJLvMj4AR17y9GP41Dkc",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "170 S Market St, San Jose, CA 95113, USA",
+      "geometry": {
+        "location": {
+          "lat": 37.3328802,
+          "lng": -121.8893056
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 37.33417468029149,
+            "lng": -121.8881019197085
+          },
+          "southwest": {
+            "lat": 37.33147671970849,
+            "lng": -121.8907998802915
+          }
+        }
+      },
+      "name": "Signia by Hilton San Jose",
+      "place_id": "ChIJTaXXJLvMj4AR17y9GP41Dkc",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.hilton.com/en/hotels/sjcsmsa-signia-san-jose/?SEO_id=GMB-AMER-SA-SJCSMSA&y_source=1_MjkxMDY1OTktNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
     }
   }
 }

@@ -215055,5 +215055,91 @@
       ],
       "website": "https://www.ritzcarlton.com/en/hotels/rbarz-the-ritz-carlton-rabat-dar-es-salam/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
     }
+  },
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Chabl\\u00e9 Yucat\\u00e1n - Partner of ALL Accor\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Chabl\\u00e9 Yucat\\u00e1n - Partner of ALL Accor The Leading Hotels of the World Hotel\", \"Chabl\\u00e9 Yucat\\u00e1n - Partner of ALL Accor The Leading Hotels of the World Resort\", \"Chabl\\u00e9 Yucat\\u00e1n - Partner of ALL Accor The Leading Hotels of the World\", \"Chabl\\u00e9 Yucat\\u00e1n - Partner of ALL Accor The Leading Hotels of the World Chochola, Yucat\\u00e1n MX Hotel\", \"Chabl\\u00e9 Yucat\\u00e1n - Partner of ALL Accor The Leading Hotels of the World Chochola, Yucat\\u00e1n MX Resort\", \"Chabl\\u00e9 Yucat\\u00e1n - Partner of ALL Accor The Leading Hotels of the World Chochola, Yucat\\u00e1n MX\", \"Chabl\\u00e9 Yucat\\u00e1n - Partner of ALL Accor Hilton Hotel\", \"Chabl\\u00e9 Yucat\\u00e1n - Partner of ALL Accor Hilton Resort\", \"Chabl\\u00e9 Yucat\\u00e1n - Partner of ALL Accor Hilton\", \"Chabl\\u00e9 Yucat\\u00e1n - Partner of ALL Accor Hilton Chochola, Yucat\\u00e1n MX Hotel\", \"Chabl\\u00e9 Yucat\\u00e1n - Partner of ALL Accor Hilton Chochola, Yucat\\u00e1n MX Resort\", \"Chabl\\u00e9 Yucat\\u00e1n - Partner of ALL Accor Hilton Chochola, Yucat\\u00e1n MX\", \"Chable Yucatan Partner Of All Accor The Leading Hotels of the World Hotel\", \"Chable Yucatan Partner Of All Accor The Leading Hotels of the World Resort\", \"Chable Yucatan Partner Of All Accor The Leading Hotels of the World\", \"Chable Yucatan Partner Of All Accor The Leading Hotels of the World Chochola, Yucat\\u00e1n MX Hotel\", \"Chable Yucatan Partner Of All Accor The Leading Hotels of the World Chochola, Yucat\\u00e1n MX Resort\", \"Chable Yucatan Partner Of All Accor The Leading Hotels of the World Chochola, Yucat\\u00e1n MX\", \"Chable Yucatan Partner Of All Accor Hilton Hotel\", \"Chable Yucatan Partner Of All Accor Hilton Resort\", \"Chable Yucatan Partner Of All Accor Hilton\", \"Chable Yucatan Partner Of All Accor Hilton Chochola, Yucat\\u00e1n MX Hotel\", \"Chable Yucatan Partner Of All Accor Hilton Chochola, Yucat\\u00e1n MX Resort\", \"Chable Yucatan Partner Of All Accor Hilton Chochola, Yucat\\u00e1n MX\", \"Chabl\\u00e9 Yucat\\u00e1n - Partner of ALL Accor Hotel\", \"Chabl\\u00e9 Yucat\\u00e1n - Partner of ALL Accor Resort\", \"Chabl\\u00e9 Yucat\\u00e1n - Partner of ALL Accor\", \"Chabl\\u00e9 Yucat\\u00e1n - Partner of ALL Accor Chochola, Yucat\\u00e1n MX Hotel\", \"Chabl\\u00e9 Yucat\\u00e1n - Partner of ALL Accor Chochola, Yucat\\u00e1n MX Resort\", \"Chabl\\u00e9 Yucat\\u00e1n - Partner of ALL Accor Chochola, Yucat\\u00e1n MX\"], \"v\": 3}": {
+    "lat": 20.754219,
+    "lon": -89.8614384,
+    "formatted_address": "Tablaje 642, San Antonio Chablé, 97816 Chocholá, Yuc., Mexico",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJmxz8vjUYVo8RM54REwRBoZc",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest",
+      "spa"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Tablaje 642, San Antonio Chablé, 97816 Chocholá, Yuc., Mexico",
+      "geometry": {
+        "location": {
+          "lat": 20.754219,
+          "lng": -89.8614384
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 20.7555535302915,
+            "lng": -89.86016296970848
+          },
+          "southwest": {
+            "lat": 20.7528555697085,
+            "lng": -89.8628609302915
+          }
+        }
+      },
+      "name": "Chablé Yucatán",
+      "place_id": "ChIJmxz8vjUYVo8RM54REwRBoZc",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest",
+        "spa"
+      ],
+      "website": "https://yucatan.chablehotels.com/"
+    }
+  },
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Chabl\\u00e9 Maroma - Partner of ALL Accor\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Chabl\\u00e9 Maroma - Partner of ALL Accor The Leading Hotels of the World Hotel\", \"Chabl\\u00e9 Maroma - Partner of ALL Accor The Leading Hotels of the World Resort\", \"Chabl\\u00e9 Maroma - Partner of ALL Accor The Leading Hotels of the World\", \"Chabl\\u00e9 Maroma - Partner of ALL Accor The Leading Hotels of the World Punta Maroma, Quintana Roo MX Hotel\", \"Chabl\\u00e9 Maroma - Partner of ALL Accor The Leading Hotels of the World Punta Maroma, Quintana Roo MX Resort\", \"Chabl\\u00e9 Maroma - Partner of ALL Accor The Leading Hotels of the World Punta Maroma, Quintana Roo MX\", \"Chabl\\u00e9 Maroma - Partner of ALL Accor Hilton Hotel\", \"Chabl\\u00e9 Maroma - Partner of ALL Accor Hilton Resort\", \"Chabl\\u00e9 Maroma - Partner of ALL Accor Hilton\", \"Chabl\\u00e9 Maroma - Partner of ALL Accor Hilton Punta Maroma, Quintana Roo MX Hotel\", \"Chabl\\u00e9 Maroma - Partner of ALL Accor Hilton Punta Maroma, Quintana Roo MX Resort\", \"Chabl\\u00e9 Maroma - Partner of ALL Accor Hilton Punta Maroma, Quintana Roo MX\", \"Chable Maroma Partner Of All Accor The Leading Hotels of the World Hotel\", \"Chable Maroma Partner Of All Accor The Leading Hotels of the World Resort\", \"Chable Maroma Partner Of All Accor The Leading Hotels of the World\", \"Chable Maroma Partner Of All Accor The Leading Hotels of the World Punta Maroma, Quintana Roo MX Hotel\", \"Chable Maroma Partner Of All Accor The Leading Hotels of the World Punta Maroma, Quintana Roo MX Resort\", \"Chable Maroma Partner Of All Accor The Leading Hotels of the World Punta Maroma, Quintana Roo MX\", \"Chable Maroma Partner Of All Accor Hilton Hotel\", \"Chable Maroma Partner Of All Accor Hilton Resort\", \"Chable Maroma Partner Of All Accor Hilton\", \"Chable Maroma Partner Of All Accor Hilton Punta Maroma, Quintana Roo MX Hotel\", \"Chable Maroma Partner Of All Accor Hilton Punta Maroma, Quintana Roo MX Resort\", \"Chable Maroma Partner Of All Accor Hilton Punta Maroma, Quintana Roo MX\", \"Chabl\\u00e9 Maroma - Partner of ALL Accor Hotel\", \"Chabl\\u00e9 Maroma - Partner of ALL Accor Resort\", \"Chabl\\u00e9 Maroma - Partner of ALL Accor\", \"Chabl\\u00e9 Maroma - Partner of ALL Accor Punta Maroma, Quintana Roo MX Hotel\", \"Chabl\\u00e9 Maroma - Partner of ALL Accor Punta Maroma, Quintana Roo MX Resort\", \"Chabl\\u00e9 Maroma - Partner of ALL Accor Punta Maroma, Quintana Roo MX\"], \"v\": 3}": {
+    "lat": 20.7292858,
+    "lon": -86.97111579999999,
+    "formatted_address": "Camino predio Manzana 002 Lote 006, 77710 Punta Maroma, Q.R., Mexico",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJMW6RRtxhTo8RQ3IVh75HJfY",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Camino predio Manzana 002 Lote 006, 77710 Punta Maroma, Q.R., Mexico",
+      "geometry": {
+        "location": {
+          "lat": 20.7292858,
+          "lng": -86.97111579999999
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 20.73062648029151,
+            "lng": -86.96976071970849
+          },
+          "southwest": {
+            "lat": 20.7279285197085,
+            "lng": -86.9724586802915
+          }
+        }
+      },
+      "name": "Chablé Maroma",
+      "place_id": "ChIJMW6RRtxhTo8RQ3IVh75HJfY",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://maroma.chablehotels.com/es/inicio/"
+    }
   }
 }
