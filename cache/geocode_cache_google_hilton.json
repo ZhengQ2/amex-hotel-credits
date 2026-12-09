@@ -24648,7 +24648,6 @@
     }
   },
   "{\"brand\": \"Hilton Grand Vacation Club\", \"hotel_name\": \"Hilton Vacation Club Bayside Resort Panama City Beach\", \"input_format\": \"hilton\", \"provider\": \"google_places_first\", \"queries\": [\"Hilton Vacation Club Bayside Resort Panama City Beach\"], \"v\": 3}": null,
-  "{\"brand\": \"Hilton Grand Vacation Club\", \"hotel_name\": \"Hilton Vacation Club Palazzo Catalani & Soriano\", \"input_format\": \"hilton\", \"provider\": \"google_places_first\", \"queries\": [\"Hilton Vacation Club Palazzo Catalani & Soriano\"], \"v\": 3}": null,
   "{\"brand\": \"Hilton Hotels & Resorts\", \"hotel_name\": \"Hilton Hainan Ocean Flower Island\", \"input_format\": \"hilton\", \"provider\": \"google_places_first\", \"queries\": [\"Hilton Hainan Ocean Flower Island\"], \"v\": 3}": null,
   "{\"brand\": \"Hilton Grand Vacation Club\", \"hotel_name\": \"Hilton Vacation Club Bayside Resort Panama City Beach\", \"input_format\": \"hilton\", \"provider\": \"google_places_first\", \"queries\": [\"Hilton Vacation Club Bayside Resort Panama City Beach Hilton Grand Vacation Club Hotel\", \"Hilton Vacation Club Bayside Resort Panama City Beach Hilton Grand Vacation Club Resort\", \"Hilton Vacation Club Bayside Resort Panama City Beach Hilton Grand Vacation Club\", \"Hilton Vacation Club Bayside Resort Panama City Beach Hilton Hotel\", \"Hilton Vacation Club Bayside Resort Panama City Beach Hilton Resort\", \"Hilton Vacation Club Bayside Resort Panama City Beach Hilton\", \"ecpbsgv Hilton vacation club bayside resort panama city beach Hilton Grand Vacation Club Hotel\", \"ecpbsgv Hilton vacation club bayside resort panama city beach Hilton Grand Vacation Club Resort\", \"ecpbsgv Hilton vacation club bayside resort panama city beach Hilton Grand Vacation Club\", \"ecpbsgv Hilton vacation club bayside resort panama city beach Hilton Hotel\", \"ecpbsgv Hilton vacation club bayside resort panama city beach Hilton Resort\", \"ecpbsgv Hilton vacation club bayside resort panama city beach Hilton\", \"Hilton Vacation Club Bayside Resort Panama City Beach Hotel\", \"Hilton Vacation Club Bayside Resort Panama City Beach Resort\", \"Hilton Vacation Club Bayside Resort Panama City Beach\"], \"v\": 3}": {
     "lat": 30.1390809,
@@ -24690,50 +24689,6 @@
         "point_of_interest"
       ],
       "website": "https://www.hilton.com/en/hotels/ecpbsgv-hilton-vacation-club-bayside-resort-panama-city-beach/?arrivalDate=2025-10-24&departureDate=2025-10-25&flexibleDates=false&numRooms=1&numAdults=1&numChildren=0&room1ChildAges=&room1AdultAges=&sessionToken=1b51acb4-8e78-4dfd-9458-0171fc22b49c"
-    }
-  },
-  "{\"brand\": \"Hilton Grand Vacation Club\", \"hotel_name\": \"Hilton Vacation Club Palazzo Catalani & Soriano\", \"input_format\": \"hilton\", \"provider\": \"google_places_first\", \"queries\": [\"Hilton Vacation Club Palazzo Catalani & Soriano Hilton Grand Vacation Club Hotel\", \"Hilton Vacation Club Palazzo Catalani & Soriano Hilton Grand Vacation Club Resort\", \"Hilton Vacation Club Palazzo Catalani & Soriano Hilton Grand Vacation Club\", \"Hilton Vacation Club Palazzo Catalani & Soriano Hilton Hotel\", \"Hilton Vacation Club Palazzo Catalani & Soriano Hilton Resort\", \"Hilton Vacation Club Palazzo Catalani & Soriano Hilton\", \"ciapagv Hilton vacation club palazzo catalani soriano Hilton Grand Vacation Club Hotel\", \"ciapagv Hilton vacation club palazzo catalani soriano Hilton Grand Vacation Club Resort\", \"ciapagv Hilton vacation club palazzo catalani soriano Hilton Grand Vacation Club\", \"ciapagv Hilton vacation club palazzo catalani soriano Hilton Hotel\", \"ciapagv Hilton vacation club palazzo catalani soriano Hilton Resort\", \"ciapagv Hilton vacation club palazzo catalani soriano Hilton\", \"Hilton Vacation Club Palazzo Catalani & Soriano Hotel\", \"Hilton Vacation Club Palazzo Catalani & Soriano Resort\", \"Hilton Vacation Club Palazzo Catalani & Soriano\"], \"v\": 3}": {
-    "lat": 42.4177668,
-    "lon": 12.232596,
-    "formatted_address": "Via Montecavallo, 26, 01038 Soriano Nel Cimino VT, Italy",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJW-24RWsvLxMRbalDpSVa6I8",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest",
-      "spa"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "Via Montecavallo, 26, 01038 Soriano Nel Cimino VT, Italy",
-      "geometry": {
-        "location": {
-          "lat": 42.4177668,
-          "lng": 12.232596
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 42.4193283802915,
-            "lng": 12.2338954802915
-          },
-          "southwest": {
-            "lat": 42.4166304197085,
-            "lng": 12.2311975197085
-          }
-        }
-      },
-      "name": "Hilton Vacation Club Palazzo Catalani & Soriano",
-      "place_id": "ChIJW-24RWsvLxMRbalDpSVa6I8",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest",
-        "spa"
-      ],
-      "website": "https://www.hilton.com/en/hotels/ciapagv-hilton-vacation-club-palazzo-catalani-and-soriano/?SEO_id=GMB-EMEA-GV-CIAPAGV"
     }
   },
   "{\"brand\": \"Hilton Hotels & Resorts\", \"hotel_name\": \"Hilton Hainan Ocean Flower Island\", \"input_format\": \"hilton\", \"provider\": \"google_places_first\", \"queries\": [\"Hilton Hainan Ocean Flower Island Hilton Hotels & Resorts Hotel\", \"Hilton Hainan Ocean Flower Island Hilton Hotels & Resorts Resort\", \"Hilton Hainan Ocean Flower Island Hilton Hotels & Resorts\", \"Hilton Hainan Ocean Flower Island Hilton Hotel\", \"Hilton Hainan Ocean Flower Island Hilton Resort\", \"Hilton Hainan Ocean Flower Island Hilton\", \"hakhihi Hilton hainan ocean flower island Hilton Hotels & Resorts Hotel\", \"hakhihi Hilton hainan ocean flower island Hilton Hotels & Resorts Resort\", \"hakhihi Hilton hainan ocean flower island Hilton Hotels & Resorts\", \"hakhihi Hilton hainan ocean flower island Hilton Hotel\", \"hakhihi Hilton hainan ocean flower island Hilton Resort\", \"hakhihi Hilton hainan ocean flower island Hilton\", \"Hilton Hainan Ocean Flower Island Hotel\", \"Hilton Hainan Ocean Flower Island Resort\", \"Hilton Hainan Ocean Flower Island\"], \"v\": 3}": {
