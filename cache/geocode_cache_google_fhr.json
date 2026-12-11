@@ -215141,5 +215141,141 @@
       ],
       "website": "https://maroma.chablehotels.com/es/inicio/"
     }
+  },
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Casa Baglioni Milan - The Leading Hotels of the World\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Casa Baglioni Milan - The Leading Hotels of the World Baglioni Hotels Hotel\", \"Casa Baglioni Milan - The Leading Hotels of the World Baglioni Hotels Resort\", \"Casa Baglioni Milan - The Leading Hotels of the World Baglioni Hotels\", \"Casa Baglioni Milan - The Leading Hotels of the World Baglioni Hotels Milan, Italy Hotel\", \"Casa Baglioni Milan - The Leading Hotels of the World Baglioni Hotels Milan, Italy Resort\", \"Casa Baglioni Milan - The Leading Hotels of the World Baglioni Hotels Milan, Italy\", \"Casa Baglioni Milan - The Leading Hotels of the World Hilton Hotel\", \"Casa Baglioni Milan - The Leading Hotels of the World Hilton Resort\", \"Casa Baglioni Milan - The Leading Hotels of the World Hilton\", \"Casa Baglioni Milan - The Leading Hotels of the World Hilton Milan, Italy Hotel\", \"Casa Baglioni Milan - The Leading Hotels of the World Hilton Milan, Italy Resort\", \"Casa Baglioni Milan - The Leading Hotels of the World Hilton Milan, Italy\", \"Casa Baglioni Milan Leading Hotels Of World Baglioni Hotels Hotel\", \"Casa Baglioni Milan Leading Hotels Of World Baglioni Hotels Resort\", \"Casa Baglioni Milan Leading Hotels Of World Baglioni Hotels\", \"Casa Baglioni Milan Leading Hotels Of World Baglioni Hotels Milan, Italy Hotel\", \"Casa Baglioni Milan Leading Hotels Of World Baglioni Hotels Milan, Italy Resort\", \"Casa Baglioni Milan Leading Hotels Of World Baglioni Hotels Milan, Italy\", \"Casa Baglioni Milan Leading Hotels Of World Hilton Hotel\", \"Casa Baglioni Milan Leading Hotels Of World Hilton Resort\", \"Casa Baglioni Milan Leading Hotels Of World Hilton\", \"Casa Baglioni Milan Leading Hotels Of World Hilton Milan, Italy Hotel\", \"Casa Baglioni Milan Leading Hotels Of World Hilton Milan, Italy Resort\", \"Casa Baglioni Milan Leading Hotels Of World Hilton Milan, Italy\", \"Casa Baglioni Milan - The Leading Hotels of the World Hotel\", \"Casa Baglioni Milan - The Leading Hotels of the World Resort\", \"Casa Baglioni Milan - The Leading Hotels of the World\", \"Casa Baglioni Milan - The Leading Hotels of the World Milan, Italy Hotel\", \"Casa Baglioni Milan - The Leading Hotels of the World Milan, Italy Resort\", \"Casa Baglioni Milan - The Leading Hotels of the World Milan, Italy\"], \"v\": 3}": {
+    "lat": 45.4727594,
+    "lon": 9.192532199999999,
+    "formatted_address": "Via dei Giardini, 21, 20121 Milano MI, Italy",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJGTCl_1zHhkcRwovDo56Omso",
+    "types": [
+      "establishment",
+      "food",
+      "lodging",
+      "point_of_interest",
+      "restaurant"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Via dei Giardini, 21, 20121 Milano MI, Italy",
+      "geometry": {
+        "location": {
+          "lat": 45.4727594,
+          "lng": 9.192532199999999
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 45.4740833802915,
+            "lng": 9.193984780291501
+          },
+          "southwest": {
+            "lat": 45.4713854197085,
+            "lng": 9.191286819708496
+          }
+        }
+      },
+      "name": "Casa Baglioni - Milan",
+      "place_id": "ChIJGTCl_1zHhkcRwovDo56Omso",
+      "types": [
+        "establishment",
+        "food",
+        "lodging",
+        "point_of_interest",
+        "restaurant"
+      ],
+      "website": "https://milan.baglionihotels.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp_listing"
+    }
+  },
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Baglioni Resort Sardinia - The Leading Hotels of the World\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Baglioni Resort Sardinia - The Leading Hotels of the World Baglioni Hotels Hotel\", \"Baglioni Resort Sardinia - The Leading Hotels of the World Baglioni Hotels Resort\", \"Baglioni Resort Sardinia - The Leading Hotels of the World Baglioni Hotels\", \"Baglioni Resort Sardinia - The Leading Hotels of the World Baglioni Hotels San Teodoro, Italy Hotel\", \"Baglioni Resort Sardinia - The Leading Hotels of the World Baglioni Hotels San Teodoro, Italy Resort\", \"Baglioni Resort Sardinia - The Leading Hotels of the World Baglioni Hotels San Teodoro, Italy\", \"Baglioni Resort Sardinia - The Leading Hotels of the World Hilton Hotel\", \"Baglioni Resort Sardinia - The Leading Hotels of the World Hilton Resort\", \"Baglioni Resort Sardinia - The Leading Hotels of the World Hilton\", \"Baglioni Resort Sardinia - The Leading Hotels of the World Hilton San Teodoro, Italy Hotel\", \"Baglioni Resort Sardinia - The Leading Hotels of the World Hilton San Teodoro, Italy Resort\", \"Baglioni Resort Sardinia - The Leading Hotels of the World Hilton San Teodoro, Italy\", \"Baglioni Resort Sardinia Leading Hotels Of World Baglioni Hotels Hotel\", \"Baglioni Resort Sardinia Leading Hotels Of World Baglioni Hotels Resort\", \"Baglioni Resort Sardinia Leading Hotels Of World Baglioni Hotels\", \"Baglioni Resort Sardinia Leading Hotels Of World Baglioni Hotels San Teodoro, Italy Hotel\", \"Baglioni Resort Sardinia Leading Hotels Of World Baglioni Hotels San Teodoro, Italy Resort\", \"Baglioni Resort Sardinia Leading Hotels Of World Baglioni Hotels San Teodoro, Italy\", \"Baglioni Resort Sardinia Leading Hotels Of World Hilton Hotel\", \"Baglioni Resort Sardinia Leading Hotels Of World Hilton Resort\", \"Baglioni Resort Sardinia Leading Hotels Of World Hilton\", \"Baglioni Resort Sardinia Leading Hotels Of World Hilton San Teodoro, Italy Hotel\", \"Baglioni Resort Sardinia Leading Hotels Of World Hilton San Teodoro, Italy Resort\", \"Baglioni Resort Sardinia Leading Hotels Of World Hilton San Teodoro, Italy\", \"Baglioni Resort Sardinia - The Leading Hotels of the World Hotel\", \"Baglioni Resort Sardinia - The Leading Hotels of the World Resort\", \"Baglioni Resort Sardinia - The Leading Hotels of the World\", \"Baglioni Resort Sardinia - The Leading Hotels of the World San Teodoro, Italy Hotel\", \"Baglioni Resort Sardinia - The Leading Hotels of the World San Teodoro, Italy Resort\", \"Baglioni Resort Sardinia - The Leading Hotels of the World San Teodoro, Italy\"], \"v\": 3}": {
+    "lat": 40.8221164,
+    "lon": 9.6760375,
+    "formatted_address": "Via Tavolara, 07052 Lu Fraili di Sotto OT, Italy",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJdTff8b7N3hIReUdSxxITuaI",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest",
+      "spa"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Via Tavolara, 07052 Lu Fraili di Sotto OT, Italy",
+      "geometry": {
+        "location": {
+          "lat": 40.8221164,
+          "lng": 9.6760375
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 40.82337433029149,
+            "lng": 9.677357430291503
+          },
+          "southwest": {
+            "lat": 40.82067636970849,
+            "lng": 9.674659469708498
+          }
+        }
+      },
+      "name": "Baglioni Resort Sardinia",
+      "place_id": "ChIJdTff8b7N3hIReUdSxxITuaI",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest",
+        "spa"
+      ],
+      "website": "https://sardinia.baglionihotels.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp_listing"
+    }
+  },
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Kempinski Hotel Canc\\u00fan\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Kempinski Hotel Canc\\u00fan Kempinski Hotels Hotel\", \"Kempinski Hotel Canc\\u00fan Kempinski Hotels Resort\", \"Kempinski Hotel Canc\\u00fan Kempinski Hotels\", \"Kempinski Hotel Canc\\u00fan Kempinski Hotels Canc\\u00fan, Quintana Roo MX Hotel\", \"Kempinski Hotel Canc\\u00fan Kempinski Hotels Canc\\u00fan, Quintana Roo MX Resort\", \"Kempinski Hotel Canc\\u00fan Kempinski Hotels Canc\\u00fan, Quintana Roo MX\", \"Kempinski Hotel Canc\\u00fan Hilton Hotel\", \"Kempinski Hotel Canc\\u00fan Hilton Resort\", \"Kempinski Hotel Canc\\u00fan Hilton\", \"Kempinski Hotel Canc\\u00fan Hilton Canc\\u00fan, Quintana Roo MX Hotel\", \"Kempinski Hotel Canc\\u00fan Hilton Canc\\u00fan, Quintana Roo MX Resort\", \"Kempinski Hotel Canc\\u00fan Hilton Canc\\u00fan, Quintana Roo MX\", \"Kempinski Hotel Cancun Kempinski Hotels Hotel\", \"Kempinski Hotel Cancun Kempinski Hotels Resort\", \"Kempinski Hotel Cancun Kempinski Hotels\", \"Kempinski Hotel Cancun Kempinski Hotels Canc\\u00fan, Quintana Roo MX Hotel\", \"Kempinski Hotel Cancun Kempinski Hotels Canc\\u00fan, Quintana Roo MX Resort\", \"Kempinski Hotel Cancun Kempinski Hotels Canc\\u00fan, Quintana Roo MX\", \"Kempinski Hotel Cancun Hilton Hotel\", \"Kempinski Hotel Cancun Hilton Resort\", \"Kempinski Hotel Cancun Hilton\", \"Kempinski Hotel Cancun Hilton Canc\\u00fan, Quintana Roo MX Hotel\", \"Kempinski Hotel Cancun Hilton Canc\\u00fan, Quintana Roo MX Resort\", \"Kempinski Hotel Cancun Hilton Canc\\u00fan, Quintana Roo MX\", \"Kempinski Hotel Canc\\u00fan Hotel\", \"Kempinski Hotel Canc\\u00fan Resort\", \"Kempinski Hotel Canc\\u00fan\", \"Kempinski Hotel Canc\\u00fan Canc\\u00fan, Quintana Roo MX Hotel\", \"Kempinski Hotel Canc\\u00fan Canc\\u00fan, Quintana Roo MX Resort\", \"Kempinski Hotel Canc\\u00fan Canc\\u00fan, Quintana Roo MX\"], \"v\": 3}": {
+    "lat": 21.0931947,
+    "lon": -86.7682547,
+    "formatted_address": "Rtno. del Rey 36, Zona Hotelera, 77500 Cancún, Q.R., Mexico",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJNU9gIUQoTI8RyUT2P2UMFp4",
+    "types": [
+      "establishment",
+      "food",
+      "lodging",
+      "point_of_interest",
+      "restaurant"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Rtno. del Rey 36, Zona Hotelera, 77500 Cancún, Q.R., Mexico",
+      "geometry": {
+        "location": {
+          "lat": 21.0931947,
+          "lng": -86.7682547
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 21.0946502302915,
+            "lng": -86.76710731970849
+          },
+          "southwest": {
+            "lat": 21.0919522697085,
+            "lng": -86.7698052802915
+          }
+        }
+      },
+      "name": "Kempinski Hotel Cancún",
+      "place_id": "ChIJNU9gIUQoTI8RyUT2P2UMFp4",
+      "types": [
+        "establishment",
+        "food",
+        "lodging",
+        "point_of_interest",
+        "restaurant"
+      ],
+      "website": "https://www.kempinski.com/en/hotel-cancun?utm_medium=organic&utm_source=google&utm_campaign=KICUN1&utm_content=gmb&source=S308962248"
+    }
   }
 }

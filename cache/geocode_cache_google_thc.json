@@ -17171,48 +17171,6 @@
       "website": "https://www.louis-hotel.com/?utm_source=google&utm_medium=organic&utm_campaign=business-profil"
     }
   },
-  "{\"brand\": \"Design Hotels\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"11 Howard Design Hotels Hotel\", \"11 Howard Design Hotels Resort\", \"11 Howard Design Hotels\", \"11 Howard Design Hotels New York, New York US Hotel\", \"11 Howard Design Hotels New York, New York US Resort\", \"11 Howard Design Hotels New York, New York US\", \"11 Howard Hilton Hotel\", \"11 Howard Hilton Resort\", \"11 Howard Hilton\", \"11 Howard Hilton New York, New York US Hotel\", \"11 Howard Hilton New York, New York US Resort\", \"11 Howard Hilton New York, New York US\", \"11 Howard Hotel\", \"11 Howard Resort\", \"11 Howard\", \"11 Howard New York, New York US Hotel\", \"11 Howard New York, New York US Resort\", \"11 Howard New York, New York US\"], \"v\": 3}": {
-    "lat": 40.719181,
-    "lon": -74.000106,
-    "formatted_address": "11 Howard St, New York, NY 10013, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJJ8Cu8olZwokRP0gu7bI_PHs",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "11 Howard St, New York, NY 10013, USA",
-      "geometry": {
-        "location": {
-          "lat": 40.719181,
-          "lng": -74.000106
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 40.72053888029151,
-            "lng": -73.99871886970848
-          },
-          "southwest": {
-            "lat": 40.71784091970851,
-            "lng": -74.0014168302915
-          }
-        }
-      },
-      "name": "11 Howard",
-      "place_id": "ChIJJ8Cu8olZwokRP0gu7bI_PHs",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "http://www.11howard.com/"
-    }
-  },
   "{\"brand\": \"Design Hotels\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Le Roch Hotel Spa Design Hotels Hotel\", \"Le Roch Hotel Spa Design Hotels Resort\", \"Le Roch Hotel Spa Design Hotels\", \"Le Roch Hotel Spa Design Hotels Paris, France Hotel\", \"Le Roch Hotel Spa Design Hotels Paris, France Resort\", \"Le Roch Hotel Spa Design Hotels Paris, France\", \"Le Roch Hotel Spa Hilton Hotel\", \"Le Roch Hotel Spa Hilton Resort\", \"Le Roch Hotel Spa Hilton\", \"Le Roch Hotel Spa Hilton Paris, France Hotel\", \"Le Roch Hotel Spa Hilton Paris, France Resort\", \"Le Roch Hotel Spa Hilton Paris, France\", \"Le Roch Hotel and Spa Design Hotels Hotel\", \"Le Roch Hotel and Spa Design Hotels Resort\", \"Le Roch Hotel and Spa Design Hotels\", \"Le Roch Hotel and Spa Design Hotels Paris, France Hotel\", \"Le Roch Hotel and Spa Design Hotels Paris, France Resort\", \"Le Roch Hotel and Spa Design Hotels Paris, France\", \"Le Roch Hotel and Spa Hilton Hotel\", \"Le Roch Hotel and Spa Hilton Resort\", \"Le Roch Hotel and Spa Hilton\", \"Le Roch Hotel and Spa Hilton Paris, France Hotel\", \"Le Roch Hotel and Spa Hilton Paris, France Resort\", \"Le Roch Hotel and Spa Hilton Paris, France\", \"Le Roch Hotel and Spa Hotel\", \"Le Roch Hotel and Spa Resort\", \"Le Roch Hotel and Spa\", \"Le Roch Hotel and Spa Paris, France Hotel\", \"Le Roch Hotel and Spa Paris, France Resort\", \"Le Roch Hotel and Spa Paris, France\"], \"v\": 3}": {
     "lat": 48.8661957,
     "lon": 2.3328756,
@@ -93143,48 +93101,6 @@
       "website": "https://www.louis-hotel.com/?utm_source=google&utm_medium=organic&utm_campaign=business-profil"
     }
   },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"11 Howard\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"11 Howard Design Hotels Hotel\", \"11 Howard Design Hotels Resort\", \"11 Howard Design Hotels\", \"11 Howard Design Hotels New York, New York US Hotel\", \"11 Howard Design Hotels New York, New York US Resort\", \"11 Howard Design Hotels New York, New York US\", \"11 Howard Hilton Hotel\", \"11 Howard Hilton Resort\", \"11 Howard Hilton\", \"11 Howard Hilton New York, New York US Hotel\", \"11 Howard Hilton New York, New York US Resort\", \"11 Howard Hilton New York, New York US\", \"11 Howard Hotel\", \"11 Howard Resort\", \"11 Howard\", \"11 Howard New York, New York US Hotel\", \"11 Howard New York, New York US Resort\", \"11 Howard New York, New York US\"], \"v\": 3}": {
-    "lat": 40.719181,
-    "lon": -74.000106,
-    "formatted_address": "11 Howard St, New York, NY 10013, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJJ8Cu8olZwokRP0gu7bI_PHs",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "11 Howard St, New York, NY 10013, USA",
-      "geometry": {
-        "location": {
-          "lat": 40.719181,
-          "lng": -74.000106
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 40.72053888029151,
-            "lng": -73.99871886970848
-          },
-          "southwest": {
-            "lat": 40.71784091970851,
-            "lng": -74.0014168302915
-          }
-        }
-      },
-      "name": "11 Howard",
-      "place_id": "ChIJJ8Cu8olZwokRP0gu7bI_PHs",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "http://www.11howard.com/"
-    }
-  },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Le Roch Hotel and Spa\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Le Roch Hotel and Spa Design Hotels Hotel\", \"Le Roch Hotel and Spa Design Hotels Resort\", \"Le Roch Hotel and Spa Design Hotels\", \"Le Roch Hotel and Spa Design Hotels Paris, France Hotel\", \"Le Roch Hotel and Spa Design Hotels Paris, France Resort\", \"Le Roch Hotel and Spa Design Hotels Paris, France\", \"Le Roch Hotel and Spa Hilton Hotel\", \"Le Roch Hotel and Spa Hilton Resort\", \"Le Roch Hotel and Spa Hilton\", \"Le Roch Hotel and Spa Hilton Paris, France Hotel\", \"Le Roch Hotel and Spa Hilton Paris, France Resort\", \"Le Roch Hotel and Spa Hilton Paris, France\", \"Le Roch Hotel Spa Design Hotels Hotel\", \"Le Roch Hotel Spa Design Hotels Resort\", \"Le Roch Hotel Spa Design Hotels\", \"Le Roch Hotel Spa Design Hotels Paris, France Hotel\", \"Le Roch Hotel Spa Design Hotels Paris, France Resort\", \"Le Roch Hotel Spa Design Hotels Paris, France\", \"Le Roch Hotel Spa Hilton Hotel\", \"Le Roch Hotel Spa Hilton Resort\", \"Le Roch Hotel Spa Hilton\", \"Le Roch Hotel Spa Hilton Paris, France Hotel\", \"Le Roch Hotel Spa Hilton Paris, France Resort\", \"Le Roch Hotel Spa Hilton Paris, France\", \"Le Roch Hotel and Spa Hotel\", \"Le Roch Hotel and Spa Resort\", \"Le Roch Hotel and Spa\", \"Le Roch Hotel and Spa Paris, France Hotel\", \"Le Roch Hotel and Spa Paris, France Resort\", \"Le Roch Hotel and Spa Paris, France\"], \"v\": 3}": {
     "lat": 48.8661957,
     "lon": 2.3328756,
@@ -164579,6 +164495,391 @@
         "point_of_interest"
       ],
       "website": "https://www.hilton.com/en/hotels/sjcsmsa-signia-san-jose/?SEO_id=GMB-AMER-SA-SJCSMSA&y_source=1_MjkxMDY1OTktNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+    }
+  },
+  "{\"brand\": \"THC\", \"hotel_name\": \"Kimpton Pittman Hotel by IHG\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Kimpton Pittman Hotel by IHG\"], \"v\": 3}": null,
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Kimpton Sylvan Atlanta Buckhead by IHG\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Kimpton Sylvan Atlanta Buckhead by IHG Kimpton Hotels & Restaurants Hotel\", \"Kimpton Sylvan Atlanta Buckhead by IHG Kimpton Hotels & Restaurants Resort\", \"Kimpton Sylvan Atlanta Buckhead by IHG Kimpton Hotels & Restaurants\", \"Kimpton Sylvan Atlanta Buckhead by IHG Kimpton Hotels & Restaurants Atlanta, Georgia US Hotel\", \"Kimpton Sylvan Atlanta Buckhead by IHG Kimpton Hotels & Restaurants Atlanta, Georgia US Resort\", \"Kimpton Sylvan Atlanta Buckhead by IHG Kimpton Hotels & Restaurants Atlanta, Georgia US\", \"Kimpton Sylvan Atlanta Buckhead by IHG Hilton Hotel\", \"Kimpton Sylvan Atlanta Buckhead by IHG Hilton Resort\", \"Kimpton Sylvan Atlanta Buckhead by IHG Hilton\", \"Kimpton Sylvan Atlanta Buckhead by IHG Hilton Atlanta, Georgia US Hotel\", \"Kimpton Sylvan Atlanta Buckhead by IHG Hilton Atlanta, Georgia US Resort\", \"Kimpton Sylvan Atlanta Buckhead by IHG Hilton Atlanta, Georgia US\", \"Kimpton Sylvan Atlanta Buckhead Ihg Kimpton Hotels & Restaurants Hotel\", \"Kimpton Sylvan Atlanta Buckhead Ihg Kimpton Hotels & Restaurants Resort\", \"Kimpton Sylvan Atlanta Buckhead Ihg Kimpton Hotels & Restaurants\", \"Kimpton Sylvan Atlanta Buckhead Ihg Kimpton Hotels & Restaurants Atlanta, Georgia US Hotel\", \"Kimpton Sylvan Atlanta Buckhead Ihg Kimpton Hotels & Restaurants Atlanta, Georgia US Resort\", \"Kimpton Sylvan Atlanta Buckhead Ihg Kimpton Hotels & Restaurants Atlanta, Georgia US\", \"Kimpton Sylvan Atlanta Buckhead Ihg Hilton Hotel\", \"Kimpton Sylvan Atlanta Buckhead Ihg Hilton Resort\", \"Kimpton Sylvan Atlanta Buckhead Ihg Hilton\", \"Kimpton Sylvan Atlanta Buckhead Ihg Hilton Atlanta, Georgia US Hotel\", \"Kimpton Sylvan Atlanta Buckhead Ihg Hilton Atlanta, Georgia US Resort\", \"Kimpton Sylvan Atlanta Buckhead Ihg Hilton Atlanta, Georgia US\", \"Kimpton Sylvan Atlanta Buckhead by IHG Hotel\", \"Kimpton Sylvan Atlanta Buckhead by IHG Resort\", \"Kimpton Sylvan Atlanta Buckhead by IHG\", \"Kimpton Sylvan Atlanta Buckhead by IHG Atlanta, Georgia US Hotel\", \"Kimpton Sylvan Atlanta Buckhead by IHG Atlanta, Georgia US Resort\", \"Kimpton Sylvan Atlanta Buckhead by IHG Atlanta, Georgia US\"], \"v\": 3}": {
+    "lat": 33.7908932,
+    "lon": -84.38810819999999,
+    "formatted_address": "1340 W Peachtree St NW, Atlanta, GA 30309, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJ9wbAImAF9YgRx1GiAIroYPY",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "1340 W Peachtree St NW, Atlanta, GA 30309, USA",
+      "geometry": {
+        "location": {
+          "lat": 33.7908932,
+          "lng": -84.38810819999999
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 33.7922784302915,
+            "lng": -84.3868849697085
+          },
+          "southwest": {
+            "lat": 33.7895804697085,
+            "lng": -84.38958293029151
+          }
+        }
+      },
+      "name": "Kimpton Shane Hotel by IHG",
+      "place_id": "ChIJ9wbAImAF9YgRx1GiAIroYPY",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.ihg.com/kimptonhotels/hotels/us/en/shane-hotel-atlanta-ga/atlmu/hoteldetail?cm_mmc=GoogleMaps-_-KI-_-US-_-ATLMU"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Kimpton Pittman Hotel by IHG\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Kimpton Pittman Hotel by IHG Kimpton Hotels & Restaurants Hotel\", \"Kimpton Pittman Hotel by IHG Kimpton Hotels & Restaurants Resort\", \"Kimpton Pittman Hotel by IHG Kimpton Hotels & Restaurants\", \"Kimpton Pittman Hotel by IHG Kimpton Hotels & Restaurants Dallas, Texas US Hotel\", \"Kimpton Pittman Hotel by IHG Kimpton Hotels & Restaurants Dallas, Texas US Resort\", \"Kimpton Pittman Hotel by IHG Kimpton Hotels & Restaurants Dallas, Texas US\", \"Kimpton Pittman Hotel by IHG Hilton Hotel\", \"Kimpton Pittman Hotel by IHG Hilton Resort\", \"Kimpton Pittman Hotel by IHG Hilton\", \"Kimpton Pittman Hotel by IHG Hilton Dallas, Texas US Hotel\", \"Kimpton Pittman Hotel by IHG Hilton Dallas, Texas US Resort\", \"Kimpton Pittman Hotel by IHG Hilton Dallas, Texas US\", \"Kimpton Pittman Hotel Ihg Kimpton Hotels & Restaurants Hotel\", \"Kimpton Pittman Hotel Ihg Kimpton Hotels & Restaurants Resort\", \"Kimpton Pittman Hotel Ihg Kimpton Hotels & Restaurants\", \"Kimpton Pittman Hotel Ihg Kimpton Hotels & Restaurants Dallas, Texas US Hotel\", \"Kimpton Pittman Hotel Ihg Kimpton Hotels & Restaurants Dallas, Texas US Resort\", \"Kimpton Pittman Hotel Ihg Kimpton Hotels & Restaurants Dallas, Texas US\", \"Kimpton Pittman Hotel Ihg Hilton Hotel\", \"Kimpton Pittman Hotel Ihg Hilton Resort\", \"Kimpton Pittman Hotel Ihg Hilton\", \"Kimpton Pittman Hotel Ihg Hilton Dallas, Texas US Hotel\", \"Kimpton Pittman Hotel Ihg Hilton Dallas, Texas US Resort\", \"Kimpton Pittman Hotel Ihg Hilton Dallas, Texas US\", \"Kimpton Pittman Hotel by IHG Hotel\", \"Kimpton Pittman Hotel by IHG Resort\", \"Kimpton Pittman Hotel by IHG\", \"Kimpton Pittman Hotel by IHG Dallas, Texas US Hotel\", \"Kimpton Pittman Hotel by IHG Dallas, Texas US Resort\", \"Kimpton Pittman Hotel by IHG Dallas, Texas US\"], \"v\": 3}": {
+    "lat": 32.7844615,
+    "lon": -96.7873115,
+    "formatted_address": "2551 Elm St, Dallas, TX 75226, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJH9lUwqeZToYR9quEPWAemVg",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "2551 Elm St, Dallas, TX 75226, USA",
+      "geometry": {
+        "location": {
+          "lat": 32.7844615,
+          "lng": -96.7873115
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 32.7855650302915,
+            "lng": -96.78585361970849
+          },
+          "southwest": {
+            "lat": 32.7828670697085,
+            "lng": -96.78855158029151
+          }
+        }
+      },
+      "name": "The Kimpton Pittman Hotel",
+      "place_id": "ChIJH9lUwqeZToYR9quEPWAemVg",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.pittmanhoteldallas.com/?&cm_mmc=WEB-_-KI-_-AMER-_-EN-_-EV-_-Google%20Business%20Profile-_-DD-_-pittman%20hotel"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Kimpton Mas Olas Resort and Spa by IHG\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Kimpton Mas Olas Resort and Spa by IHG Kimpton Hotels & Restaurants Hotel\", \"Kimpton Mas Olas Resort and Spa by IHG Kimpton Hotels & Restaurants Resort\", \"Kimpton Mas Olas Resort and Spa by IHG Kimpton Hotels & Restaurants\", \"Kimpton Mas Olas Resort and Spa by IHG Kimpton Hotels & Restaurants El Pescadero, Baja California Sur MX Hotel\", \"Kimpton Mas Olas Resort and Spa by IHG Kimpton Hotels & Restaurants El Pescadero, Baja California Sur MX Resort\", \"Kimpton Mas Olas Resort and Spa by IHG Kimpton Hotels & Restaurants El Pescadero, Baja California Sur MX\", \"Kimpton Mas Olas Resort and Spa by IHG Hilton Hotel\", \"Kimpton Mas Olas Resort and Spa by IHG Hilton Resort\", \"Kimpton Mas Olas Resort and Spa by IHG Hilton\", \"Kimpton Mas Olas Resort and Spa by IHG Hilton El Pescadero, Baja California Sur MX Hotel\", \"Kimpton Mas Olas Resort and Spa by IHG Hilton El Pescadero, Baja California Sur MX Resort\", \"Kimpton Mas Olas Resort and Spa by IHG Hilton El Pescadero, Baja California Sur MX\", \"Kimpton Mas Olas Resort Spa Ihg Kimpton Hotels & Restaurants Hotel\", \"Kimpton Mas Olas Resort Spa Ihg Kimpton Hotels & Restaurants Resort\", \"Kimpton Mas Olas Resort Spa Ihg Kimpton Hotels & Restaurants\", \"Kimpton Mas Olas Resort Spa Ihg Kimpton Hotels & Restaurants El Pescadero, Baja California Sur MX Hotel\", \"Kimpton Mas Olas Resort Spa Ihg Kimpton Hotels & Restaurants El Pescadero, Baja California Sur MX Resort\", \"Kimpton Mas Olas Resort Spa Ihg Kimpton Hotels & Restaurants El Pescadero, Baja California Sur MX\", \"Kimpton Mas Olas Resort Spa Ihg Hilton Hotel\", \"Kimpton Mas Olas Resort Spa Ihg Hilton Resort\", \"Kimpton Mas Olas Resort Spa Ihg Hilton\", \"Kimpton Mas Olas Resort Spa Ihg Hilton El Pescadero, Baja California Sur MX Hotel\", \"Kimpton Mas Olas Resort Spa Ihg Hilton El Pescadero, Baja California Sur MX Resort\", \"Kimpton Mas Olas Resort Spa Ihg Hilton El Pescadero, Baja California Sur MX\", \"Kimpton Mas Olas Resort and Spa by IHG Hotel\", \"Kimpton Mas Olas Resort and Spa by IHG Resort\", \"Kimpton Mas Olas Resort and Spa by IHG\", \"Kimpton Mas Olas Resort and Spa by IHG El Pescadero, Baja California Sur MX Hotel\", \"Kimpton Mas Olas Resort and Spa by IHG El Pescadero, Baja California Sur MX Resort\", \"Kimpton Mas Olas Resort and Spa by IHG El Pescadero, Baja California Sur MX\"], \"v\": 3}": {
+    "lat": 23.35958,
+    "lon": -110.19285,
+    "formatted_address": "Camino Sin Nombre Lote 545, 23310 El Pescadero, B.C.S., Mexico",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJj7gPWGX-0YUR6Z76Efbn-Oo",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest",
+      "spa"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Camino Sin Nombre Lote 545, 23310 El Pescadero, B.C.S., Mexico",
+      "geometry": {
+        "location": {
+          "lat": 23.35958,
+          "lng": -110.19285
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 23.3609693802915,
+            "lng": -110.1915603197085
+          },
+          "southwest": {
+            "lat": 23.3582714197085,
+            "lng": -110.1942582802915
+          }
+        }
+      },
+      "name": "Kimpton Mas Olas Resort And Spa by IHG",
+      "place_id": "ChIJj7gPWGX-0YUR6Z76Efbn-Oo",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest",
+        "spa"
+      ],
+      "website": "https://www.ihg.com/kimptonhotels/hotels/us/en/mas-olas-resort-spa-todos-santos/sjdtd/hoteldetail?cm_mmc=GoogleMaps-_-KI-_-MX-_-SJDTD"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Kimpton Shorebreak Resort by IHG\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Kimpton Shorebreak Resort by IHG Kimpton Hotels & Restaurants Hotel\", \"Kimpton Shorebreak Resort by IHG Kimpton Hotels & Restaurants Resort\", \"Kimpton Shorebreak Resort by IHG Kimpton Hotels & Restaurants\", \"Kimpton Shorebreak Resort by IHG Kimpton Hotels & Restaurants Huntington Beach, California US Hotel\", \"Kimpton Shorebreak Resort by IHG Kimpton Hotels & Restaurants Huntington Beach, California US Resort\", \"Kimpton Shorebreak Resort by IHG Kimpton Hotels & Restaurants Huntington Beach, California US\", \"Kimpton Shorebreak Resort by IHG Hilton Hotel\", \"Kimpton Shorebreak Resort by IHG Hilton Resort\", \"Kimpton Shorebreak Resort by IHG Hilton\", \"Kimpton Shorebreak Resort by IHG Hilton Huntington Beach, California US Hotel\", \"Kimpton Shorebreak Resort by IHG Hilton Huntington Beach, California US Resort\", \"Kimpton Shorebreak Resort by IHG Hilton Huntington Beach, California US\", \"Kimpton Shorebreak Resort Ihg Kimpton Hotels & Restaurants Hotel\", \"Kimpton Shorebreak Resort Ihg Kimpton Hotels & Restaurants Resort\", \"Kimpton Shorebreak Resort Ihg Kimpton Hotels & Restaurants\", \"Kimpton Shorebreak Resort Ihg Kimpton Hotels & Restaurants Huntington Beach, California US Hotel\", \"Kimpton Shorebreak Resort Ihg Kimpton Hotels & Restaurants Huntington Beach, California US Resort\", \"Kimpton Shorebreak Resort Ihg Kimpton Hotels & Restaurants Huntington Beach, California US\", \"Kimpton Shorebreak Resort Ihg Hilton Hotel\", \"Kimpton Shorebreak Resort Ihg Hilton Resort\", \"Kimpton Shorebreak Resort Ihg Hilton\", \"Kimpton Shorebreak Resort Ihg Hilton Huntington Beach, California US Hotel\", \"Kimpton Shorebreak Resort Ihg Hilton Huntington Beach, California US Resort\", \"Kimpton Shorebreak Resort Ihg Hilton Huntington Beach, California US\", \"Kimpton Shorebreak Resort by IHG Hotel\", \"Kimpton Shorebreak Resort by IHG Resort\", \"Kimpton Shorebreak Resort by IHG\", \"Kimpton Shorebreak Resort by IHG Huntington Beach, California US Hotel\", \"Kimpton Shorebreak Resort by IHG Huntington Beach, California US Resort\", \"Kimpton Shorebreak Resort by IHG Huntington Beach, California US\"], \"v\": 3}": {
+    "lat": 33.7343603,
+    "lon": -117.9954119,
+    "formatted_address": "7667 Center Ave, Huntington Beach, CA 92647, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJs7J7Dlwm3YAR-tof6T4RkfQ",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "7667 Center Ave, Huntington Beach, CA 92647, USA",
+      "geometry": {
+        "location": {
+          "lat": 33.7343603,
+          "lng": -117.9954119
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 33.7355494302915,
+            "lng": -117.9939909697085
+          },
+          "southwest": {
+            "lat": 33.7328514697085,
+            "lng": -117.9966889302915
+          }
+        }
+      },
+      "name": "The Hotel Huntington Beach",
+      "place_id": "ChIJs7J7Dlwm3YAR-tof6T4RkfQ",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://hotelhb.com/"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Kimpton Hotel Palomar Beverly Hills by IHG\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Kimpton Hotel Palomar Beverly Hills by IHG Kimpton Hotels & Restaurants Hotel\", \"Kimpton Hotel Palomar Beverly Hills by IHG Kimpton Hotels & Restaurants Resort\", \"Kimpton Hotel Palomar Beverly Hills by IHG Kimpton Hotels & Restaurants\", \"Kimpton Hotel Palomar Beverly Hills by IHG Kimpton Hotels & Restaurants Los Angeles, California US Hotel\", \"Kimpton Hotel Palomar Beverly Hills by IHG Kimpton Hotels & Restaurants Los Angeles, California US Resort\", \"Kimpton Hotel Palomar Beverly Hills by IHG Kimpton Hotels & Restaurants Los Angeles, California US\", \"Kimpton Hotel Palomar Beverly Hills by IHG Hilton Hotel\", \"Kimpton Hotel Palomar Beverly Hills by IHG Hilton Resort\", \"Kimpton Hotel Palomar Beverly Hills by IHG Hilton\", \"Kimpton Hotel Palomar Beverly Hills by IHG Hilton Los Angeles, California US Hotel\", \"Kimpton Hotel Palomar Beverly Hills by IHG Hilton Los Angeles, California US Resort\", \"Kimpton Hotel Palomar Beverly Hills by IHG Hilton Los Angeles, California US\", \"Kimpton Hotel Palomar Beverly Hills Ihg Kimpton Hotels & Restaurants Hotel\", \"Kimpton Hotel Palomar Beverly Hills Ihg Kimpton Hotels & Restaurants Resort\", \"Kimpton Hotel Palomar Beverly Hills Ihg Kimpton Hotels & Restaurants\", \"Kimpton Hotel Palomar Beverly Hills Ihg Kimpton Hotels & Restaurants Los Angeles, California US Hotel\", \"Kimpton Hotel Palomar Beverly Hills Ihg Kimpton Hotels & Restaurants Los Angeles, California US Resort\", \"Kimpton Hotel Palomar Beverly Hills Ihg Kimpton Hotels & Restaurants Los Angeles, California US\", \"Kimpton Hotel Palomar Beverly Hills Ihg Hilton Hotel\", \"Kimpton Hotel Palomar Beverly Hills Ihg Hilton Resort\", \"Kimpton Hotel Palomar Beverly Hills Ihg Hilton\", \"Kimpton Hotel Palomar Beverly Hills Ihg Hilton Los Angeles, California US Hotel\", \"Kimpton Hotel Palomar Beverly Hills Ihg Hilton Los Angeles, California US Resort\", \"Kimpton Hotel Palomar Beverly Hills Ihg Hilton Los Angeles, California US\", \"Kimpton Hotel Palomar Beverly Hills by IHG Hotel\", \"Kimpton Hotel Palomar Beverly Hills by IHG Resort\", \"Kimpton Hotel Palomar Beverly Hills by IHG\", \"Kimpton Hotel Palomar Beverly Hills by IHG Los Angeles, California US Hotel\", \"Kimpton Hotel Palomar Beverly Hills by IHG Los Angeles, California US Resort\", \"Kimpton Hotel Palomar Beverly Hills by IHG Los Angeles, California US\"], \"v\": 3}": {
+    "lat": 34.0638855,
+    "lon": -118.3659863,
+    "formatted_address": "6317 Wilshire Blvd, Los Angeles, CA 90048, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJM4n2Lzm5woARv0fNXtCWZTQ",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "6317 Wilshire Blvd, Los Angeles, CA 90048, USA",
+      "geometry": {
+        "location": {
+          "lat": 34.0638855,
+          "lng": -118.3659863
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 34.0650373302915,
+            "lng": -118.3646915697085
+          },
+          "southwest": {
+            "lat": 34.0623393697085,
+            "lng": -118.3673895302915
+          }
+        }
+      },
+      "name": "Kimpton Hotel Wilshire",
+      "place_id": "ChIJM4n2Lzm5woARv0fNXtCWZTQ",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.hotelwilshire.com/?&cm_mmc=WEB-_-KI-_-AMER-_-EN-_-EV-_-Google%20Business%20Profile-_-DD-_-wilshire"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Kimpton Journeyman by IHG\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Kimpton Journeyman by IHG Kimpton Hotels & Restaurants Hotel\", \"Kimpton Journeyman by IHG Kimpton Hotels & Restaurants Resort\", \"Kimpton Journeyman by IHG Kimpton Hotels & Restaurants\", \"Kimpton Journeyman by IHG Kimpton Hotels & Restaurants Milwaukee, Wisconsin US Hotel\", \"Kimpton Journeyman by IHG Kimpton Hotels & Restaurants Milwaukee, Wisconsin US Resort\", \"Kimpton Journeyman by IHG Kimpton Hotels & Restaurants Milwaukee, Wisconsin US\", \"Kimpton Journeyman by IHG Hilton Hotel\", \"Kimpton Journeyman by IHG Hilton Resort\", \"Kimpton Journeyman by IHG Hilton\", \"Kimpton Journeyman by IHG Hilton Milwaukee, Wisconsin US Hotel\", \"Kimpton Journeyman by IHG Hilton Milwaukee, Wisconsin US Resort\", \"Kimpton Journeyman by IHG Hilton Milwaukee, Wisconsin US\", \"Kimpton Journeyman Ihg Kimpton Hotels & Restaurants Hotel\", \"Kimpton Journeyman Ihg Kimpton Hotels & Restaurants Resort\", \"Kimpton Journeyman Ihg Kimpton Hotels & Restaurants\", \"Kimpton Journeyman Ihg Kimpton Hotels & Restaurants Milwaukee, Wisconsin US Hotel\", \"Kimpton Journeyman Ihg Kimpton Hotels & Restaurants Milwaukee, Wisconsin US Resort\", \"Kimpton Journeyman Ihg Kimpton Hotels & Restaurants Milwaukee, Wisconsin US\", \"Kimpton Journeyman Ihg Hilton Hotel\", \"Kimpton Journeyman Ihg Hilton Resort\", \"Kimpton Journeyman Ihg Hilton\", \"Kimpton Journeyman Ihg Hilton Milwaukee, Wisconsin US Hotel\", \"Kimpton Journeyman Ihg Hilton Milwaukee, Wisconsin US Resort\", \"Kimpton Journeyman Ihg Hilton Milwaukee, Wisconsin US\", \"Kimpton Journeyman by IHG Hotel\", \"Kimpton Journeyman by IHG Resort\", \"Kimpton Journeyman by IHG\", \"Kimpton Journeyman by IHG Milwaukee, Wisconsin US Hotel\", \"Kimpton Journeyman by IHG Milwaukee, Wisconsin US Resort\", \"Kimpton Journeyman by IHG Milwaukee, Wisconsin US\"], \"v\": 3}": {
+    "lat": 43.0328018,
+    "lon": -87.9067168,
+    "formatted_address": "310 E Chicago St, Milwaukee, WI 53202, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJqeeoTaQZBYgRAy6v4ocLFmk",
+    "types": [
+      "establishment",
+      "food",
+      "lodging",
+      "point_of_interest",
+      "restaurant"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "310 E Chicago St, Milwaukee, WI 53202, USA",
+      "geometry": {
+        "location": {
+          "lat": 43.0328018,
+          "lng": -87.9067168
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 43.0340957802915,
+            "lng": -87.90535026970849
+          },
+          "southwest": {
+            "lat": 43.0313978197085,
+            "lng": -87.9080482302915
+          }
+        }
+      },
+      "name": "Kimpton Journeyman Hotel",
+      "place_id": "ChIJqeeoTaQZBYgRAy6v4ocLFmk",
+      "types": [
+        "establishment",
+        "food",
+        "lodging",
+        "point_of_interest",
+        "restaurant"
+      ],
+      "website": "https://www.journeymanhotel.com/?&cm_mmc=WEB-_-KI-_-AMER-_-EN-_-EV-_-Google%20Business%20Profile-_-DD-_-Journeyman"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Kimpton Rowan Palm Springs by IHG\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Kimpton Rowan Palm Springs by IHG Kimpton Hotels & Restaurants Hotel\", \"Kimpton Rowan Palm Springs by IHG Kimpton Hotels & Restaurants Resort\", \"Kimpton Rowan Palm Springs by IHG Kimpton Hotels & Restaurants\", \"Kimpton Rowan Palm Springs by IHG Kimpton Hotels & Restaurants Palm Springs, California US Hotel\", \"Kimpton Rowan Palm Springs by IHG Kimpton Hotels & Restaurants Palm Springs, California US Resort\", \"Kimpton Rowan Palm Springs by IHG Kimpton Hotels & Restaurants Palm Springs, California US\", \"Kimpton Rowan Palm Springs by IHG Hilton Hotel\", \"Kimpton Rowan Palm Springs by IHG Hilton Resort\", \"Kimpton Rowan Palm Springs by IHG Hilton\", \"Kimpton Rowan Palm Springs by IHG Hilton Palm Springs, California US Hotel\", \"Kimpton Rowan Palm Springs by IHG Hilton Palm Springs, California US Resort\", \"Kimpton Rowan Palm Springs by IHG Hilton Palm Springs, California US\", \"Kimpton Rowan Palm Springs Ihg Kimpton Hotels & Restaurants Hotel\", \"Kimpton Rowan Palm Springs Ihg Kimpton Hotels & Restaurants Resort\", \"Kimpton Rowan Palm Springs Ihg Kimpton Hotels & Restaurants\", \"Kimpton Rowan Palm Springs Ihg Kimpton Hotels & Restaurants Palm Springs, California US Hotel\", \"Kimpton Rowan Palm Springs Ihg Kimpton Hotels & Restaurants Palm Springs, California US Resort\", \"Kimpton Rowan Palm Springs Ihg Kimpton Hotels & Restaurants Palm Springs, California US\", \"Kimpton Rowan Palm Springs Ihg Hilton Hotel\", \"Kimpton Rowan Palm Springs Ihg Hilton Resort\", \"Kimpton Rowan Palm Springs Ihg Hilton\", \"Kimpton Rowan Palm Springs Ihg Hilton Palm Springs, California US Hotel\", \"Kimpton Rowan Palm Springs Ihg Hilton Palm Springs, California US Resort\", \"Kimpton Rowan Palm Springs Ihg Hilton Palm Springs, California US\", \"Kimpton Rowan Palm Springs by IHG Hotel\", \"Kimpton Rowan Palm Springs by IHG Resort\", \"Kimpton Rowan Palm Springs by IHG\", \"Kimpton Rowan Palm Springs by IHG Palm Springs, California US Hotel\", \"Kimpton Rowan Palm Springs by IHG Palm Springs, California US Resort\", \"Kimpton Rowan Palm Springs by IHG Palm Springs, California US\"], \"v\": 3}": {
+    "lat": 33.8232822,
+    "lon": -116.5476896,
+    "formatted_address": "100 W Tahquitz Canyon Way, Palm Springs, CA 92262, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJh9y8oKUb24ARwReRcIVfaE8",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "100 W Tahquitz Canyon Way, Palm Springs, CA 92262, USA",
+      "geometry": {
+        "location": {
+          "lat": 33.8232822,
+          "lng": -116.5476896
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 33.82457868029151,
+            "lng": -116.5463401197085
+          },
+          "southwest": {
+            "lat": 33.82188071970851,
+            "lng": -116.5490380802915
+          }
+        }
+      },
+      "name": "Kimpton Rowan Palm Springs Hotel",
+      "place_id": "ChIJh9y8oKUb24ARwReRcIVfaE8",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.rowanpalmsprings.com/?cm_mmc=WEB-_-KI-_-AMER-_-EN-_-EV-_-Google%20Business%20Profile-_-DD-_-rowan"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Kimpton Hotel Palomar Phoenix by IHG\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Kimpton Hotel Palomar Phoenix by IHG Kimpton Hotels & Restaurants Hotel\", \"Kimpton Hotel Palomar Phoenix by IHG Kimpton Hotels & Restaurants Resort\", \"Kimpton Hotel Palomar Phoenix by IHG Kimpton Hotels & Restaurants\", \"Kimpton Hotel Palomar Phoenix by IHG Kimpton Hotels & Restaurants Phoenix, Arizona US Hotel\", \"Kimpton Hotel Palomar Phoenix by IHG Kimpton Hotels & Restaurants Phoenix, Arizona US Resort\", \"Kimpton Hotel Palomar Phoenix by IHG Kimpton Hotels & Restaurants Phoenix, Arizona US\", \"Kimpton Hotel Palomar Phoenix by IHG Hilton Hotel\", \"Kimpton Hotel Palomar Phoenix by IHG Hilton Resort\", \"Kimpton Hotel Palomar Phoenix by IHG Hilton\", \"Kimpton Hotel Palomar Phoenix by IHG Hilton Phoenix, Arizona US Hotel\", \"Kimpton Hotel Palomar Phoenix by IHG Hilton Phoenix, Arizona US Resort\", \"Kimpton Hotel Palomar Phoenix by IHG Hilton Phoenix, Arizona US\", \"Kimpton Hotel Palomar Phoenix Ihg Kimpton Hotels & Restaurants Hotel\", \"Kimpton Hotel Palomar Phoenix Ihg Kimpton Hotels & Restaurants Resort\", \"Kimpton Hotel Palomar Phoenix Ihg Kimpton Hotels & Restaurants\", \"Kimpton Hotel Palomar Phoenix Ihg Kimpton Hotels & Restaurants Phoenix, Arizona US Hotel\", \"Kimpton Hotel Palomar Phoenix Ihg Kimpton Hotels & Restaurants Phoenix, Arizona US Resort\", \"Kimpton Hotel Palomar Phoenix Ihg Kimpton Hotels & Restaurants Phoenix, Arizona US\", \"Kimpton Hotel Palomar Phoenix Ihg Hilton Hotel\", \"Kimpton Hotel Palomar Phoenix Ihg Hilton Resort\", \"Kimpton Hotel Palomar Phoenix Ihg Hilton\", \"Kimpton Hotel Palomar Phoenix Ihg Hilton Phoenix, Arizona US Hotel\", \"Kimpton Hotel Palomar Phoenix Ihg Hilton Phoenix, Arizona US Resort\", \"Kimpton Hotel Palomar Phoenix Ihg Hilton Phoenix, Arizona US\", \"Kimpton Hotel Palomar Phoenix by IHG Hotel\", \"Kimpton Hotel Palomar Phoenix by IHG Resort\", \"Kimpton Hotel Palomar Phoenix by IHG\", \"Kimpton Hotel Palomar Phoenix by IHG Phoenix, Arizona US Hotel\", \"Kimpton Hotel Palomar Phoenix by IHG Phoenix, Arizona US Resort\", \"Kimpton Hotel Palomar Phoenix by IHG Phoenix, Arizona US\"], \"v\": 3}": {
+    "lat": 33.447393,
+    "lon": -112.073269,
+    "formatted_address": "2 E Jefferson St, Phoenix, AZ 85004, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJHVv2ryESK4cRd4AGmCWnl4g",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "2 E Jefferson St, Phoenix, AZ 85004, USA",
+      "geometry": {
+        "location": {
+          "lat": 33.447393,
+          "lng": -112.073269
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 33.4486312302915,
+            "lng": -112.0719403197085
+          },
+          "southwest": {
+            "lat": 33.4459332697085,
+            "lng": -112.0746382802915
+          }
+        }
+      },
+      "name": "Kimpton Hotel Palomar Phoenix",
+      "place_id": "ChIJHVv2ryESK4cRd4AGmCWnl4g",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.hotelpalomar-phoenix.com/?&cm_mmc=WEB-_-KI-_-AMER-_-EN-_-EV-_-Google%20Business%20Profile-_-DD-_-palomar%20phoenix"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Hotel Mont Royal\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Hotel Mont Royal Omni Hotels & Resorts Hotel\", \"Hotel Mont Royal Omni Hotels & Resorts Resort\", \"Hotel Mont Royal Omni Hotels & Resorts\", \"Hotel Mont Royal Omni Hotels & Resorts Montr\\u00e9al, Qu\\u00e9bec CA Hotel\", \"Hotel Mont Royal Omni Hotels & Resorts Montr\\u00e9al, Qu\\u00e9bec CA Resort\", \"Hotel Mont Royal Omni Hotels & Resorts Montr\\u00e9al, Qu\\u00e9bec CA\", \"Hotel Mont Royal Hilton Hotel\", \"Hotel Mont Royal Hilton Resort\", \"Hotel Mont Royal Hilton\", \"Hotel Mont Royal Hilton Montr\\u00e9al, Qu\\u00e9bec CA Hotel\", \"Hotel Mont Royal Hilton Montr\\u00e9al, Qu\\u00e9bec CA Resort\", \"Hotel Mont Royal Hilton Montr\\u00e9al, Qu\\u00e9bec CA\", \"Hotel Mont Royal Hotel\", \"Hotel Mont Royal Resort\", \"Hotel Mont Royal\", \"Hotel Mont Royal Montr\\u00e9al, Qu\\u00e9bec CA Hotel\", \"Hotel Mont Royal Montr\\u00e9al, Qu\\u00e9bec CA Resort\", \"Hotel Mont Royal Montr\\u00e9al, Qu\\u00e9bec CA\"], \"v\": 3}": {
+    "lat": 45.502076,
+    "lon": -73.57604119999999,
+    "formatted_address": "1050 Rue Sherbrooke O, Montréal, QC H3A 2R6, Canada",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJPwdZ1UYayUwRe1V-kDeADYs",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "1050 Rue Sherbrooke O, Montréal, QC H3A 2R6, Canada",
+      "geometry": {
+        "location": {
+          "lat": 45.502076,
+          "lng": -73.57604119999999
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 45.5034531802915,
+            "lng": -73.5746797697085
+          },
+          "southwest": {
+            "lat": 45.5007552197085,
+            "lng": -73.57737773029152
+          }
+        }
+      },
+      "name": "Hotel Omni Mont-Royal",
+      "place_id": "ChIJPwdZ1UYayUwRe1V-kDeADYs",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "http://hotelmontroyal.com/"
     }
   }
 }
