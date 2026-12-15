@@ -215277,5 +215277,47 @@
       ],
       "website": "https://www.kempinski.com/en/hotel-cancun?utm_medium=organic&utm_source=google&utm_campaign=KICUN1&utm_content=gmb&source=S308962248"
     }
+  },
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"FASANO LAS PIEDRAS PUNTA DEL ESTE\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"FASANO LAS PIEDRAS PUNTA DEL ESTE Hotel\", \"FASANO LAS PIEDRAS PUNTA DEL ESTE Resort\", \"FASANO LAS PIEDRAS PUNTA DEL ESTE\", \"FASANO LAS PIEDRAS PUNTA DEL ESTE Punta del Este, Uruguay Hotel\", \"FASANO LAS PIEDRAS PUNTA DEL ESTE Punta del Este, Uruguay Resort\", \"FASANO LAS PIEDRAS PUNTA DEL ESTE Punta del Este, Uruguay\", \"Fasano Las Piedras Punta Del Este Hotel\", \"Fasano Las Piedras Punta Del Este Resort\", \"Fasano Las Piedras Punta Del Este\", \"Fasano Las Piedras Punta Del Este Punta del Este, Uruguay Hotel\", \"Fasano Las Piedras Punta Del Este Punta del Este, Uruguay Resort\", \"Fasano Las Piedras Punta Del Este Punta del Este, Uruguay\"], \"v\": 3}": {
+    "lat": -34.8442036,
+    "lon": -54.891613,
+    "formatted_address": "Cno. C. Egusquiza y Paso del Barranco, S/N, 20400 Punta del Este, Departamento de Maldonado, Uruguay",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJ2zPXHt4bdZURCJzozrrlQ9A",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Cno. C. Egusquiza y Paso del Barranco, S/N, 20400 Punta del Este, Departamento de Maldonado, Uruguay",
+      "geometry": {
+        "location": {
+          "lat": -34.8442036,
+          "lng": -54.891613
+        },
+        "viewport": {
+          "northeast": {
+            "lat": -34.8428736197085,
+            "lng": -54.8902282697085
+          },
+          "southwest": {
+            "lat": -34.8455715802915,
+            "lng": -54.89292623029149
+          }
+        }
+      },
+      "name": "Hotel Fasano Punta del Este",
+      "place_id": "ChIJ2zPXHt4bdZURCJzozrrlQ9A",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.fasano.com.br/hoteis/fasano-punta-del-este"
+    }
   }
 }
