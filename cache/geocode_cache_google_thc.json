@@ -105492,48 +105492,6 @@
       "website": "https://www.marriott.com/en-us/hotels/cvgak-the-lytle-park-hotel-autograph-collection/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
     }
   },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"The Brown Palace Hotel and Spa\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Brown Palace Hotel and Spa Marriott Hotel\", \"The Brown Palace Hotel and Spa Marriott Resort\", \"The Brown Palace Hotel and Spa Marriott\", \"The Brown Palace Hotel and Spa Marriott Denver, Colorado US Hotel\", \"The Brown Palace Hotel and Spa Marriott Denver, Colorado US Resort\", \"The Brown Palace Hotel and Spa Marriott Denver, Colorado US\", \"The Brown Palace Hotel and Spa Hilton Hotel\", \"The Brown Palace Hotel and Spa Hilton Resort\", \"The Brown Palace Hotel and Spa Hilton\", \"The Brown Palace Hotel and Spa Hilton Denver, Colorado US Hotel\", \"The Brown Palace Hotel and Spa Hilton Denver, Colorado US Resort\", \"The Brown Palace Hotel and Spa Hilton Denver, Colorado US\", \"Brown Palace Hotel Spa Marriott Hotel\", \"Brown Palace Hotel Spa Marriott Resort\", \"Brown Palace Hotel Spa Marriott\", \"Brown Palace Hotel Spa Marriott Denver, Colorado US Hotel\", \"Brown Palace Hotel Spa Marriott Denver, Colorado US Resort\", \"Brown Palace Hotel Spa Marriott Denver, Colorado US\", \"Brown Palace Hotel Spa Hilton Hotel\", \"Brown Palace Hotel Spa Hilton Resort\", \"Brown Palace Hotel Spa Hilton\", \"Brown Palace Hotel Spa Hilton Denver, Colorado US Hotel\", \"Brown Palace Hotel Spa Hilton Denver, Colorado US Resort\", \"Brown Palace Hotel Spa Hilton Denver, Colorado US\", \"The Brown Palace Hotel and Spa Hotel\", \"The Brown Palace Hotel and Spa Resort\", \"The Brown Palace Hotel and Spa\", \"The Brown Palace Hotel and Spa Denver, Colorado US Hotel\", \"The Brown Palace Hotel and Spa Denver, Colorado US Resort\", \"The Brown Palace Hotel and Spa Denver, Colorado US\"], \"v\": 3}": {
-    "lat": 39.7439251,
-    "lon": -104.9878805,
-    "formatted_address": "321 17th St, Denver, CO 80202, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJ9dBRb9Z4bIcRD9UXGYyDqvY",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "321 17th St, Denver, CO 80202, USA",
-      "geometry": {
-        "location": {
-          "lat": 39.7439251,
-          "lng": -104.9878805
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 39.7452113302915,
-            "lng": -104.9865776697085
-          },
-          "southwest": {
-            "lat": 39.7425133697085,
-            "lng": -104.9892756302915
-          }
-        }
-      },
-      "name": "The Brown Palace Hotel and Spa, Autograph Collection",
-      "place_id": "ChIJ9dBRb9Z4bIcRD9UXGYyDqvY",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.marriott.com/en-us/hotels/denak-the-brown-palace-hotel-and-spa-autograph-collection/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
-    }
-  },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Fort Lauderdale Marriott Harbor Beach Resort & Spa\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Fort Lauderdale Marriott Harbor Beach Resort & Spa Marriott Hotel\", \"Fort Lauderdale Marriott Harbor Beach Resort & Spa Marriott Resort\", \"Fort Lauderdale Marriott Harbor Beach Resort & Spa Marriott\", \"Fort Lauderdale Marriott Harbor Beach Resort & Spa Marriott Fort Lauderdale, Florida US Hotel\", \"Fort Lauderdale Marriott Harbor Beach Resort & Spa Marriott Fort Lauderdale, Florida US Resort\", \"Fort Lauderdale Marriott Harbor Beach Resort & Spa Marriott Fort Lauderdale, Florida US\", \"Fort Lauderdale Marriott Harbor Beach Resort & Spa Hilton Hotel\", \"Fort Lauderdale Marriott Harbor Beach Resort & Spa Hilton Resort\", \"Fort Lauderdale Marriott Harbor Beach Resort & Spa Hilton\", \"Fort Lauderdale Marriott Harbor Beach Resort & Spa Hilton Fort Lauderdale, Florida US Hotel\", \"Fort Lauderdale Marriott Harbor Beach Resort & Spa Hilton Fort Lauderdale, Florida US Resort\", \"Fort Lauderdale Marriott Harbor Beach Resort & Spa Hilton Fort Lauderdale, Florida US\", \"Fort Lauderdale Marriott Harbor Beach Resort Spa Marriott Hotel\", \"Fort Lauderdale Marriott Harbor Beach Resort Spa Marriott Resort\", \"Fort Lauderdale Marriott Harbor Beach Resort Spa Marriott\", \"Fort Lauderdale Marriott Harbor Beach Resort Spa Marriott Fort Lauderdale, Florida US Hotel\", \"Fort Lauderdale Marriott Harbor Beach Resort Spa Marriott Fort Lauderdale, Florida US Resort\", \"Fort Lauderdale Marriott Harbor Beach Resort Spa Marriott Fort Lauderdale, Florida US\", \"Fort Lauderdale Marriott Harbor Beach Resort Spa Hilton Hotel\", \"Fort Lauderdale Marriott Harbor Beach Resort Spa Hilton Resort\", \"Fort Lauderdale Marriott Harbor Beach Resort Spa Hilton\", \"Fort Lauderdale Marriott Harbor Beach Resort Spa Hilton Fort Lauderdale, Florida US Hotel\", \"Fort Lauderdale Marriott Harbor Beach Resort Spa Hilton Fort Lauderdale, Florida US Resort\", \"Fort Lauderdale Marriott Harbor Beach Resort Spa Hilton Fort Lauderdale, Florida US\", \"Fort Lauderdale Marriott Harbor Beach Resort & Spa Hotel\", \"Fort Lauderdale Marriott Harbor Beach Resort & Spa Resort\", \"Fort Lauderdale Marriott Harbor Beach Resort & Spa\", \"Fort Lauderdale Marriott Harbor Beach Resort & Spa Fort Lauderdale, Florida US Hotel\", \"Fort Lauderdale Marriott Harbor Beach Resort & Spa Fort Lauderdale, Florida US Resort\", \"Fort Lauderdale Marriott Harbor Beach Resort & Spa Fort Lauderdale, Florida US\"], \"v\": 3}": {
     "lat": 26.1068736,
     "lon": -80.1057792,
@@ -150746,48 +150704,6 @@
       "website": "https://www.marriott.com/en-us/hotels/cmhdm-le-meridien-columbus-the-joseph/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
     }
   },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"The Brown Palace Hotel and Spa, Autograph Collection\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Brown Palace Hotel and Spa, Autograph Collection Marriott Hotel\", \"The Brown Palace Hotel and Spa, Autograph Collection Marriott Resort\", \"The Brown Palace Hotel and Spa, Autograph Collection Marriott\", \"The Brown Palace Hotel and Spa, Autograph Collection Marriott Denver, Colorado US Hotel\", \"The Brown Palace Hotel and Spa, Autograph Collection Marriott Denver, Colorado US Resort\", \"The Brown Palace Hotel and Spa, Autograph Collection Marriott Denver, Colorado US\", \"The Brown Palace Hotel and Spa, Autograph Collection Hilton Hotel\", \"The Brown Palace Hotel and Spa, Autograph Collection Hilton Resort\", \"The Brown Palace Hotel and Spa, Autograph Collection Hilton\", \"The Brown Palace Hotel and Spa, Autograph Collection Hilton Denver, Colorado US Hotel\", \"The Brown Palace Hotel and Spa, Autograph Collection Hilton Denver, Colorado US Resort\", \"The Brown Palace Hotel and Spa, Autograph Collection Hilton Denver, Colorado US\", \"Brown Palace Hotel Spa Autograph Collection Marriott Hotel\", \"Brown Palace Hotel Spa Autograph Collection Marriott Resort\", \"Brown Palace Hotel Spa Autograph Collection Marriott\", \"Brown Palace Hotel Spa Autograph Collection Marriott Denver, Colorado US Hotel\", \"Brown Palace Hotel Spa Autograph Collection Marriott Denver, Colorado US Resort\", \"Brown Palace Hotel Spa Autograph Collection Marriott Denver, Colorado US\", \"Brown Palace Hotel Spa Autograph Collection Hilton Hotel\", \"Brown Palace Hotel Spa Autograph Collection Hilton Resort\", \"Brown Palace Hotel Spa Autograph Collection Hilton\", \"Brown Palace Hotel Spa Autograph Collection Hilton Denver, Colorado US Hotel\", \"Brown Palace Hotel Spa Autograph Collection Hilton Denver, Colorado US Resort\", \"Brown Palace Hotel Spa Autograph Collection Hilton Denver, Colorado US\", \"The Brown Palace Hotel and Spa, Autograph Collection Hotel\", \"The Brown Palace Hotel and Spa, Autograph Collection Resort\", \"The Brown Palace Hotel and Spa, Autograph Collection\", \"The Brown Palace Hotel and Spa, Autograph Collection Denver, Colorado US Hotel\", \"The Brown Palace Hotel and Spa, Autograph Collection Denver, Colorado US Resort\", \"The Brown Palace Hotel and Spa, Autograph Collection Denver, Colorado US\"], \"v\": 3}": {
-    "lat": 39.7439251,
-    "lon": -104.9878805,
-    "formatted_address": "321 17th St, Denver, CO 80202, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJ9dBRb9Z4bIcRD9UXGYyDqvY",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "321 17th St, Denver, CO 80202, USA",
-      "geometry": {
-        "location": {
-          "lat": 39.7439251,
-          "lng": -104.9878805
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 39.7452113302915,
-            "lng": -104.9865776697085
-          },
-          "southwest": {
-            "lat": 39.7425133697085,
-            "lng": -104.9892756302915
-          }
-        }
-      },
-      "name": "The Brown Palace Hotel and Spa, Autograph Collection",
-      "place_id": "ChIJ9dBRb9Z4bIcRD9UXGYyDqvY",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.marriott.com/en-us/hotels/denak-the-brown-palace-hotel-and-spa-autograph-collection/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
-    }
-  },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"The Dalmar, Fort Lauderdale, a Tribute Portfolio Hotel\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Dalmar, Fort Lauderdale, a Tribute Portfolio Hotel Marriott Hotel\", \"The Dalmar, Fort Lauderdale, a Tribute Portfolio Hotel Marriott Resort\", \"The Dalmar, Fort Lauderdale, a Tribute Portfolio Hotel Marriott\", \"The Dalmar, Fort Lauderdale, a Tribute Portfolio Hotel Marriott Fort Lauderdale, Florida US Hotel\", \"The Dalmar, Fort Lauderdale, a Tribute Portfolio Hotel Marriott Fort Lauderdale, Florida US Resort\", \"The Dalmar, Fort Lauderdale, a Tribute Portfolio Hotel Marriott Fort Lauderdale, Florida US\", \"The Dalmar, Fort Lauderdale, a Tribute Portfolio Hotel Hilton Hotel\", \"The Dalmar, Fort Lauderdale, a Tribute Portfolio Hotel Hilton Resort\", \"The Dalmar, Fort Lauderdale, a Tribute Portfolio Hotel Hilton\", \"The Dalmar, Fort Lauderdale, a Tribute Portfolio Hotel Hilton Fort Lauderdale, Florida US Hotel\", \"The Dalmar, Fort Lauderdale, a Tribute Portfolio Hotel Hilton Fort Lauderdale, Florida US Resort\", \"The Dalmar, Fort Lauderdale, a Tribute Portfolio Hotel Hilton Fort Lauderdale, Florida US\", \"Dalmar Fort Lauderdale a Tribute Portfolio Hotel Marriott Hotel\", \"Dalmar Fort Lauderdale a Tribute Portfolio Hotel Marriott Resort\", \"Dalmar Fort Lauderdale a Tribute Portfolio Hotel Marriott\", \"Dalmar Fort Lauderdale a Tribute Portfolio Hotel Marriott Fort Lauderdale, Florida US Hotel\", \"Dalmar Fort Lauderdale a Tribute Portfolio Hotel Marriott Fort Lauderdale, Florida US Resort\", \"Dalmar Fort Lauderdale a Tribute Portfolio Hotel Marriott Fort Lauderdale, Florida US\", \"Dalmar Fort Lauderdale a Tribute Portfolio Hotel Hilton Hotel\", \"Dalmar Fort Lauderdale a Tribute Portfolio Hotel Hilton Resort\", \"Dalmar Fort Lauderdale a Tribute Portfolio Hotel Hilton\", \"Dalmar Fort Lauderdale a Tribute Portfolio Hotel Hilton Fort Lauderdale, Florida US Hotel\", \"Dalmar Fort Lauderdale a Tribute Portfolio Hotel Hilton Fort Lauderdale, Florida US Resort\", \"Dalmar Fort Lauderdale a Tribute Portfolio Hotel Hilton Fort Lauderdale, Florida US\", \"The Dalmar, Fort Lauderdale, a Tribute Portfolio Hotel Hotel\", \"The Dalmar, Fort Lauderdale, a Tribute Portfolio Hotel Resort\", \"The Dalmar, Fort Lauderdale, a Tribute Portfolio Hotel\", \"The Dalmar, Fort Lauderdale, a Tribute Portfolio Hotel Fort Lauderdale, Florida US Hotel\", \"The Dalmar, Fort Lauderdale, a Tribute Portfolio Hotel Fort Lauderdale, Florida US Resort\", \"The Dalmar, Fort Lauderdale, a Tribute Portfolio Hotel Fort Lauderdale, Florida US\"], \"v\": 3}": {
     "lat": 26.1250181,
     "lon": -80.13776539999999,
@@ -164880,6 +164796,48 @@
         "point_of_interest"
       ],
       "website": "http://hotelmontroyal.com/"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"The Eliza Jane, Autograph Collection\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Eliza Jane, Autograph Collection Autograph Collection Hotels Hotel\", \"The Eliza Jane, Autograph Collection Autograph Collection Hotels Resort\", \"The Eliza Jane, Autograph Collection Autograph Collection Hotels\", \"The Eliza Jane, Autograph Collection Autograph Collection Hotels New Orleans, Louisiana US Hotel\", \"The Eliza Jane, Autograph Collection Autograph Collection Hotels New Orleans, Louisiana US Resort\", \"The Eliza Jane, Autograph Collection Autograph Collection Hotels New Orleans, Louisiana US\", \"The Eliza Jane, Autograph Collection Hilton Hotel\", \"The Eliza Jane, Autograph Collection Hilton Resort\", \"The Eliza Jane, Autograph Collection Hilton\", \"The Eliza Jane, Autograph Collection Hilton New Orleans, Louisiana US Hotel\", \"The Eliza Jane, Autograph Collection Hilton New Orleans, Louisiana US Resort\", \"The Eliza Jane, Autograph Collection Hilton New Orleans, Louisiana US\", \"Eliza Jane Autograph Collection Autograph Collection Hotels Hotel\", \"Eliza Jane Autograph Collection Autograph Collection Hotels Resort\", \"Eliza Jane Autograph Collection Autograph Collection Hotels\", \"Eliza Jane Autograph Collection Autograph Collection Hotels New Orleans, Louisiana US Hotel\", \"Eliza Jane Autograph Collection Autograph Collection Hotels New Orleans, Louisiana US Resort\", \"Eliza Jane Autograph Collection Autograph Collection Hotels New Orleans, Louisiana US\", \"Eliza Jane Autograph Collection Hilton Hotel\", \"Eliza Jane Autograph Collection Hilton Resort\", \"Eliza Jane Autograph Collection Hilton\", \"Eliza Jane Autograph Collection Hilton New Orleans, Louisiana US Hotel\", \"Eliza Jane Autograph Collection Hilton New Orleans, Louisiana US Resort\", \"Eliza Jane Autograph Collection Hilton New Orleans, Louisiana US\", \"The Eliza Jane, Autograph Collection Hotel\", \"The Eliza Jane, Autograph Collection Resort\", \"The Eliza Jane, Autograph Collection\", \"The Eliza Jane, Autograph Collection New Orleans, Louisiana US Hotel\", \"The Eliza Jane, Autograph Collection New Orleans, Louisiana US Resort\", \"The Eliza Jane, Autograph Collection New Orleans, Louisiana US\"], \"v\": 3}": {
+    "lat": 29.9502773,
+    "lon": -90.0680758,
+    "formatted_address": "315 Magazine St, New Orleans, LA 70130, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJ-99wKHOmIIYRbbnVXJ4sSCo",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "315 Magazine St, New Orleans, LA 70130, USA",
+      "geometry": {
+        "location": {
+          "lat": 29.9502773,
+          "lng": -90.0680758
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 29.9515907802915,
+            "lng": -90.0665783697085
+          },
+          "southwest": {
+            "lat": 29.9488928197085,
+            "lng": -90.0692763302915
+          }
+        }
+      },
+      "name": "The Eliza Jane, Autograph Collection",
+      "place_id": "ChIJ-99wKHOmIIYRbbnVXJ4sSCo",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.hyatt.com/unbound-collection/en-US/msyub-the-eliza-jane?src=corp_lclb_google_seo_msyub&utm_source=google&utm_medium=organic&utm_campaign=lmr"
     }
   }
 }
