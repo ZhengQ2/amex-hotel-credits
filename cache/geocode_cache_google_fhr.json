@@ -215319,5 +215319,47 @@
       ],
       "website": "https://www.fasano.com.br/hoteis/fasano-punta-del-este"
     }
+  },
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Experimental Porto Infante Sagres, Small Luxury Hotels of the World\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Experimental Porto Infante Sagres, Small Luxury Hotels of the World Small Luxury Hotels of the World Hotel\", \"Experimental Porto Infante Sagres, Small Luxury Hotels of the World Small Luxury Hotels of the World Resort\", \"Experimental Porto Infante Sagres, Small Luxury Hotels of the World Small Luxury Hotels of the World\", \"Experimental Porto Infante Sagres, Small Luxury Hotels of the World Small Luxury Hotels of the World Porto, Portugal Hotel\", \"Experimental Porto Infante Sagres, Small Luxury Hotels of the World Small Luxury Hotels of the World Porto, Portugal Resort\", \"Experimental Porto Infante Sagres, Small Luxury Hotels of the World Small Luxury Hotels of the World Porto, Portugal\", \"Experimental Porto Infante Sagres, Small Luxury Hotels of the World Hilton Hotel\", \"Experimental Porto Infante Sagres, Small Luxury Hotels of the World Hilton Resort\", \"Experimental Porto Infante Sagres, Small Luxury Hotels of the World Hilton\", \"Experimental Porto Infante Sagres, Small Luxury Hotels of the World Hilton Porto, Portugal Hotel\", \"Experimental Porto Infante Sagres, Small Luxury Hotels of the World Hilton Porto, Portugal Resort\", \"Experimental Porto Infante Sagres, Small Luxury Hotels of the World Hilton Porto, Portugal\", \"Experimental Porto Infante Sagres Small Luxury Hotels Of World Small Luxury Hotels of the World Hotel\", \"Experimental Porto Infante Sagres Small Luxury Hotels Of World Small Luxury Hotels of the World Resort\", \"Experimental Porto Infante Sagres Small Luxury Hotels Of World Small Luxury Hotels of the World\", \"Experimental Porto Infante Sagres Small Luxury Hotels Of World Small Luxury Hotels of the World Porto, Portugal Hotel\", \"Experimental Porto Infante Sagres Small Luxury Hotels Of World Small Luxury Hotels of the World Porto, Portugal Resort\", \"Experimental Porto Infante Sagres Small Luxury Hotels Of World Small Luxury Hotels of the World Porto, Portugal\", \"Experimental Porto Infante Sagres Small Luxury Hotels Of World Hilton Hotel\", \"Experimental Porto Infante Sagres Small Luxury Hotels Of World Hilton Resort\", \"Experimental Porto Infante Sagres Small Luxury Hotels Of World Hilton\", \"Experimental Porto Infante Sagres Small Luxury Hotels Of World Hilton Porto, Portugal Hotel\", \"Experimental Porto Infante Sagres Small Luxury Hotels Of World Hilton Porto, Portugal Resort\", \"Experimental Porto Infante Sagres Small Luxury Hotels Of World Hilton Porto, Portugal\", \"Experimental Porto Infante Sagres, Small Luxury Hotels of the World Hotel\", \"Experimental Porto Infante Sagres, Small Luxury Hotels of the World Resort\", \"Experimental Porto Infante Sagres, Small Luxury Hotels of the World\", \"Experimental Porto Infante Sagres, Small Luxury Hotels of the World Porto, Portugal Hotel\", \"Experimental Porto Infante Sagres, Small Luxury Hotels of the World Porto, Portugal Resort\", \"Experimental Porto Infante Sagres, Small Luxury Hotels of the World Porto, Portugal\"], \"v\": 3}": {
+    "lat": 41.1479471,
+    "lon": -8.6129597,
+    "formatted_address": "Praça D. Filipa de Lencastre 62, 4050-259 Porto, Portugal",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJUfTSI-NkJA0RoiVXwkNNgjk",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Praça D. Filipa de Lencastre 62, 4050-259 Porto, Portugal",
+      "geometry": {
+        "location": {
+          "lat": 41.1479471,
+          "lng": -8.6129597
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 41.14934403029149,
+            "lng": -8.611680969708496
+          },
+          "southwest": {
+            "lat": 41.1466460697085,
+            "lng": -8.614378930291501
+          }
+        }
+      },
+      "name": "Experimental Porto",
+      "place_id": "ChIJUfTSI-NkJA0RoiVXwkNNgjk",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.experimentalgroup.com/porto/experimental-porto"
+    }
   }
 }

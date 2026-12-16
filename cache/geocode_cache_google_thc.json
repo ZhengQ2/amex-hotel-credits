@@ -37100,54 +37100,6 @@
       "website": "https://www.torre-vella.fontenille-collection.com/"
     }
   },
-  "{\"brand\": \"Relais & Ch\\u00e2teaux\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Hotel Caesar Augustus Relais & Ch\\u00e2teaux Hotel\", \"Hotel Caesar Augustus Relais & Ch\\u00e2teaux Resort\", \"Hotel Caesar Augustus Relais & Ch\\u00e2teaux\", \"Hotel Caesar Augustus Relais & Ch\\u00e2teaux Anacapri, Italy Hotel\", \"Hotel Caesar Augustus Relais & Ch\\u00e2teaux Anacapri, Italy Resort\", \"Hotel Caesar Augustus Relais & Ch\\u00e2teaux Anacapri, Italy\", \"Hotel Caesar Augustus Hilton Hotel\", \"Hotel Caesar Augustus Hilton Resort\", \"Hotel Caesar Augustus Hilton\", \"Hotel Caesar Augustus Hilton Anacapri, Italy Hotel\", \"Hotel Caesar Augustus Hilton Anacapri, Italy Resort\", \"Hotel Caesar Augustus Hilton Anacapri, Italy\", \"Hotel Caesar Augustus Hotel\", \"Hotel Caesar Augustus Resort\", \"Hotel Caesar Augustus\", \"Hotel Caesar Augustus Anacapri, Italy Hotel\", \"Hotel Caesar Augustus Anacapri, Italy Resort\", \"Hotel Caesar Augustus Anacapri, Italy\"], \"v\": 3}": {
-    "lat": 40.5587616,
-    "lon": 14.2232046,
-    "formatted_address": "Via Giuseppe Orlandi, 4, 80071 Anacapri NA, Italy",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJg-7nCGJ3OxMRJ-PsLAyWi-0",
-    "types": [
-      "bar",
-      "establishment",
-      "food",
-      "lodging",
-      "point_of_interest",
-      "restaurant"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "Via Giuseppe Orlandi, 4, 80071 Anacapri NA, Italy",
-      "geometry": {
-        "location": {
-          "lat": 40.5587616,
-          "lng": 14.2232046
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 40.5600448802915,
-            "lng": 14.2246070302915
-          },
-          "southwest": {
-            "lat": 40.5573469197085,
-            "lng": 14.2219090697085
-          }
-        }
-      },
-      "name": "Hotel Caesar Augustus",
-      "place_id": "ChIJg-7nCGJ3OxMRJ-PsLAyWi-0",
-      "types": [
-        "bar",
-        "establishment",
-        "food",
-        "lodging",
-        "point_of_interest",
-        "restaurant"
-      ],
-      "website": "http://www.caesar-augustus.com/"
-    }
-  },
   "{\"brand\": \"Relais & Ch\\u00e2teaux\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Villa Bokeh Relais & Ch\\u00e2teaux Hotel\", \"Villa Bokeh Relais & Ch\\u00e2teaux Resort\", \"Villa Bokeh Relais & Ch\\u00e2teaux\", \"Villa Bokeh Relais & Ch\\u00e2teaux Antigua Guatemala, Guatemala Hotel\", \"Villa Bokeh Relais & Ch\\u00e2teaux Antigua Guatemala, Guatemala Resort\", \"Villa Bokeh Relais & Ch\\u00e2teaux Antigua Guatemala, Guatemala\", \"Villa Bokeh Hilton Hotel\", \"Villa Bokeh Hilton Resort\", \"Villa Bokeh Hilton\", \"Villa Bokeh Hilton Antigua Guatemala, Guatemala Hotel\", \"Villa Bokeh Hilton Antigua Guatemala, Guatemala Resort\", \"Villa Bokeh Hilton Antigua Guatemala, Guatemala\", \"Villa Bokeh Hotel\", \"Villa Bokeh Resort\", \"Villa Bokeh\", \"Villa Bokeh Antigua Guatemala, Guatemala Hotel\", \"Villa Bokeh Antigua Guatemala, Guatemala Resort\", \"Villa Bokeh Antigua Guatemala, Guatemala\"], \"v\": 3}": {
     "lat": 14.5425224,
     "lon": -90.739761,
@@ -38918,48 +38870,6 @@
         "point_of_interest"
       ],
       "website": "https://www.wittmorehotel.com/?utm_source=gmb&utm_medium=organic"
-    }
-  },
-  "{\"brand\": \"Small Luxury Hotels of the World\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Yndo Hotel Small Luxury Hotels of the World Hotel\", \"Yndo Hotel Small Luxury Hotels of the World Resort\", \"Yndo Hotel Small Luxury Hotels of the World\", \"Yndo Hotel Small Luxury Hotels of the World Bordeaux, France Hotel\", \"Yndo Hotel Small Luxury Hotels of the World Bordeaux, France Resort\", \"Yndo Hotel Small Luxury Hotels of the World Bordeaux, France\", \"Yndo Hotel Hilton Hotel\", \"Yndo Hotel Hilton Resort\", \"Yndo Hotel Hilton\", \"Yndo Hotel Hilton Bordeaux, France Hotel\", \"Yndo Hotel Hilton Bordeaux, France Resort\", \"Yndo Hotel Hilton Bordeaux, France\", \"Yndo Hotel Hotel\", \"Yndo Hotel Resort\", \"Yndo Hotel\", \"Yndo Hotel Bordeaux, France Hotel\", \"Yndo Hotel Bordeaux, France Resort\", \"Yndo Hotel Bordeaux, France\"], \"v\": 3}": {
-    "lat": 44.844218,
-    "lon": -0.5834085999999999,
-    "formatted_address": "108 Rue Abbé de l'Épée, 33000 Bordeaux, France",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJSc_1SucnVQ0RVXwBzmmWmhc",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "108 Rue Abbé de l'Épée, 33000 Bordeaux, France",
-      "geometry": {
-        "location": {
-          "lat": 44.844218,
-          "lng": -0.5834085999999999
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 44.8455638302915,
-            "lng": -0.582156269708498
-          },
-          "southwest": {
-            "lat": 44.8428658697085,
-            "lng": -0.5848542302915021
-          }
-        }
-      },
-      "name": "Yndo Hotel",
-      "place_id": "ChIJSc_1SucnVQ0RVXwBzmmWmhc",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "http://www.yndohotelbordeaux.fr/fr/"
     }
   },
   "{\"brand\": \"Small Luxury Hotels of the World\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Camden Harbour Inn Small Luxury Hotels of the World Hotel\", \"Camden Harbour Inn Small Luxury Hotels of the World Resort\", \"Camden Harbour Inn Small Luxury Hotels of the World\", \"Camden Harbour Inn Small Luxury Hotels of the World Camden, Maine US Hotel\", \"Camden Harbour Inn Small Luxury Hotels of the World Camden, Maine US Resort\", \"Camden Harbour Inn Small Luxury Hotels of the World Camden, Maine US\", \"Camden Harbour Inn Hilton Hotel\", \"Camden Harbour Inn Hilton Resort\", \"Camden Harbour Inn Hilton\", \"Camden Harbour Inn Hilton Camden, Maine US Hotel\", \"Camden Harbour Inn Hilton Camden, Maine US Resort\", \"Camden Harbour Inn Hilton Camden, Maine US\", \"Camden Harbour Inn Hotel\", \"Camden Harbour Inn Resort\", \"Camden Harbour Inn\", \"Camden Harbour Inn Camden, Maine US Hotel\", \"Camden Harbour Inn Camden, Maine US Resort\", \"Camden Harbour Inn Camden, Maine US\"], \"v\": 3}": {
@@ -114499,54 +114409,6 @@
       "website": "https://www.torre-vella.fontenille-collection.com/"
     }
   },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Hotel Caesar Augustus\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Hotel Caesar Augustus Relais & Ch\\u00e2teaux Hotel\", \"Hotel Caesar Augustus Relais & Ch\\u00e2teaux Resort\", \"Hotel Caesar Augustus Relais & Ch\\u00e2teaux\", \"Hotel Caesar Augustus Relais & Ch\\u00e2teaux Anacapri, Italy Hotel\", \"Hotel Caesar Augustus Relais & Ch\\u00e2teaux Anacapri, Italy Resort\", \"Hotel Caesar Augustus Relais & Ch\\u00e2teaux Anacapri, Italy\", \"Hotel Caesar Augustus Hilton Hotel\", \"Hotel Caesar Augustus Hilton Resort\", \"Hotel Caesar Augustus Hilton\", \"Hotel Caesar Augustus Hilton Anacapri, Italy Hotel\", \"Hotel Caesar Augustus Hilton Anacapri, Italy Resort\", \"Hotel Caesar Augustus Hilton Anacapri, Italy\", \"Hotel Caesar Augustus Hotel\", \"Hotel Caesar Augustus Resort\", \"Hotel Caesar Augustus\", \"Hotel Caesar Augustus Anacapri, Italy Hotel\", \"Hotel Caesar Augustus Anacapri, Italy Resort\", \"Hotel Caesar Augustus Anacapri, Italy\"], \"v\": 3}": {
-    "lat": 40.5587616,
-    "lon": 14.2232046,
-    "formatted_address": "Via Giuseppe Orlandi, 4, 80071 Anacapri NA, Italy",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJg-7nCGJ3OxMRJ-PsLAyWi-0",
-    "types": [
-      "bar",
-      "establishment",
-      "food",
-      "lodging",
-      "point_of_interest",
-      "restaurant"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "Via Giuseppe Orlandi, 4, 80071 Anacapri NA, Italy",
-      "geometry": {
-        "location": {
-          "lat": 40.5587616,
-          "lng": 14.2232046
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 40.5600448802915,
-            "lng": 14.2246070302915
-          },
-          "southwest": {
-            "lat": 40.5573469197085,
-            "lng": 14.2219090697085
-          }
-        }
-      },
-      "name": "Hotel Caesar Augustus",
-      "place_id": "ChIJg-7nCGJ3OxMRJ-PsLAyWi-0",
-      "types": [
-        "bar",
-        "establishment",
-        "food",
-        "lodging",
-        "point_of_interest",
-        "restaurant"
-      ],
-      "website": "http://www.caesar-augustus.com/"
-    }
-  },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Villa Bokeh\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Villa Bokeh Relais & Ch\\u00e2teaux Hotel\", \"Villa Bokeh Relais & Ch\\u00e2teaux Resort\", \"Villa Bokeh Relais & Ch\\u00e2teaux\", \"Villa Bokeh Relais & Ch\\u00e2teaux Antigua Guatemala, Guatemala Hotel\", \"Villa Bokeh Relais & Ch\\u00e2teaux Antigua Guatemala, Guatemala Resort\", \"Villa Bokeh Relais & Ch\\u00e2teaux Antigua Guatemala, Guatemala\", \"Villa Bokeh Hilton Hotel\", \"Villa Bokeh Hilton Resort\", \"Villa Bokeh Hilton\", \"Villa Bokeh Hilton Antigua Guatemala, Guatemala Hotel\", \"Villa Bokeh Hilton Antigua Guatemala, Guatemala Resort\", \"Villa Bokeh Hilton Antigua Guatemala, Guatemala\", \"Villa Bokeh Hotel\", \"Villa Bokeh Resort\", \"Villa Bokeh\", \"Villa Bokeh Antigua Guatemala, Guatemala Hotel\", \"Villa Bokeh Antigua Guatemala, Guatemala Resort\", \"Villa Bokeh Antigua Guatemala, Guatemala\"], \"v\": 3}": {
     "lat": 14.5425224,
     "lon": -90.739761,
@@ -116407,48 +116269,6 @@
         "point_of_interest"
       ],
       "website": "https://www.wittmorehotel.com/?utm_source=gmb&utm_medium=organic"
-    }
-  },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Yndo Hotel\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Yndo Hotel Small Luxury Hotels of the World Hotel\", \"Yndo Hotel Small Luxury Hotels of the World Resort\", \"Yndo Hotel Small Luxury Hotels of the World\", \"Yndo Hotel Small Luxury Hotels of the World Bordeaux, France Hotel\", \"Yndo Hotel Small Luxury Hotels of the World Bordeaux, France Resort\", \"Yndo Hotel Small Luxury Hotels of the World Bordeaux, France\", \"Yndo Hotel Hilton Hotel\", \"Yndo Hotel Hilton Resort\", \"Yndo Hotel Hilton\", \"Yndo Hotel Hilton Bordeaux, France Hotel\", \"Yndo Hotel Hilton Bordeaux, France Resort\", \"Yndo Hotel Hilton Bordeaux, France\", \"Yndo Hotel Hotel\", \"Yndo Hotel Resort\", \"Yndo Hotel\", \"Yndo Hotel Bordeaux, France Hotel\", \"Yndo Hotel Bordeaux, France Resort\", \"Yndo Hotel Bordeaux, France\"], \"v\": 3}": {
-    "lat": 44.844218,
-    "lon": -0.5834085999999999,
-    "formatted_address": "108 Rue Abbé de l'Épée, 33000 Bordeaux, France",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJSc_1SucnVQ0RVXwBzmmWmhc",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "108 Rue Abbé de l'Épée, 33000 Bordeaux, France",
-      "geometry": {
-        "location": {
-          "lat": 44.844218,
-          "lng": -0.5834085999999999
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 44.8455638302915,
-            "lng": -0.582156269708498
-          },
-          "southwest": {
-            "lat": 44.8428658697085,
-            "lng": -0.5848542302915021
-          }
-        }
-      },
-      "name": "Yndo Hotel",
-      "place_id": "ChIJSc_1SucnVQ0RVXwBzmmWmhc",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "http://www.yndohotelbordeaux.fr/fr/"
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Camden Harbour Inn\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Camden Harbour Inn Small Luxury Hotels of the World Hotel\", \"Camden Harbour Inn Small Luxury Hotels of the World Resort\", \"Camden Harbour Inn Small Luxury Hotels of the World\", \"Camden Harbour Inn Small Luxury Hotels of the World Camden, Maine US Hotel\", \"Camden Harbour Inn Small Luxury Hotels of the World Camden, Maine US Resort\", \"Camden Harbour Inn Small Luxury Hotels of the World Camden, Maine US\", \"Camden Harbour Inn Hilton Hotel\", \"Camden Harbour Inn Hilton Resort\", \"Camden Harbour Inn Hilton\", \"Camden Harbour Inn Hilton Camden, Maine US Hotel\", \"Camden Harbour Inn Hilton Camden, Maine US Resort\", \"Camden Harbour Inn Hilton Camden, Maine US\", \"Camden Harbour Inn Hotel\", \"Camden Harbour Inn Resort\", \"Camden Harbour Inn\", \"Camden Harbour Inn Camden, Maine US Hotel\", \"Camden Harbour Inn Camden, Maine US Resort\", \"Camden Harbour Inn Camden, Maine US\"], \"v\": 3}": {
@@ -156436,54 +156256,6 @@
       "website": "https://www.torre-vella.fontenille-collection.com/"
     }
   },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Caesar Augustus, Relais & Chateaux Hotel\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Caesar Augustus, Relais & Chateaux Hotel Relais & Ch\\u00e2teaux Hotel\", \"Caesar Augustus, Relais & Chateaux Hotel Relais & Ch\\u00e2teaux Resort\", \"Caesar Augustus, Relais & Chateaux Hotel Relais & Ch\\u00e2teaux\", \"Caesar Augustus, Relais & Chateaux Hotel Relais & Ch\\u00e2teaux Anacapri, Italy Hotel\", \"Caesar Augustus, Relais & Chateaux Hotel Relais & Ch\\u00e2teaux Anacapri, Italy Resort\", \"Caesar Augustus, Relais & Chateaux Hotel Relais & Ch\\u00e2teaux Anacapri, Italy\", \"Caesar Augustus, Relais & Chateaux Hotel Hilton Hotel\", \"Caesar Augustus, Relais & Chateaux Hotel Hilton Resort\", \"Caesar Augustus, Relais & Chateaux Hotel Hilton\", \"Caesar Augustus, Relais & Chateaux Hotel Hilton Anacapri, Italy Hotel\", \"Caesar Augustus, Relais & Chateaux Hotel Hilton Anacapri, Italy Resort\", \"Caesar Augustus, Relais & Chateaux Hotel Hilton Anacapri, Italy\", \"Caesar Augustus Relais Chateaux Hotel Relais & Ch\\u00e2teaux Hotel\", \"Caesar Augustus Relais Chateaux Hotel Relais & Ch\\u00e2teaux Resort\", \"Caesar Augustus Relais Chateaux Hotel Relais & Ch\\u00e2teaux\", \"Caesar Augustus Relais Chateaux Hotel Relais & Ch\\u00e2teaux Anacapri, Italy Hotel\", \"Caesar Augustus Relais Chateaux Hotel Relais & Ch\\u00e2teaux Anacapri, Italy Resort\", \"Caesar Augustus Relais Chateaux Hotel Relais & Ch\\u00e2teaux Anacapri, Italy\", \"Caesar Augustus Relais Chateaux Hotel Hilton Hotel\", \"Caesar Augustus Relais Chateaux Hotel Hilton Resort\", \"Caesar Augustus Relais Chateaux Hotel Hilton\", \"Caesar Augustus Relais Chateaux Hotel Hilton Anacapri, Italy Hotel\", \"Caesar Augustus Relais Chateaux Hotel Hilton Anacapri, Italy Resort\", \"Caesar Augustus Relais Chateaux Hotel Hilton Anacapri, Italy\", \"Caesar Augustus, Relais & Chateaux Hotel Hotel\", \"Caesar Augustus, Relais & Chateaux Hotel Resort\", \"Caesar Augustus, Relais & Chateaux Hotel\", \"Caesar Augustus, Relais & Chateaux Hotel Anacapri, Italy Hotel\", \"Caesar Augustus, Relais & Chateaux Hotel Anacapri, Italy Resort\", \"Caesar Augustus, Relais & Chateaux Hotel Anacapri, Italy\"], \"v\": 3}": {
-    "lat": 40.5587616,
-    "lon": 14.2232046,
-    "formatted_address": "Via Giuseppe Orlandi, 4, 80071 Anacapri NA, Italy",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJg-7nCGJ3OxMRJ-PsLAyWi-0",
-    "types": [
-      "bar",
-      "establishment",
-      "food",
-      "lodging",
-      "point_of_interest",
-      "restaurant"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "Via Giuseppe Orlandi, 4, 80071 Anacapri NA, Italy",
-      "geometry": {
-        "location": {
-          "lat": 40.5587616,
-          "lng": 14.2232046
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 40.5600448802915,
-            "lng": 14.2246070302915
-          },
-          "southwest": {
-            "lat": 40.5573469197085,
-            "lng": 14.2219090697085
-          }
-        }
-      },
-      "name": "Hotel Caesar Augustus",
-      "place_id": "ChIJg-7nCGJ3OxMRJ-PsLAyWi-0",
-      "types": [
-        "bar",
-        "establishment",
-        "food",
-        "lodging",
-        "point_of_interest",
-        "restaurant"
-      ],
-      "website": "http://www.caesar-augustus.com/"
-    }
-  },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Le Domaine de Verchant Relais & Ch\\u00e2teaux\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Le Domaine de Verchant Relais & Ch\\u00e2teaux Relais & Ch\\u00e2teaux Hotel\", \"Le Domaine de Verchant Relais & Ch\\u00e2teaux Relais & Ch\\u00e2teaux Resort\", \"Le Domaine de Verchant Relais & Ch\\u00e2teaux Relais & Ch\\u00e2teaux\", \"Le Domaine de Verchant Relais & Ch\\u00e2teaux Relais & Ch\\u00e2teaux Castelnau-Le-Lez, France Hotel\", \"Le Domaine de Verchant Relais & Ch\\u00e2teaux Relais & Ch\\u00e2teaux Castelnau-Le-Lez, France Resort\", \"Le Domaine de Verchant Relais & Ch\\u00e2teaux Relais & Ch\\u00e2teaux Castelnau-Le-Lez, France\", \"Le Domaine de Verchant Relais & Ch\\u00e2teaux Hilton Hotel\", \"Le Domaine de Verchant Relais & Ch\\u00e2teaux Hilton Resort\", \"Le Domaine de Verchant Relais & Ch\\u00e2teaux Hilton\", \"Le Domaine de Verchant Relais & Ch\\u00e2teaux Hilton Castelnau-Le-Lez, France Hotel\", \"Le Domaine de Verchant Relais & Ch\\u00e2teaux Hilton Castelnau-Le-Lez, France Resort\", \"Le Domaine de Verchant Relais & Ch\\u00e2teaux Hilton Castelnau-Le-Lez, France\", \"Le Domaine De Verchant Relais Chateaux Relais & Ch\\u00e2teaux Hotel\", \"Le Domaine De Verchant Relais Chateaux Relais & Ch\\u00e2teaux Resort\", \"Le Domaine De Verchant Relais Chateaux Relais & Ch\\u00e2teaux\", \"Le Domaine De Verchant Relais Chateaux Relais & Ch\\u00e2teaux Castelnau-Le-Lez, France Hotel\", \"Le Domaine De Verchant Relais Chateaux Relais & Ch\\u00e2teaux Castelnau-Le-Lez, France Resort\", \"Le Domaine De Verchant Relais Chateaux Relais & Ch\\u00e2teaux Castelnau-Le-Lez, France\", \"Le Domaine De Verchant Relais Chateaux Hilton Hotel\", \"Le Domaine De Verchant Relais Chateaux Hilton Resort\", \"Le Domaine De Verchant Relais Chateaux Hilton\", \"Le Domaine De Verchant Relais Chateaux Hilton Castelnau-Le-Lez, France Hotel\", \"Le Domaine De Verchant Relais Chateaux Hilton Castelnau-Le-Lez, France Resort\", \"Le Domaine De Verchant Relais Chateaux Hilton Castelnau-Le-Lez, France\", \"Le Domaine de Verchant Relais & Ch\\u00e2teaux Hotel\", \"Le Domaine de Verchant Relais & Ch\\u00e2teaux Resort\", \"Le Domaine de Verchant Relais & Ch\\u00e2teaux\", \"Le Domaine de Verchant Relais & Ch\\u00e2teaux Castelnau-Le-Lez, France Hotel\", \"Le Domaine de Verchant Relais & Ch\\u00e2teaux Castelnau-Le-Lez, France Resort\", \"Le Domaine de Verchant Relais & Ch\\u00e2teaux Castelnau-Le-Lez, France\"], \"v\": 3}": {
     "lat": 43.6250115,
     "lon": 3.9216186,
@@ -164838,6 +164610,49 @@
         "point_of_interest"
       ],
       "website": "https://www.hyatt.com/unbound-collection/en-US/msyub-the-eliza-jane?src=corp_lclb_google_seo_msyub&utm_source=google&utm_medium=organic&utm_campaign=lmr"
+    }
+  },
+  "{\"brand\": \"THC\", \"hotel_name\": \"YNDO Hotel - Bordeaux Centre by SLH\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"YNDO Hotel - Bordeaux Centre by SLH\"], \"v\": 3}": null,
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"YNDO Hotel - Bordeaux Centre by SLH\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"YNDO Hotel - Bordeaux Centre by SLH Small Luxury Hotels of the World Hotel\", \"YNDO Hotel - Bordeaux Centre by SLH Small Luxury Hotels of the World Resort\", \"YNDO Hotel - Bordeaux Centre by SLH Small Luxury Hotels of the World\", \"YNDO Hotel - Bordeaux Centre by SLH Small Luxury Hotels of the World Bordeaux, France Hotel\", \"YNDO Hotel - Bordeaux Centre by SLH Small Luxury Hotels of the World Bordeaux, France Resort\", \"YNDO Hotel - Bordeaux Centre by SLH Small Luxury Hotels of the World Bordeaux, France\", \"YNDO Hotel - Bordeaux Centre by SLH Hilton Hotel\", \"YNDO Hotel - Bordeaux Centre by SLH Hilton Resort\", \"YNDO Hotel - Bordeaux Centre by SLH Hilton\", \"YNDO Hotel - Bordeaux Centre by SLH Hilton Bordeaux, France Hotel\", \"YNDO Hotel - Bordeaux Centre by SLH Hilton Bordeaux, France Resort\", \"YNDO Hotel - Bordeaux Centre by SLH Hilton Bordeaux, France\", \"Yndo Hotel Bordeaux Centre Slh Small Luxury Hotels of the World Hotel\", \"Yndo Hotel Bordeaux Centre Slh Small Luxury Hotels of the World Resort\", \"Yndo Hotel Bordeaux Centre Slh Small Luxury Hotels of the World\", \"Yndo Hotel Bordeaux Centre Slh Small Luxury Hotels of the World Bordeaux, France Hotel\", \"Yndo Hotel Bordeaux Centre Slh Small Luxury Hotels of the World Bordeaux, France Resort\", \"Yndo Hotel Bordeaux Centre Slh Small Luxury Hotels of the World Bordeaux, France\", \"Yndo Hotel Bordeaux Centre Slh Hilton Hotel\", \"Yndo Hotel Bordeaux Centre Slh Hilton Resort\", \"Yndo Hotel Bordeaux Centre Slh Hilton\", \"Yndo Hotel Bordeaux Centre Slh Hilton Bordeaux, France Hotel\", \"Yndo Hotel Bordeaux Centre Slh Hilton Bordeaux, France Resort\", \"Yndo Hotel Bordeaux Centre Slh Hilton Bordeaux, France\", \"YNDO Hotel - Bordeaux Centre by SLH Hotel\", \"YNDO Hotel - Bordeaux Centre by SLH Resort\", \"YNDO Hotel - Bordeaux Centre by SLH\", \"YNDO Hotel - Bordeaux Centre by SLH Bordeaux, France Hotel\", \"YNDO Hotel - Bordeaux Centre by SLH Bordeaux, France Resort\", \"YNDO Hotel - Bordeaux Centre by SLH Bordeaux, France\"], \"v\": 3}": {
+    "lat": 44.844218,
+    "lon": -0.5834085999999999,
+    "formatted_address": "108 Rue Abbé de l'Épée, 33000 Bordeaux, France",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJSc_1SucnVQ0RVXwBzmmWmhc",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "108 Rue Abbé de l'Épée, 33000 Bordeaux, France",
+      "geometry": {
+        "location": {
+          "lat": 44.844218,
+          "lng": -0.5834085999999999
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 44.8455638302915,
+            "lng": -0.582156269708498
+          },
+          "southwest": {
+            "lat": 44.8428658697085,
+            "lng": -0.5848542302915021
+          }
+        }
+      },
+      "name": "Yndo Hotel",
+      "place_id": "ChIJSc_1SucnVQ0RVXwBzmmWmhc",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "http://www.yndohotelbordeaux.fr/fr/"
     }
   }
 }
