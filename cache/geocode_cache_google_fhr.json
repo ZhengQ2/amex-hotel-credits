@@ -339,48 +339,6 @@
       "website": "http://sofitel.accor.com/hotels/8577?merchantid=seo-maps-NZ-8577&sourceid=aw-cen&utm_source=google+Maps&utm_medium=seo+maps&utm_campaign=seo+maps&utm_term=Sofitel-Launch"
     }
   },
-  "{\"brand\": \"\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Loren Hotel Austin Hotel\", \"Loren Hotel Austin Resort\", \"Loren Hotel Austin\", \"Loren Hotel Austin Austin, Texas US Hotel\", \"Loren Hotel Austin Austin, Texas US Resort\", \"Loren Hotel Austin Austin, Texas US\", \"The Loren Hotel Austin Hotel\", \"The Loren Hotel Austin Resort\", \"The Loren Hotel Austin\", \"The Loren Hotel Austin Austin, Texas US Hotel\", \"The Loren Hotel Austin Austin, Texas US Resort\", \"The Loren Hotel Austin Austin, Texas US\"], \"v\": 3}": {
-    "lat": 30.2637714,
-    "lon": -97.75657919999999,
-    "formatted_address": "1211 W Riverside Dr, Austin, TX 78704, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJQ4BhX-e1RIYR0Eg1T5vDE68",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "1211 W Riverside Dr, Austin, TX 78704, USA",
-      "geometry": {
-        "location": {
-          "lat": 30.2637714,
-          "lng": -97.75657919999999
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 30.26512148029149,
-            "lng": -97.75518746970849
-          },
-          "southwest": {
-            "lat": 30.26242351970849,
-            "lng": -97.7578854302915
-          }
-        }
-      },
-      "name": "The Loren Hotel Austin",
-      "place_id": "ChIJQ4BhX-e1RIYR0Eg1T5vDE68",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.thelorenhotels.com/austin"
-    }
-  },
   "{\"brand\": \"\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"La Mirande Hotel\", \"La Mirande Resort\", \"La Mirande\", \"La Mirande Avignon, France Hotel\", \"La Mirande Avignon, France Resort\", \"La Mirande Avignon, France\"], \"v\": 3}": {
     "lat": 43.950058,
     "lon": 4.8077516,
@@ -42182,48 +42140,6 @@
       "website": "https://www.rosewoodhotels.com/en/baha-mar?utm_source=google&utm_medium=seo&utm_campaign=google_my_business&utm_content=BHM"
     }
   },
-  "{\"brand\": \"Rosewood Hotels & Resorts\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Carlyle A Rosewood Hotel Rosewood Hotels & Resorts Hotel\", \"Carlyle A Rosewood Hotel Rosewood Hotels & Resorts Resort\", \"Carlyle A Rosewood Hotel Rosewood Hotels & Resorts\", \"Carlyle A Rosewood Hotel Rosewood Hotels & Resorts New York, New York US Hotel\", \"Carlyle A Rosewood Hotel Rosewood Hotels & Resorts New York, New York US Resort\", \"Carlyle A Rosewood Hotel Rosewood Hotels & Resorts New York, New York US\", \"Carlyle A Rosewood Hotel Hilton Hotel\", \"Carlyle A Rosewood Hotel Hilton Resort\", \"Carlyle A Rosewood Hotel Hilton\", \"Carlyle A Rosewood Hotel Hilton New York, New York US Hotel\", \"Carlyle A Rosewood Hotel Hilton New York, New York US Resort\", \"Carlyle A Rosewood Hotel Hilton New York, New York US\", \"The Carlyle, A Rosewood Hotel Rosewood Hotels & Resorts Hotel\", \"The Carlyle, A Rosewood Hotel Rosewood Hotels & Resorts Resort\", \"The Carlyle, A Rosewood Hotel Rosewood Hotels & Resorts\", \"The Carlyle, A Rosewood Hotel Rosewood Hotels & Resorts New York, New York US Hotel\", \"The Carlyle, A Rosewood Hotel Rosewood Hotels & Resorts New York, New York US Resort\", \"The Carlyle, A Rosewood Hotel Rosewood Hotels & Resorts New York, New York US\", \"The Carlyle, A Rosewood Hotel Hilton Hotel\", \"The Carlyle, A Rosewood Hotel Hilton Resort\", \"The Carlyle, A Rosewood Hotel Hilton\", \"The Carlyle, A Rosewood Hotel Hilton New York, New York US Hotel\", \"The Carlyle, A Rosewood Hotel Hilton New York, New York US Resort\", \"The Carlyle, A Rosewood Hotel Hilton New York, New York US\", \"The Carlyle, A Rosewood Hotel Hotel\", \"The Carlyle, A Rosewood Hotel Resort\", \"The Carlyle, A Rosewood Hotel\", \"The Carlyle, A Rosewood Hotel New York, New York US Hotel\", \"The Carlyle, A Rosewood Hotel New York, New York US Resort\", \"The Carlyle, A Rosewood Hotel New York, New York US\"], \"v\": 3}": {
-    "lat": 40.774416,
-    "lon": -73.96315589999999,
-    "formatted_address": "35 E 76th St, New York, NY 10021, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJEQ6D9pRYwokR5TXzH7ACo7I",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "35 E 76th St, New York, NY 10021, USA",
-      "geometry": {
-        "location": {
-          "lat": 40.774416,
-          "lng": -73.96315589999999
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 40.77575303029149,
-            "lng": -73.9619090697085
-          },
-          "southwest": {
-            "lat": 40.77305506970849,
-            "lng": -73.9646070302915
-          }
-        }
-      },
-      "name": "The Carlyle, A Rosewood Hotel",
-      "place_id": "ChIJEQ6D9pRYwokR5TXzH7ACo7I",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.rosewoodhotels.com/en/the-carlyle-new-york"
-    }
-  },
   "{\"brand\": \"Rosewood Hotels & Resorts\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Hotel De Crillon A Rosewood Hotel Rosewood Hotels & Resorts Hotel\", \"Hotel De Crillon A Rosewood Hotel Rosewood Hotels & Resorts Resort\", \"Hotel De Crillon A Rosewood Hotel Rosewood Hotels & Resorts\", \"Hotel De Crillon A Rosewood Hotel Rosewood Hotels & Resorts Paris, France Hotel\", \"Hotel De Crillon A Rosewood Hotel Rosewood Hotels & Resorts Paris, France Resort\", \"Hotel De Crillon A Rosewood Hotel Rosewood Hotels & Resorts Paris, France\", \"Hotel De Crillon A Rosewood Hotel Hilton Hotel\", \"Hotel De Crillon A Rosewood Hotel Hilton Resort\", \"Hotel De Crillon A Rosewood Hotel Hilton\", \"Hotel De Crillon A Rosewood Hotel Hilton Paris, France Hotel\", \"Hotel De Crillon A Rosewood Hotel Hilton Paris, France Resort\", \"Hotel De Crillon A Rosewood Hotel Hilton Paris, France\", \"Hotel de Crillon, A Rosewood Hotel Rosewood Hotels & Resorts Hotel\", \"Hotel de Crillon, A Rosewood Hotel Rosewood Hotels & Resorts Resort\", \"Hotel de Crillon, A Rosewood Hotel Rosewood Hotels & Resorts\", \"Hotel de Crillon, A Rosewood Hotel Rosewood Hotels & Resorts Paris, France Hotel\", \"Hotel de Crillon, A Rosewood Hotel Rosewood Hotels & Resorts Paris, France Resort\", \"Hotel de Crillon, A Rosewood Hotel Rosewood Hotels & Resorts Paris, France\", \"Hotel de Crillon, A Rosewood Hotel Hilton Hotel\", \"Hotel de Crillon, A Rosewood Hotel Hilton Resort\", \"Hotel de Crillon, A Rosewood Hotel Hilton\", \"Hotel de Crillon, A Rosewood Hotel Hilton Paris, France Hotel\", \"Hotel de Crillon, A Rosewood Hotel Hilton Paris, France Resort\", \"Hotel de Crillon, A Rosewood Hotel Hilton Paris, France\", \"Hotel de Crillon, A Rosewood Hotel Hotel\", \"Hotel de Crillon, A Rosewood Hotel Resort\", \"Hotel de Crillon, A Rosewood Hotel\", \"Hotel de Crillon, A Rosewood Hotel Paris, France Hotel\", \"Hotel de Crillon, A Rosewood Hotel Paris, France Resort\", \"Hotel de Crillon, A Rosewood Hotel Paris, France\"], \"v\": 3}": {
     "lat": 48.8672703,
     "lon": 2.3210916,
@@ -67818,48 +67734,6 @@
       "website": "http://www.thebrando.com/"
     }
   },
-  "{\"brand\": \"\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Loren Hotel Austin Hotel\", \"The Loren Hotel Austin Resort\", \"The Loren Hotel Austin\", \"The Loren Hotel Austin Austin, Texas US Hotel\", \"The Loren Hotel Austin Austin, Texas US Resort\", \"The Loren Hotel Austin Austin, Texas US\", \"Loren Hotel Austin Hotel\", \"Loren Hotel Austin Resort\", \"Loren Hotel Austin\", \"Loren Hotel Austin Austin, Texas US Hotel\", \"Loren Hotel Austin Austin, Texas US Resort\", \"Loren Hotel Austin Austin, Texas US\"], \"v\": 3}": {
-    "lat": 30.2637714,
-    "lon": -97.75657919999999,
-    "formatted_address": "1211 W Riverside Dr, Austin, TX 78704, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJQ4BhX-e1RIYR0Eg1T5vDE68",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "1211 W Riverside Dr, Austin, TX 78704, USA",
-      "geometry": {
-        "location": {
-          "lat": 30.2637714,
-          "lng": -97.75657919999999
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 30.26512148029149,
-            "lng": -97.75518746970849
-          },
-          "southwest": {
-            "lat": 30.26242351970849,
-            "lng": -97.7578854302915
-          }
-        }
-      },
-      "name": "The Loren Hotel Austin",
-      "place_id": "ChIJQ4BhX-e1RIYR0Eg1T5vDE68",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.thelorenhotels.com/austin"
-    }
-  },
   "{\"brand\": \"\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Hotel de Rome Hotel\", \"Hotel de Rome Resort\", \"Hotel de Rome\", \"Hotel de Rome Berlin, Germany Hotel\", \"Hotel de Rome Berlin, Germany Resort\", \"Hotel de Rome Berlin, Germany\", \"Hotel De Rome Hotel\", \"Hotel De Rome Resort\", \"Hotel De Rome\", \"Hotel De Rome Berlin, Germany Hotel\", \"Hotel De Rome Berlin, Germany Resort\", \"Hotel De Rome Berlin, Germany\"], \"v\": 3}": {
     "lat": 52.5157859,
     "lon": 13.3940599,
@@ -88859,48 +88733,6 @@
       "website": "https://www.rosewoodhotels.com/en/castiglion-del-bosco"
     }
   },
-  "{\"brand\": \"Rosewood Hotels & Resorts\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Carlyle, A Rosewood Hotel Rosewood Hotels & Resorts Hotel\", \"The Carlyle, A Rosewood Hotel Rosewood Hotels & Resorts Resort\", \"The Carlyle, A Rosewood Hotel Rosewood Hotels & Resorts\", \"The Carlyle, A Rosewood Hotel Rosewood Hotels & Resorts New York, New York US Hotel\", \"The Carlyle, A Rosewood Hotel Rosewood Hotels & Resorts New York, New York US Resort\", \"The Carlyle, A Rosewood Hotel Rosewood Hotels & Resorts New York, New York US\", \"The Carlyle, A Rosewood Hotel Hilton Hotel\", \"The Carlyle, A Rosewood Hotel Hilton Resort\", \"The Carlyle, A Rosewood Hotel Hilton\", \"The Carlyle, A Rosewood Hotel Hilton New York, New York US Hotel\", \"The Carlyle, A Rosewood Hotel Hilton New York, New York US Resort\", \"The Carlyle, A Rosewood Hotel Hilton New York, New York US\", \"Carlyle A Rosewood Hotel Rosewood Hotels & Resorts Hotel\", \"Carlyle A Rosewood Hotel Rosewood Hotels & Resorts Resort\", \"Carlyle A Rosewood Hotel Rosewood Hotels & Resorts\", \"Carlyle A Rosewood Hotel Rosewood Hotels & Resorts New York, New York US Hotel\", \"Carlyle A Rosewood Hotel Rosewood Hotels & Resorts New York, New York US Resort\", \"Carlyle A Rosewood Hotel Rosewood Hotels & Resorts New York, New York US\", \"Carlyle A Rosewood Hotel Hilton Hotel\", \"Carlyle A Rosewood Hotel Hilton Resort\", \"Carlyle A Rosewood Hotel Hilton\", \"Carlyle A Rosewood Hotel Hilton New York, New York US Hotel\", \"Carlyle A Rosewood Hotel Hilton New York, New York US Resort\", \"Carlyle A Rosewood Hotel Hilton New York, New York US\", \"The Carlyle, A Rosewood Hotel Hotel\", \"The Carlyle, A Rosewood Hotel Resort\", \"The Carlyle, A Rosewood Hotel\", \"The Carlyle, A Rosewood Hotel New York, New York US Hotel\", \"The Carlyle, A Rosewood Hotel New York, New York US Resort\", \"The Carlyle, A Rosewood Hotel New York, New York US\"], \"v\": 3}": {
-    "lat": 40.774416,
-    "lon": -73.96315589999999,
-    "formatted_address": "35 E 76th St, New York, NY 10021, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJEQ6D9pRYwokR5TXzH7ACo7I",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "35 E 76th St, New York, NY 10021, USA",
-      "geometry": {
-        "location": {
-          "lat": 40.774416,
-          "lng": -73.96315589999999
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 40.77575303029149,
-            "lng": -73.9619090697085
-          },
-          "southwest": {
-            "lat": 40.77305506970849,
-            "lng": -73.9646070302915
-          }
-        }
-      },
-      "name": "The Carlyle, A Rosewood Hotel",
-      "place_id": "ChIJEQ6D9pRYwokR5TXzH7ACo7I",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.rosewoodhotels.com/en/the-carlyle-new-york"
-    }
-  },
   "{\"brand\": \"Rosewood Hotels & Resorts\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Hotel de Crillon, A Rosewood Hotel Rosewood Hotels & Resorts Hotel\", \"Hotel de Crillon, A Rosewood Hotel Rosewood Hotels & Resorts Resort\", \"Hotel de Crillon, A Rosewood Hotel Rosewood Hotels & Resorts\", \"Hotel de Crillon, A Rosewood Hotel Rosewood Hotels & Resorts Paris, France Hotel\", \"Hotel de Crillon, A Rosewood Hotel Rosewood Hotels & Resorts Paris, France Resort\", \"Hotel de Crillon, A Rosewood Hotel Rosewood Hotels & Resorts Paris, France\", \"Hotel de Crillon, A Rosewood Hotel Hilton Hotel\", \"Hotel de Crillon, A Rosewood Hotel Hilton Resort\", \"Hotel de Crillon, A Rosewood Hotel Hilton\", \"Hotel de Crillon, A Rosewood Hotel Hilton Paris, France Hotel\", \"Hotel de Crillon, A Rosewood Hotel Hilton Paris, France Resort\", \"Hotel de Crillon, A Rosewood Hotel Hilton Paris, France\", \"Hotel De Crillon A Rosewood Hotel Rosewood Hotels & Resorts Hotel\", \"Hotel De Crillon A Rosewood Hotel Rosewood Hotels & Resorts Resort\", \"Hotel De Crillon A Rosewood Hotel Rosewood Hotels & Resorts\", \"Hotel De Crillon A Rosewood Hotel Rosewood Hotels & Resorts Paris, France Hotel\", \"Hotel De Crillon A Rosewood Hotel Rosewood Hotels & Resorts Paris, France Resort\", \"Hotel De Crillon A Rosewood Hotel Rosewood Hotels & Resorts Paris, France\", \"Hotel De Crillon A Rosewood Hotel Hilton Hotel\", \"Hotel De Crillon A Rosewood Hotel Hilton Resort\", \"Hotel De Crillon A Rosewood Hotel Hilton\", \"Hotel De Crillon A Rosewood Hotel Hilton Paris, France Hotel\", \"Hotel De Crillon A Rosewood Hotel Hilton Paris, France Resort\", \"Hotel De Crillon A Rosewood Hotel Hilton Paris, France\", \"Hotel de Crillon, A Rosewood Hotel Hotel\", \"Hotel de Crillon, A Rosewood Hotel Resort\", \"Hotel de Crillon, A Rosewood Hotel\", \"Hotel de Crillon, A Rosewood Hotel Paris, France Hotel\", \"Hotel de Crillon, A Rosewood Hotel Paris, France Resort\", \"Hotel de Crillon, A Rosewood Hotel Paris, France\"], \"v\": 3}": {
     "lat": 48.8672703,
     "lon": 2.3210916,
@@ -108428,48 +108260,6 @@
         "point_of_interest"
       ],
       "website": "http://sofitel.accor.com/hotels/8577?merchantid=seo-maps-NZ-8577&sourceid=aw-cen&utm_source=google+Maps&utm_medium=seo+maps&utm_campaign=seo+maps&utm_term=Sofitel-Launch"
-    }
-  },
-  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"The Loren Hotel Austin\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Loren Hotel Austin Hotel\", \"The Loren Hotel Austin Resort\", \"The Loren Hotel Austin\", \"The Loren Hotel Austin Austin, Texas US Hotel\", \"The Loren Hotel Austin Austin, Texas US Resort\", \"The Loren Hotel Austin Austin, Texas US\", \"Loren Hotel Austin Hotel\", \"Loren Hotel Austin Resort\", \"Loren Hotel Austin\", \"Loren Hotel Austin Austin, Texas US Hotel\", \"Loren Hotel Austin Austin, Texas US Resort\", \"Loren Hotel Austin Austin, Texas US\"], \"v\": 3}": {
-    "lat": 30.2637714,
-    "lon": -97.75657919999999,
-    "formatted_address": "1211 W Riverside Dr, Austin, TX 78704, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJQ4BhX-e1RIYR0Eg1T5vDE68",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "1211 W Riverside Dr, Austin, TX 78704, USA",
-      "geometry": {
-        "location": {
-          "lat": 30.2637714,
-          "lng": -97.75657919999999
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 30.26512148029149,
-            "lng": -97.75518746970849
-          },
-          "southwest": {
-            "lat": 30.26242351970849,
-            "lng": -97.7578854302915
-          }
-        }
-      },
-      "name": "The Loren Hotel Austin",
-      "place_id": "ChIJQ4BhX-e1RIYR0Eg1T5vDE68",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.thelorenhotels.com/austin"
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"La Mirande\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"La Mirande Hotel\", \"La Mirande Resort\", \"La Mirande\", \"La Mirande Avignon, France Hotel\", \"La Mirande Avignon, France Resort\", \"La Mirande Avignon, France\"], \"v\": 3}": {
@@ -152998,48 +152788,6 @@
       "website": "https://www.rosewoodhotels.com/en/baha-mar?utm_source=google&utm_medium=seo&utm_campaign=google_my_business&utm_content=BHM"
     }
   },
-  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"The Carlyle, A Rosewood Hotel\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Carlyle, A Rosewood Hotel Rosewood Hotels & Resorts Hotel\", \"The Carlyle, A Rosewood Hotel Rosewood Hotels & Resorts Resort\", \"The Carlyle, A Rosewood Hotel Rosewood Hotels & Resorts\", \"The Carlyle, A Rosewood Hotel Rosewood Hotels & Resorts New York, New York US Hotel\", \"The Carlyle, A Rosewood Hotel Rosewood Hotels & Resorts New York, New York US Resort\", \"The Carlyle, A Rosewood Hotel Rosewood Hotels & Resorts New York, New York US\", \"The Carlyle, A Rosewood Hotel Hilton Hotel\", \"The Carlyle, A Rosewood Hotel Hilton Resort\", \"The Carlyle, A Rosewood Hotel Hilton\", \"The Carlyle, A Rosewood Hotel Hilton New York, New York US Hotel\", \"The Carlyle, A Rosewood Hotel Hilton New York, New York US Resort\", \"The Carlyle, A Rosewood Hotel Hilton New York, New York US\", \"Carlyle A Rosewood Hotel Rosewood Hotels & Resorts Hotel\", \"Carlyle A Rosewood Hotel Rosewood Hotels & Resorts Resort\", \"Carlyle A Rosewood Hotel Rosewood Hotels & Resorts\", \"Carlyle A Rosewood Hotel Rosewood Hotels & Resorts New York, New York US Hotel\", \"Carlyle A Rosewood Hotel Rosewood Hotels & Resorts New York, New York US Resort\", \"Carlyle A Rosewood Hotel Rosewood Hotels & Resorts New York, New York US\", \"Carlyle A Rosewood Hotel Hilton Hotel\", \"Carlyle A Rosewood Hotel Hilton Resort\", \"Carlyle A Rosewood Hotel Hilton\", \"Carlyle A Rosewood Hotel Hilton New York, New York US Hotel\", \"Carlyle A Rosewood Hotel Hilton New York, New York US Resort\", \"Carlyle A Rosewood Hotel Hilton New York, New York US\", \"The Carlyle, A Rosewood Hotel Hotel\", \"The Carlyle, A Rosewood Hotel Resort\", \"The Carlyle, A Rosewood Hotel\", \"The Carlyle, A Rosewood Hotel New York, New York US Hotel\", \"The Carlyle, A Rosewood Hotel New York, New York US Resort\", \"The Carlyle, A Rosewood Hotel New York, New York US\"], \"v\": 3}": {
-    "lat": 40.774416,
-    "lon": -73.96315589999999,
-    "formatted_address": "35 E 76th St, New York, NY 10021, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJEQ6D9pRYwokR5TXzH7ACo7I",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "35 E 76th St, New York, NY 10021, USA",
-      "geometry": {
-        "location": {
-          "lat": 40.774416,
-          "lng": -73.96315589999999
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 40.77575303029149,
-            "lng": -73.9619090697085
-          },
-          "southwest": {
-            "lat": 40.77305506970849,
-            "lng": -73.9646070302915
-          }
-        }
-      },
-      "name": "The Carlyle, A Rosewood Hotel",
-      "place_id": "ChIJEQ6D9pRYwokR5TXzH7ACo7I",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.rosewoodhotels.com/en/the-carlyle-new-york"
-    }
-  },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Hotel de Crillon, A Rosewood Hotel\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Hotel de Crillon, A Rosewood Hotel Rosewood Hotels & Resorts Hotel\", \"Hotel de Crillon, A Rosewood Hotel Rosewood Hotels & Resorts Resort\", \"Hotel de Crillon, A Rosewood Hotel Rosewood Hotels & Resorts\", \"Hotel de Crillon, A Rosewood Hotel Rosewood Hotels & Resorts Paris, France Hotel\", \"Hotel de Crillon, A Rosewood Hotel Rosewood Hotels & Resorts Paris, France Resort\", \"Hotel de Crillon, A Rosewood Hotel Rosewood Hotels & Resorts Paris, France\", \"Hotel de Crillon, A Rosewood Hotel Hilton Hotel\", \"Hotel de Crillon, A Rosewood Hotel Hilton Resort\", \"Hotel de Crillon, A Rosewood Hotel Hilton\", \"Hotel de Crillon, A Rosewood Hotel Hilton Paris, France Hotel\", \"Hotel de Crillon, A Rosewood Hotel Hilton Paris, France Resort\", \"Hotel de Crillon, A Rosewood Hotel Hilton Paris, France\", \"Hotel De Crillon A Rosewood Hotel Rosewood Hotels & Resorts Hotel\", \"Hotel De Crillon A Rosewood Hotel Rosewood Hotels & Resorts Resort\", \"Hotel De Crillon A Rosewood Hotel Rosewood Hotels & Resorts\", \"Hotel De Crillon A Rosewood Hotel Rosewood Hotels & Resorts Paris, France Hotel\", \"Hotel De Crillon A Rosewood Hotel Rosewood Hotels & Resorts Paris, France Resort\", \"Hotel De Crillon A Rosewood Hotel Rosewood Hotels & Resorts Paris, France\", \"Hotel De Crillon A Rosewood Hotel Hilton Hotel\", \"Hotel De Crillon A Rosewood Hotel Hilton Resort\", \"Hotel De Crillon A Rosewood Hotel Hilton\", \"Hotel De Crillon A Rosewood Hotel Hilton Paris, France Hotel\", \"Hotel De Crillon A Rosewood Hotel Hilton Paris, France Resort\", \"Hotel De Crillon A Rosewood Hotel Hilton Paris, France\", \"Hotel de Crillon, A Rosewood Hotel Hotel\", \"Hotel de Crillon, A Rosewood Hotel Resort\", \"Hotel de Crillon, A Rosewood Hotel\", \"Hotel de Crillon, A Rosewood Hotel Paris, France Hotel\", \"Hotel de Crillon, A Rosewood Hotel Paris, France Resort\", \"Hotel de Crillon, A Rosewood Hotel Paris, France\"], \"v\": 3}": {
     "lat": 48.8672703,
     "lon": 2.3210916,
@@ -187862,48 +187610,6 @@
       "website": "https://thedolli.com/"
     }
   },
-  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"The Loren Hotel Austin, WorldHotels Luxury\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Loren Hotel Austin, WorldHotels Luxury Hotel\", \"The Loren Hotel Austin, WorldHotels Luxury Resort\", \"The Loren Hotel Austin, WorldHotels Luxury\", \"The Loren Hotel Austin, WorldHotels Luxury Austin, Texas US Hotel\", \"The Loren Hotel Austin, WorldHotels Luxury Austin, Texas US Resort\", \"The Loren Hotel Austin, WorldHotels Luxury Austin, Texas US\", \"Loren Hotel Austin Worldhotels Luxury Hotel\", \"Loren Hotel Austin Worldhotels Luxury Resort\", \"Loren Hotel Austin Worldhotels Luxury\", \"Loren Hotel Austin Worldhotels Luxury Austin, Texas US Hotel\", \"Loren Hotel Austin Worldhotels Luxury Austin, Texas US Resort\", \"Loren Hotel Austin Worldhotels Luxury Austin, Texas US\"], \"v\": 3}": {
-    "lat": 30.2637714,
-    "lon": -97.75657919999999,
-    "formatted_address": "1211 W Riverside Dr, Austin, TX 78704, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJQ4BhX-e1RIYR0Eg1T5vDE68",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "1211 W Riverside Dr, Austin, TX 78704, USA",
-      "geometry": {
-        "location": {
-          "lat": 30.2637714,
-          "lng": -97.75657919999999
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 30.26512148029149,
-            "lng": -97.75518746970849
-          },
-          "southwest": {
-            "lat": 30.26242351970849,
-            "lng": -97.7578854302915
-          }
-        }
-      },
-      "name": "The Loren Hotel Austin",
-      "place_id": "ChIJQ4BhX-e1RIYR0Eg1T5vDE68",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.thelorenhotels.com/austin"
-    }
-  },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Hotel De Rome Berlin\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Hotel De Rome Berlin Hotel\", \"Hotel De Rome Berlin Resort\", \"Hotel De Rome Berlin\", \"Hotel De Rome Berlin Berlin, Germany Hotel\", \"Hotel De Rome Berlin Berlin, Germany Resort\", \"Hotel De Rome Berlin Berlin, Germany\"], \"v\": 3}": {
     "lat": 52.5157859,
     "lon": 13.3940599,
@@ -215360,6 +215066,137 @@
         "point_of_interest"
       ],
       "website": "https://www.experimentalgroup.com/porto/experimental-porto"
+    }
+  },
+  "{\"brand\": \"FHR\", \"hotel_name\": \"The Loren Lady Bird Lake, Austin\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Loren Lady Bird Lake, Austin\"], \"v\": 3}": null,
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"The Loren Lady Bird Lake, Austin\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Loren Lady Bird Lake, Austin Hotel\", \"The Loren Lady Bird Lake, Austin Resort\", \"The Loren Lady Bird Lake, Austin\", \"The Loren Lady Bird Lake, Austin Austin, Texas US Hotel\", \"The Loren Lady Bird Lake, Austin Austin, Texas US Resort\", \"The Loren Lady Bird Lake, Austin Austin, Texas US\", \"Loren Lady Bird Lake Austin Hotel\", \"Loren Lady Bird Lake Austin Resort\", \"Loren Lady Bird Lake Austin\", \"Loren Lady Bird Lake Austin Austin, Texas US Hotel\", \"Loren Lady Bird Lake Austin Austin, Texas US Resort\", \"Loren Lady Bird Lake Austin Austin, Texas US\"], \"v\": 3}": {
+    "lat": 30.2637714,
+    "lon": -97.75657919999999,
+    "formatted_address": "1211 W Riverside Dr, Austin, TX 78704, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJQ4BhX-e1RIYR0Eg1T5vDE68",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "1211 W Riverside Dr, Austin, TX 78704, USA",
+      "geometry": {
+        "location": {
+          "lat": 30.2637714,
+          "lng": -97.75657919999999
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 30.26512148029149,
+            "lng": -97.75518746970849
+          },
+          "southwest": {
+            "lat": 30.26242351970849,
+            "lng": -97.7578854302915
+          }
+        }
+      },
+      "name": "The Loren Hotel Austin",
+      "place_id": "ChIJQ4BhX-e1RIYR0Eg1T5vDE68",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.thelorenhotels.com/austin"
+    }
+  },
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Four Seasons Resort Lana'i at Ko'ele\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Four Seasons Resort Lana'i at Ko'ele Four Seasons Hotels and Resorts Hotel\", \"Four Seasons Resort Lana'i at Ko'ele Four Seasons Hotels and Resorts Resort\", \"Four Seasons Resort Lana'i at Ko'ele Four Seasons Hotels and Resorts\", \"Four Seasons Resort Lana'i at Ko'ele Four Seasons Hotels and Resorts Lanai City, Hawaii US Hotel\", \"Four Seasons Resort Lana'i at Ko'ele Four Seasons Hotels and Resorts Lanai City, Hawaii US Resort\", \"Four Seasons Resort Lana'i at Ko'ele Four Seasons Hotels and Resorts Lanai City, Hawaii US\", \"Four Seasons Resort Lana'i at Ko'ele Hilton Hotel\", \"Four Seasons Resort Lana'i at Ko'ele Hilton Resort\", \"Four Seasons Resort Lana'i at Ko'ele Hilton\", \"Four Seasons Resort Lana'i at Ko'ele Hilton Lanai City, Hawaii US Hotel\", \"Four Seasons Resort Lana'i at Ko'ele Hilton Lanai City, Hawaii US Resort\", \"Four Seasons Resort Lana'i at Ko'ele Hilton Lanai City, Hawaii US\", \"Four Seasons Resort Lanai Koele Four Seasons Hotels and Resorts Hotel\", \"Four Seasons Resort Lanai Koele Four Seasons Hotels and Resorts Resort\", \"Four Seasons Resort Lanai Koele Four Seasons Hotels and Resorts\", \"Four Seasons Resort Lanai Koele Four Seasons Hotels and Resorts Lanai City, Hawaii US Hotel\", \"Four Seasons Resort Lanai Koele Four Seasons Hotels and Resorts Lanai City, Hawaii US Resort\", \"Four Seasons Resort Lanai Koele Four Seasons Hotels and Resorts Lanai City, Hawaii US\", \"Four Seasons Resort Lanai Koele Hilton Hotel\", \"Four Seasons Resort Lanai Koele Hilton Resort\", \"Four Seasons Resort Lanai Koele Hilton\", \"Four Seasons Resort Lanai Koele Hilton Lanai City, Hawaii US Hotel\", \"Four Seasons Resort Lanai Koele Hilton Lanai City, Hawaii US Resort\", \"Four Seasons Resort Lanai Koele Hilton Lanai City, Hawaii US\", \"Four Seasons Resort Lana'i at Ko'ele Hotel\", \"Four Seasons Resort Lana'i at Ko'ele Resort\", \"Four Seasons Resort Lana'i at Ko'ele\", \"Four Seasons Resort Lana'i at Ko'ele Lanai City, Hawaii US Hotel\", \"Four Seasons Resort Lana'i at Ko'ele Lanai City, Hawaii US Resort\", \"Four Seasons Resort Lana'i at Ko'ele Lanai City, Hawaii US\"], \"v\": 3}": {
+    "lat": 20.8363613,
+    "lon": -156.9170211,
+    "formatted_address": "1 Keomoku Highway, Lanai City, HI 96763, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJZdH56Sc3VXkRReQ_-URAGCU",
+    "types": [
+      "establishment",
+      "health",
+      "lodging",
+      "point_of_interest",
+      "spa"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "1 Keomoku Highway, Lanai City, HI 96763, USA",
+      "geometry": {
+        "location": {
+          "lat": 20.8363613,
+          "lng": -156.9170211
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 20.8374600302915,
+            "lng": -156.9162114697085
+          },
+          "southwest": {
+            "lat": 20.8347620697085,
+            "lng": -156.9189094302915
+          }
+        }
+      },
+      "name": "Four Seasons Resort Lanai at Koele",
+      "place_id": "ChIJZdH56Sc3VXkRReQ_-URAGCU",
+      "types": [
+        "establishment",
+        "health",
+        "lodging",
+        "point_of_interest",
+        "spa"
+      ],
+      "website": "https://www.fourseasons.com/lanaikoele/?utm_source=google&utm_medium=organicsearch&utm_campaign=tor-koe-hre-mid-seo-na&utm_content=na-na&utm_term=na"
+    }
+  },
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"The Carlyle New York\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Carlyle New York Rosewood Hotels & Resorts Hotel\", \"The Carlyle New York Rosewood Hotels & Resorts Resort\", \"The Carlyle New York Rosewood Hotels & Resorts\", \"The Carlyle New York Rosewood Hotels & Resorts New York, New York US Hotel\", \"The Carlyle New York Rosewood Hotels & Resorts New York, New York US Resort\", \"The Carlyle New York Rosewood Hotels & Resorts New York, New York US\", \"The Carlyle New York Hilton Hotel\", \"The Carlyle New York Hilton Resort\", \"The Carlyle New York Hilton\", \"The Carlyle New York Hilton New York, New York US Hotel\", \"The Carlyle New York Hilton New York, New York US Resort\", \"The Carlyle New York Hilton New York, New York US\", \"Carlyle New York Rosewood Hotels & Resorts Hotel\", \"Carlyle New York Rosewood Hotels & Resorts Resort\", \"Carlyle New York Rosewood Hotels & Resorts\", \"Carlyle New York Rosewood Hotels & Resorts New York, New York US Hotel\", \"Carlyle New York Rosewood Hotels & Resorts New York, New York US Resort\", \"Carlyle New York Rosewood Hotels & Resorts New York, New York US\", \"Carlyle New York Hilton Hotel\", \"Carlyle New York Hilton Resort\", \"Carlyle New York Hilton\", \"Carlyle New York Hilton New York, New York US Hotel\", \"Carlyle New York Hilton New York, New York US Resort\", \"Carlyle New York Hilton New York, New York US\", \"The Carlyle New York Hotel\", \"The Carlyle New York Resort\", \"The Carlyle New York\", \"The Carlyle New York New York, New York US Hotel\", \"The Carlyle New York New York, New York US Resort\", \"The Carlyle New York New York, New York US\"], \"v\": 3}": {
+    "lat": 40.7744489,
+    "lon": -73.9630744,
+    "formatted_address": "35 E 76th St, New York, NY 10021, USA",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJEQ6D9pRYwokR5TXzH7ACo7I",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "35 E 76th St, New York, NY 10021, USA",
+      "geometry": {
+        "location": {
+          "lat": 40.7744489,
+          "lng": -73.9630744
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 40.77575303029149,
+            "lng": -73.9618865697085
+          },
+          "southwest": {
+            "lat": 40.77305506970849,
+            "lng": -73.9645845302915
+          }
+        }
+      },
+      "name": "The Carlyle, A Rosewood Hotel",
+      "place_id": "ChIJEQ6D9pRYwokR5TXzH7ACo7I",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.rosewoodhotels.com/en/the-carlyle-new-york"
     }
   }
 }

@@ -44112,48 +44112,6 @@
       "website": "https://www.viceroyhotelsandresorts.com/santa-monica?utm_source=google-gbp&utm_medium=organic&utm_campaign=gbp"
     }
   },
-  "{\"brand\": \"Viceroy Hotels & Resorts\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Hotel Zena Viceroy Hotels & Resorts Hotel\", \"Hotel Zena Viceroy Hotels & Resorts Resort\", \"Hotel Zena Viceroy Hotels & Resorts\", \"Hotel Zena Viceroy Hotels & Resorts Washington, District of Columbia US Hotel\", \"Hotel Zena Viceroy Hotels & Resorts Washington, District of Columbia US Resort\", \"Hotel Zena Viceroy Hotels & Resorts Washington, District of Columbia US\", \"Hotel Zena Hilton Hotel\", \"Hotel Zena Hilton Resort\", \"Hotel Zena Hilton\", \"Hotel Zena Hilton Washington, District of Columbia US Hotel\", \"Hotel Zena Hilton Washington, District of Columbia US Resort\", \"Hotel Zena Hilton Washington, District of Columbia US\", \"Hotel Zena Hotel\", \"Hotel Zena Resort\", \"Hotel Zena\", \"Hotel Zena Washington, District of Columbia US Hotel\", \"Hotel Zena Washington, District of Columbia US Resort\", \"Hotel Zena Washington, District of Columbia US\"], \"v\": 3}": {
-    "lat": 38.9050701,
-    "lon": -77.0315871,
-    "formatted_address": "1155 14th St NW, Washington, DC 20005, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJZw4ZOpW3t4kRsr6vCXF_SnM",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "1155 14th St NW, Washington, DC 20005, USA",
-      "geometry": {
-        "location": {
-          "lat": 38.9050701,
-          "lng": -77.0315871
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 38.90653158029151,
-            "lng": -77.0303488197085
-          },
-          "southwest": {
-            "lat": 38.90383361970851,
-            "lng": -77.0330467802915
-          }
-        }
-      },
-      "name": "Hotel Zena Washington DC",
-      "place_id": "ChIJZw4ZOpW3t4kRsr6vCXF_SnM",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.viceroyhotelsandresorts.com/zena?utm_source=google-gbp&utm_medium=organic&utm_campaign=gbp"
-    }
-  },
   "{\"brand\": \"Viceroy Hotels & Resorts\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Viceroy Washington Dc Viceroy Hotels & Resorts Hotel\", \"Viceroy Washington Dc Viceroy Hotels & Resorts Resort\", \"Viceroy Washington Dc Viceroy Hotels & Resorts\", \"Viceroy Washington Dc Viceroy Hotels & Resorts Washington, District of Columbia US Hotel\", \"Viceroy Washington Dc Viceroy Hotels & Resorts Washington, District of Columbia US Resort\", \"Viceroy Washington Dc Viceroy Hotels & Resorts Washington, District of Columbia US\", \"Viceroy Washington Dc Hilton Hotel\", \"Viceroy Washington Dc Hilton Resort\", \"Viceroy Washington Dc Hilton\", \"Viceroy Washington Dc Hilton Washington, District of Columbia US Hotel\", \"Viceroy Washington Dc Hilton Washington, District of Columbia US Resort\", \"Viceroy Washington Dc Hilton Washington, District of Columbia US\", \"Viceroy Washington D.C. Viceroy Hotels & Resorts Hotel\", \"Viceroy Washington D.C. Viceroy Hotels & Resorts Resort\", \"Viceroy Washington D.C. Viceroy Hotels & Resorts\", \"Viceroy Washington D.C. Viceroy Hotels & Resorts Washington, District of Columbia US Hotel\", \"Viceroy Washington D.C. Viceroy Hotels & Resorts Washington, District of Columbia US Resort\", \"Viceroy Washington D.C. Viceroy Hotels & Resorts Washington, District of Columbia US\", \"Viceroy Washington D.C. Hilton Hotel\", \"Viceroy Washington D.C. Hilton Resort\", \"Viceroy Washington D.C. Hilton\", \"Viceroy Washington D.C. Hilton Washington, District of Columbia US Hotel\", \"Viceroy Washington D.C. Hilton Washington, District of Columbia US Resort\", \"Viceroy Washington D.C. Hilton Washington, District of Columbia US\", \"Viceroy Washington D.C. Hotel\", \"Viceroy Washington D.C. Resort\", \"Viceroy Washington D.C.\", \"Viceroy Washington D.C. Washington, District of Columbia US Hotel\", \"Viceroy Washington D.C. Washington, District of Columbia US Resort\", \"Viceroy Washington D.C. Washington, District of Columbia US\"], \"v\": 3}": {
     "lat": 38.90815500000001,
     "lon": -77.0329235,
@@ -122276,48 +122234,6 @@
       "website": "https://www.viceroyhotelsandresorts.com/santa-monica?utm_source=google-gbp&utm_medium=organic&utm_campaign=gbp"
     }
   },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Hotel Zena\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Hotel Zena Viceroy Hotels & Resorts Hotel\", \"Hotel Zena Viceroy Hotels & Resorts Resort\", \"Hotel Zena Viceroy Hotels & Resorts\", \"Hotel Zena Viceroy Hotels & Resorts Washington, District of Columbia US Hotel\", \"Hotel Zena Viceroy Hotels & Resorts Washington, District of Columbia US Resort\", \"Hotel Zena Viceroy Hotels & Resorts Washington, District of Columbia US\", \"Hotel Zena Hilton Hotel\", \"Hotel Zena Hilton Resort\", \"Hotel Zena Hilton\", \"Hotel Zena Hilton Washington, District of Columbia US Hotel\", \"Hotel Zena Hilton Washington, District of Columbia US Resort\", \"Hotel Zena Hilton Washington, District of Columbia US\", \"Hotel Zena Hotel\", \"Hotel Zena Resort\", \"Hotel Zena\", \"Hotel Zena Washington, District of Columbia US Hotel\", \"Hotel Zena Washington, District of Columbia US Resort\", \"Hotel Zena Washington, District of Columbia US\"], \"v\": 3}": {
-    "lat": 38.9050701,
-    "lon": -77.0315871,
-    "formatted_address": "1155 14th St NW, Washington, DC 20005, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJZw4ZOpW3t4kRsr6vCXF_SnM",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "1155 14th St NW, Washington, DC 20005, USA",
-      "geometry": {
-        "location": {
-          "lat": 38.9050701,
-          "lng": -77.0315871
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 38.90653158029151,
-            "lng": -77.0303488197085
-          },
-          "southwest": {
-            "lat": 38.90383361970851,
-            "lng": -77.0330467802915
-          }
-        }
-      },
-      "name": "Hotel Zena Washington DC",
-      "place_id": "ChIJZw4ZOpW3t4kRsr6vCXF_SnM",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.viceroyhotelsandresorts.com/zena?utm_source=google-gbp&utm_medium=organic&utm_campaign=gbp"
-    }
-  },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Viceroy Washington D.C.\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Viceroy Washington D.C. Viceroy Hotels & Resorts Hotel\", \"Viceroy Washington D.C. Viceroy Hotels & Resorts Resort\", \"Viceroy Washington D.C. Viceroy Hotels & Resorts\", \"Viceroy Washington D.C. Viceroy Hotels & Resorts Washington, District of Columbia US Hotel\", \"Viceroy Washington D.C. Viceroy Hotels & Resorts Washington, District of Columbia US Resort\", \"Viceroy Washington D.C. Viceroy Hotels & Resorts Washington, District of Columbia US\", \"Viceroy Washington D.C. Hilton Hotel\", \"Viceroy Washington D.C. Hilton Resort\", \"Viceroy Washington D.C. Hilton\", \"Viceroy Washington D.C. Hilton Washington, District of Columbia US Hotel\", \"Viceroy Washington D.C. Hilton Washington, District of Columbia US Resort\", \"Viceroy Washington D.C. Hilton Washington, District of Columbia US\", \"Viceroy Washington Dc Viceroy Hotels & Resorts Hotel\", \"Viceroy Washington Dc Viceroy Hotels & Resorts Resort\", \"Viceroy Washington Dc Viceroy Hotels & Resorts\", \"Viceroy Washington Dc Viceroy Hotels & Resorts Washington, District of Columbia US Hotel\", \"Viceroy Washington Dc Viceroy Hotels & Resorts Washington, District of Columbia US Resort\", \"Viceroy Washington Dc Viceroy Hotels & Resorts Washington, District of Columbia US\", \"Viceroy Washington Dc Hilton Hotel\", \"Viceroy Washington Dc Hilton Resort\", \"Viceroy Washington Dc Hilton\", \"Viceroy Washington Dc Hilton Washington, District of Columbia US Hotel\", \"Viceroy Washington Dc Hilton Washington, District of Columbia US Resort\", \"Viceroy Washington Dc Hilton Washington, District of Columbia US\", \"Viceroy Washington D.C. Hotel\", \"Viceroy Washington D.C. Resort\", \"Viceroy Washington D.C.\", \"Viceroy Washington D.C. Washington, District of Columbia US Hotel\", \"Viceroy Washington D.C. Washington, District of Columbia US Resort\", \"Viceroy Washington D.C. Washington, District of Columbia US\"], \"v\": 3}": {
     "lat": 38.90815500000001,
     "lon": -77.0329235,
@@ -162350,48 +162266,6 @@
         "restaurant"
       ],
       "website": "https://www.trumphotels.com/miami?utm_source=google-local&utm_medium=organic&utm_campaign=gmb"
-    }
-  },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Hotel Zena Washington DC\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Hotel Zena Washington DC Viceroy Hotels & Resorts Hotel\", \"Hotel Zena Washington DC Viceroy Hotels & Resorts Resort\", \"Hotel Zena Washington DC Viceroy Hotels & Resorts\", \"Hotel Zena Washington DC Viceroy Hotels & Resorts Washington, District of Columbia US Hotel\", \"Hotel Zena Washington DC Viceroy Hotels & Resorts Washington, District of Columbia US Resort\", \"Hotel Zena Washington DC Viceroy Hotels & Resorts Washington, District of Columbia US\", \"Hotel Zena Washington DC Hilton Hotel\", \"Hotel Zena Washington DC Hilton Resort\", \"Hotel Zena Washington DC Hilton\", \"Hotel Zena Washington DC Hilton Washington, District of Columbia US Hotel\", \"Hotel Zena Washington DC Hilton Washington, District of Columbia US Resort\", \"Hotel Zena Washington DC Hilton Washington, District of Columbia US\", \"Hotel Zena Washington Dc Viceroy Hotels & Resorts Hotel\", \"Hotel Zena Washington Dc Viceroy Hotels & Resorts Resort\", \"Hotel Zena Washington Dc Viceroy Hotels & Resorts\", \"Hotel Zena Washington Dc Viceroy Hotels & Resorts Washington, District of Columbia US Hotel\", \"Hotel Zena Washington Dc Viceroy Hotels & Resorts Washington, District of Columbia US Resort\", \"Hotel Zena Washington Dc Viceroy Hotels & Resorts Washington, District of Columbia US\", \"Hotel Zena Washington Dc Hilton Hotel\", \"Hotel Zena Washington Dc Hilton Resort\", \"Hotel Zena Washington Dc Hilton\", \"Hotel Zena Washington Dc Hilton Washington, District of Columbia US Hotel\", \"Hotel Zena Washington Dc Hilton Washington, District of Columbia US Resort\", \"Hotel Zena Washington Dc Hilton Washington, District of Columbia US\", \"Hotel Zena Washington DC Hotel\", \"Hotel Zena Washington DC Resort\", \"Hotel Zena Washington DC\", \"Hotel Zena Washington DC Washington, District of Columbia US Hotel\", \"Hotel Zena Washington DC Washington, District of Columbia US Resort\", \"Hotel Zena Washington DC Washington, District of Columbia US\"], \"v\": 3}": {
-    "lat": 38.9050701,
-    "lon": -77.0315871,
-    "formatted_address": "1155 14th St NW, Washington, DC 20005, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJZw4ZOpW3t4kRsr6vCXF_SnM",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "1155 14th St NW, Washington, DC 20005, USA",
-      "geometry": {
-        "location": {
-          "lat": 38.9050701,
-          "lng": -77.0315871
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 38.90653158029151,
-            "lng": -77.0303488197085
-          },
-          "southwest": {
-            "lat": 38.90383361970851,
-            "lng": -77.0330467802915
-          }
-        }
-      },
-      "name": "Hotel Zena Washington DC",
-      "place_id": "ChIJZw4ZOpW3t4kRsr6vCXF_SnM",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.viceroyhotelsandresorts.com/zena?utm_source=google-gbp&utm_medium=organic&utm_campaign=gbp"
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Viceroy Washington DC\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Viceroy Washington DC Viceroy Hotels & Resorts Hotel\", \"Viceroy Washington DC Viceroy Hotels & Resorts Resort\", \"Viceroy Washington DC Viceroy Hotels & Resorts\", \"Viceroy Washington DC Viceroy Hotels & Resorts Washington, District of Columbia US Hotel\", \"Viceroy Washington DC Viceroy Hotels & Resorts Washington, District of Columbia US Resort\", \"Viceroy Washington DC Viceroy Hotels & Resorts Washington, District of Columbia US\", \"Viceroy Washington DC Hilton Hotel\", \"Viceroy Washington DC Hilton Resort\", \"Viceroy Washington DC Hilton\", \"Viceroy Washington DC Hilton Washington, District of Columbia US Hotel\", \"Viceroy Washington DC Hilton Washington, District of Columbia US Resort\", \"Viceroy Washington DC Hilton Washington, District of Columbia US\", \"Viceroy Washington Dc Viceroy Hotels & Resorts Hotel\", \"Viceroy Washington Dc Viceroy Hotels & Resorts Resort\", \"Viceroy Washington Dc Viceroy Hotels & Resorts\", \"Viceroy Washington Dc Viceroy Hotels & Resorts Washington, District of Columbia US Hotel\", \"Viceroy Washington Dc Viceroy Hotels & Resorts Washington, District of Columbia US Resort\", \"Viceroy Washington Dc Viceroy Hotels & Resorts Washington, District of Columbia US\", \"Viceroy Washington Dc Hilton Hotel\", \"Viceroy Washington Dc Hilton Resort\", \"Viceroy Washington Dc Hilton\", \"Viceroy Washington Dc Hilton Washington, District of Columbia US Hotel\", \"Viceroy Washington Dc Hilton Washington, District of Columbia US Resort\", \"Viceroy Washington Dc Hilton Washington, District of Columbia US\", \"Viceroy Washington DC Hotel\", \"Viceroy Washington DC Resort\", \"Viceroy Washington DC\", \"Viceroy Washington DC Washington, District of Columbia US Hotel\", \"Viceroy Washington DC Washington, District of Columbia US Resort\", \"Viceroy Washington DC Washington, District of Columbia US\"], \"v\": 3}": {
