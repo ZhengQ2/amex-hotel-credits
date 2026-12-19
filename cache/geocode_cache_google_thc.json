@@ -163236,48 +163236,6 @@
       "website": "https://www.hilton.com/en/hotels/eywcmqq-casa-marina-key-west/?SEO_id=GMB-AMER-QQ-EYWCMQQ"
     }
   },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"The May Fair, A Radisson Collection Hotel\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The May Fair, A Radisson Collection Hotel Radisson Hotel Group Hotel\", \"The May Fair, A Radisson Collection Hotel Radisson Hotel Group Resort\", \"The May Fair, A Radisson Collection Hotel Radisson Hotel Group\", \"The May Fair, A Radisson Collection Hotel Radisson Hotel Group London, England Hotel\", \"The May Fair, A Radisson Collection Hotel Radisson Hotel Group London, England Resort\", \"The May Fair, A Radisson Collection Hotel Radisson Hotel Group London, England\", \"The May Fair, A Radisson Collection Hotel Hilton Hotel\", \"The May Fair, A Radisson Collection Hotel Hilton Resort\", \"The May Fair, A Radisson Collection Hotel Hilton\", \"The May Fair, A Radisson Collection Hotel Hilton London, England Hotel\", \"The May Fair, A Radisson Collection Hotel Hilton London, England Resort\", \"The May Fair, A Radisson Collection Hotel Hilton London, England\", \"May Fair A Radisson Collection Hotel Radisson Hotel Group Hotel\", \"May Fair A Radisson Collection Hotel Radisson Hotel Group Resort\", \"May Fair A Radisson Collection Hotel Radisson Hotel Group\", \"May Fair A Radisson Collection Hotel Radisson Hotel Group London, England Hotel\", \"May Fair A Radisson Collection Hotel Radisson Hotel Group London, England Resort\", \"May Fair A Radisson Collection Hotel Radisson Hotel Group London, England\", \"May Fair A Radisson Collection Hotel Hilton Hotel\", \"May Fair A Radisson Collection Hotel Hilton Resort\", \"May Fair A Radisson Collection Hotel Hilton\", \"May Fair A Radisson Collection Hotel Hilton London, England Hotel\", \"May Fair A Radisson Collection Hotel Hilton London, England Resort\", \"May Fair A Radisson Collection Hotel Hilton London, England\", \"The May Fair, A Radisson Collection Hotel Hotel\", \"The May Fair, A Radisson Collection Hotel Resort\", \"The May Fair, A Radisson Collection Hotel\", \"The May Fair, A Radisson Collection Hotel London, England Hotel\", \"The May Fair, A Radisson Collection Hotel London, England Resort\", \"The May Fair, A Radisson Collection Hotel London, England\"], \"v\": 3}": {
-    "lat": 51.50822180000001,
-    "lon": -0.1442488,
-    "formatted_address": "Stratton St, London W1J 8LT, UK",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJoTCUACkFdkgRkl6kRfcE6h0",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "Stratton St, London W1J 8LT, UK",
-      "geometry": {
-        "location": {
-          "lat": 51.50822180000001,
-          "lng": -0.1442488
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 51.50946623029151,
-            "lng": -0.142636969708498
-          },
-          "southwest": {
-            "lat": 51.50676826970851,
-            "lng": -0.145334930291502
-          }
-        }
-      },
-      "name": "The May Fair Hotel, Mayfair, London",
-      "place_id": "ChIJoTCUACkFdkgRkl6kRfcE6h0",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.themayfairhotel.co.uk/"
-    }
-  },
   "{\"brand\": \"THC\", \"hotel_name\": \"Montauk Yacht Club\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Montauk Yacht Club\"], \"v\": 3}": null,
   "{\"brand\": \"THC\", \"hotel_name\": \"Intercontinental Tokyo Shinagawa\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Intercontinental Tokyo Shinagawa\"], \"v\": 3}": null,
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Montauk Yacht Club\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Montauk Yacht Club Hotel\", \"Montauk Yacht Club Resort\", \"Montauk Yacht Club\", \"Montauk Yacht Club Montauk, New York US Hotel\", \"Montauk Yacht Club Montauk, New York US Resort\", \"Montauk Yacht Club Montauk, New York US\"], \"v\": 3}": {
@@ -164527,6 +164485,133 @@
         "point_of_interest"
       ],
       "website": "http://www.yndohotelbordeaux.fr/fr/"
+    }
+  },
+  "{\"brand\": \"THC\", \"hotel_name\": \"The May Fair Hotel, Mayfair, London\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The May Fair Hotel, Mayfair, London\"], \"v\": 3}": null,
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"The May Fair Hotel, Mayfair, London\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The May Fair Hotel, Mayfair, London Radisson Hotel Group Hotel\", \"The May Fair Hotel, Mayfair, London Radisson Hotel Group Resort\", \"The May Fair Hotel, Mayfair, London Radisson Hotel Group\", \"The May Fair Hotel, Mayfair, London Radisson Hotel Group London, England Hotel\", \"The May Fair Hotel, Mayfair, London Radisson Hotel Group London, England Resort\", \"The May Fair Hotel, Mayfair, London Radisson Hotel Group London, England\", \"The May Fair Hotel, Mayfair, London Hilton Hotel\", \"The May Fair Hotel, Mayfair, London Hilton Resort\", \"The May Fair Hotel, Mayfair, London Hilton\", \"The May Fair Hotel, Mayfair, London Hilton London, England Hotel\", \"The May Fair Hotel, Mayfair, London Hilton London, England Resort\", \"The May Fair Hotel, Mayfair, London Hilton London, England\", \"May Fair Hotel Mayfair London Radisson Hotel Group Hotel\", \"May Fair Hotel Mayfair London Radisson Hotel Group Resort\", \"May Fair Hotel Mayfair London Radisson Hotel Group\", \"May Fair Hotel Mayfair London Radisson Hotel Group London, England Hotel\", \"May Fair Hotel Mayfair London Radisson Hotel Group London, England Resort\", \"May Fair Hotel Mayfair London Radisson Hotel Group London, England\", \"May Fair Hotel Mayfair London Hilton Hotel\", \"May Fair Hotel Mayfair London Hilton Resort\", \"May Fair Hotel Mayfair London Hilton\", \"May Fair Hotel Mayfair London Hilton London, England Hotel\", \"May Fair Hotel Mayfair London Hilton London, England Resort\", \"May Fair Hotel Mayfair London Hilton London, England\", \"The May Fair Hotel, Mayfair, London Hotel\", \"The May Fair Hotel, Mayfair, London Resort\", \"The May Fair Hotel, Mayfair, London\", \"The May Fair Hotel, Mayfair, London London, England Hotel\", \"The May Fair Hotel, Mayfair, London London, England Resort\", \"The May Fair Hotel, Mayfair, London London, England\"], \"v\": 3}": {
+    "lat": 51.50822180000001,
+    "lon": -0.1442488,
+    "formatted_address": "Stratton St, London W1J 8LT, UK",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJoTCUACkFdkgRkl6kRfcE6h0",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Stratton St, London W1J 8LT, UK",
+      "geometry": {
+        "location": {
+          "lat": 51.50822180000001,
+          "lng": -0.1442488
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 51.50946623029151,
+            "lng": -0.142636969708498
+          },
+          "southwest": {
+            "lat": 51.50676826970851,
+            "lng": -0.145334930291502
+          }
+        }
+      },
+      "name": "The May Fair Hotel, Mayfair, London",
+      "place_id": "ChIJoTCUACkFdkgRkl6kRfcE6h0",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.themayfairhotel.co.uk/"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Rixos Premium Dubai - Full Board Plus\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Rixos Premium Dubai - Full Board Plus Rixos Hotel\", \"Rixos Premium Dubai - Full Board Plus Rixos Resort\", \"Rixos Premium Dubai - Full Board Plus Rixos\", \"Rixos Premium Dubai - Full Board Plus Rixos Dubai, United Arab Emirates Hotel\", \"Rixos Premium Dubai - Full Board Plus Rixos Dubai, United Arab Emirates Resort\", \"Rixos Premium Dubai - Full Board Plus Rixos Dubai, United Arab Emirates\", \"Rixos Premium Dubai - Full Board Plus Hilton Hotel\", \"Rixos Premium Dubai - Full Board Plus Hilton Resort\", \"Rixos Premium Dubai - Full Board Plus Hilton\", \"Rixos Premium Dubai - Full Board Plus Hilton Dubai, United Arab Emirates Hotel\", \"Rixos Premium Dubai - Full Board Plus Hilton Dubai, United Arab Emirates Resort\", \"Rixos Premium Dubai - Full Board Plus Hilton Dubai, United Arab Emirates\", \"Rixos Premium Dubai Full Board Plus Rixos Hotel\", \"Rixos Premium Dubai Full Board Plus Rixos Resort\", \"Rixos Premium Dubai Full Board Plus Rixos\", \"Rixos Premium Dubai Full Board Plus Rixos Dubai, United Arab Emirates Hotel\", \"Rixos Premium Dubai Full Board Plus Rixos Dubai, United Arab Emirates Resort\", \"Rixos Premium Dubai Full Board Plus Rixos Dubai, United Arab Emirates\", \"Rixos Premium Dubai Full Board Plus Hilton Hotel\", \"Rixos Premium Dubai Full Board Plus Hilton Resort\", \"Rixos Premium Dubai Full Board Plus Hilton\", \"Rixos Premium Dubai Full Board Plus Hilton Dubai, United Arab Emirates Hotel\", \"Rixos Premium Dubai Full Board Plus Hilton Dubai, United Arab Emirates Resort\", \"Rixos Premium Dubai Full Board Plus Hilton Dubai, United Arab Emirates\", \"Rixos Premium Dubai - Full Board Plus Hotel\", \"Rixos Premium Dubai - Full Board Plus Resort\", \"Rixos Premium Dubai - Full Board Plus\", \"Rixos Premium Dubai - Full Board Plus Dubai, United Arab Emirates Hotel\", \"Rixos Premium Dubai - Full Board Plus Dubai, United Arab Emirates Resort\", \"Rixos Premium Dubai - Full Board Plus Dubai, United Arab Emirates\"], \"v\": 3}": {
+    "lat": 25.080075,
+    "lon": 55.13585399999999,
+    "formatted_address": "The Walk Jbr - Al Mamsha St - Jumeirah Beach Residence - Dubai - United Arab Emirates",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJOaJqF6sUXz4RxzbhQU9vSas",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "The Walk Jbr - Al Mamsha St - Jumeirah Beach Residence - Dubai - United Arab Emirates",
+      "geometry": {
+        "location": {
+          "lat": 25.080075,
+          "lng": 55.13585399999999
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 25.0813944802915,
+            "lng": 55.1372669802915
+          },
+          "southwest": {
+            "lat": 25.0786965197085,
+            "lng": 55.1345690197085
+          }
+        }
+      },
+      "name": "Rixos Premium Dubai JBR",
+      "place_id": "ChIJOaJqF6sUXz4RxzbhQU9vSas",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://allinclusive-collection.com/en/hotel/rixos-premium-dubai-jbr/?utm_source=GMB&utm_medium=metasearch"
+    }
+  },
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"The Hoxton Southwark\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Hoxton Southwark The Hoxton Hotel\", \"The Hoxton Southwark The Hoxton Resort\", \"The Hoxton Southwark The Hoxton\", \"The Hoxton Southwark The Hoxton London, England Hotel\", \"The Hoxton Southwark The Hoxton London, England Resort\", \"The Hoxton Southwark The Hoxton London, England\", \"The Hoxton Southwark Hilton Hotel\", \"The Hoxton Southwark Hilton Resort\", \"The Hoxton Southwark Hilton\", \"The Hoxton Southwark Hilton London, England Hotel\", \"The Hoxton Southwark Hilton London, England Resort\", \"The Hoxton Southwark Hilton London, England\", \"The Hoxton Southwark Hotel\", \"The Hoxton Southwark Resort\", \"The Hoxton Southwark\", \"The Hoxton Southwark London, England Hotel\", \"The Hoxton Southwark London, England Resort\", \"The Hoxton Southwark London, England\"], \"v\": 3}": {
+    "lat": 51.5058894,
+    "lon": -0.1048681,
+    "formatted_address": "40 Blackfriars Rd, London SE1 8NY, UK",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJ7VdXawcFdkgRrLjdOogTz2I",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "40 Blackfriars Rd, London SE1 8NY, UK",
+      "geometry": {
+        "location": {
+          "lat": 51.5058894,
+          "lng": -0.1048681
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 51.50716628029151,
+            "lng": -0.103289519708498
+          },
+          "southwest": {
+            "lat": 51.50446831970851,
+            "lng": -0.1059874802915021
+          }
+        }
+      },
+      "name": "The Hoxton, Southwark",
+      "place_id": "ChIJ7VdXawcFdkgRrLjdOogTz2I",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://thehoxton.com/london/southwark/?utm_source=google&utm_medium=local&utm_campaign=hotel-thehoxtonsouthwark"
     }
   }
 }

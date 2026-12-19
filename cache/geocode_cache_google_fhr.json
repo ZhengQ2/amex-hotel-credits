@@ -215198,5 +215198,47 @@
       ],
       "website": "https://www.rosewoodhotels.com/en/the-carlyle-new-york"
     }
+  },
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"La Reserve Paris\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"La Reserve Paris The Leading Hotels of the World Hotel\", \"La Reserve Paris The Leading Hotels of the World Resort\", \"La Reserve Paris The Leading Hotels of the World\", \"La Reserve Paris The Leading Hotels of the World Paris, France Hotel\", \"La Reserve Paris The Leading Hotels of the World Paris, France Resort\", \"La Reserve Paris The Leading Hotels of the World Paris, France\", \"La Reserve Paris Hilton Hotel\", \"La Reserve Paris Hilton Resort\", \"La Reserve Paris Hilton\", \"La Reserve Paris Hilton Paris, France Hotel\", \"La Reserve Paris Hilton Paris, France Resort\", \"La Reserve Paris Hilton Paris, France\", \"La Reserve Paris Hotel\", \"La Reserve Paris Resort\", \"La Reserve Paris\", \"La Reserve Paris Paris, France Hotel\", \"La Reserve Paris Paris, France Resort\", \"La Reserve Paris Paris, France\"], \"v\": 3}": {
+    "lat": 48.8697628,
+    "lon": 2.3132848,
+    "formatted_address": "42 Av. Gabriel, 75008 Paris, France",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJA1PHDM9v5kcRMUeBLlUu4HA",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "42 Av. Gabriel, 75008 Paris, France",
+      "geometry": {
+        "location": {
+          "lat": 48.8697628,
+          "lng": 2.3132848
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 48.87101198029149,
+            "lng": 2.314579180291502
+          },
+          "southwest": {
+            "lat": 48.86831401970849,
+            "lng": 2.311881219708498
+          }
+        }
+      },
+      "name": "La Réserve",
+      "place_id": "ChIJA1PHDM9v5kcRMUeBLlUu4HA",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "http://www.lareserve-paris.com/en/?utm_source=google&utm_medium=local&utm_campaign=la-reserve-paris"
+    }
   }
 }
