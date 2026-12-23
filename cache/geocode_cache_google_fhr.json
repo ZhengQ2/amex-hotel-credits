@@ -215240,5 +215240,89 @@
       ],
       "website": "http://www.lareserve-paris.com/en/?utm_source=google&utm_medium=local&utm_campaign=la-reserve-paris"
     }
+  },
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Nobu Marbella - Small Luxury Hotels\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Nobu Marbella - Small Luxury Hotels Small Luxury Hotels of the World Hotel\", \"Nobu Marbella - Small Luxury Hotels Small Luxury Hotels of the World Resort\", \"Nobu Marbella - Small Luxury Hotels Small Luxury Hotels of the World\", \"Nobu Marbella - Small Luxury Hotels Small Luxury Hotels of the World Marbella, Spain Hotel\", \"Nobu Marbella - Small Luxury Hotels Small Luxury Hotels of the World Marbella, Spain Resort\", \"Nobu Marbella - Small Luxury Hotels Small Luxury Hotels of the World Marbella, Spain\", \"Nobu Marbella - Small Luxury Hotels Hilton Hotel\", \"Nobu Marbella - Small Luxury Hotels Hilton Resort\", \"Nobu Marbella - Small Luxury Hotels Hilton\", \"Nobu Marbella - Small Luxury Hotels Hilton Marbella, Spain Hotel\", \"Nobu Marbella - Small Luxury Hotels Hilton Marbella, Spain Resort\", \"Nobu Marbella - Small Luxury Hotels Hilton Marbella, Spain\", \"Nobu Marbella Small Luxury Hotels Small Luxury Hotels of the World Hotel\", \"Nobu Marbella Small Luxury Hotels Small Luxury Hotels of the World Resort\", \"Nobu Marbella Small Luxury Hotels Small Luxury Hotels of the World\", \"Nobu Marbella Small Luxury Hotels Small Luxury Hotels of the World Marbella, Spain Hotel\", \"Nobu Marbella Small Luxury Hotels Small Luxury Hotels of the World Marbella, Spain Resort\", \"Nobu Marbella Small Luxury Hotels Small Luxury Hotels of the World Marbella, Spain\", \"Nobu Marbella Small Luxury Hotels Hilton Hotel\", \"Nobu Marbella Small Luxury Hotels Hilton Resort\", \"Nobu Marbella Small Luxury Hotels Hilton\", \"Nobu Marbella Small Luxury Hotels Hilton Marbella, Spain Hotel\", \"Nobu Marbella Small Luxury Hotels Hilton Marbella, Spain Resort\", \"Nobu Marbella Small Luxury Hotels Hilton Marbella, Spain\", \"Nobu Marbella - Small Luxury Hotels Hotel\", \"Nobu Marbella - Small Luxury Hotels Resort\", \"Nobu Marbella - Small Luxury Hotels\", \"Nobu Marbella - Small Luxury Hotels Marbella, Spain Hotel\", \"Nobu Marbella - Small Luxury Hotels Marbella, Spain Resort\", \"Nobu Marbella - Small Luxury Hotels Marbella, Spain\"], \"v\": 3}": {
+    "lat": 36.503943,
+    "lon": -4.9248406,
+    "formatted_address": "Bulevar Principe Alfonso von Hohenlohe, s/n, 29602 Marbella, Málaga, Spain",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJ6QvEnigocw0RXox21u1ecWE",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Bulevar Principe Alfonso von Hohenlohe, s/n, 29602 Marbella, Málaga, Spain",
+      "geometry": {
+        "location": {
+          "lat": 36.503943,
+          "lng": -4.9248406
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 36.5052376802915,
+            "lng": -4.923413419708498
+          },
+          "southwest": {
+            "lat": 36.5025397197085,
+            "lng": -4.926111380291503
+          }
+        }
+      },
+      "name": "Nobu Hotel Marbella",
+      "place_id": "ChIJ6QvEnigocw0RXox21u1ecWE",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://marbella.nobuhotels.com/?utm_source=google-gbp&utm_medium=organic&utm_campaign=gbp"
+    }
+  },
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Puente Romano Marbella - The Leading Hotels of the World\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Puente Romano Marbella - The Leading Hotels of the World The Leading Hotels of the World Hotel\", \"Puente Romano Marbella - The Leading Hotels of the World The Leading Hotels of the World Resort\", \"Puente Romano Marbella - The Leading Hotels of the World The Leading Hotels of the World\", \"Puente Romano Marbella - The Leading Hotels of the World The Leading Hotels of the World Marbella, Spain Hotel\", \"Puente Romano Marbella - The Leading Hotels of the World The Leading Hotels of the World Marbella, Spain Resort\", \"Puente Romano Marbella - The Leading Hotels of the World The Leading Hotels of the World Marbella, Spain\", \"Puente Romano Marbella - The Leading Hotels of the World Hilton Hotel\", \"Puente Romano Marbella - The Leading Hotels of the World Hilton Resort\", \"Puente Romano Marbella - The Leading Hotels of the World Hilton\", \"Puente Romano Marbella - The Leading Hotels of the World Hilton Marbella, Spain Hotel\", \"Puente Romano Marbella - The Leading Hotels of the World Hilton Marbella, Spain Resort\", \"Puente Romano Marbella - The Leading Hotels of the World Hilton Marbella, Spain\", \"Puente Romano Marbella Leading Hotels Of World The Leading Hotels of the World Hotel\", \"Puente Romano Marbella Leading Hotels Of World The Leading Hotels of the World Resort\", \"Puente Romano Marbella Leading Hotels Of World The Leading Hotels of the World\", \"Puente Romano Marbella Leading Hotels Of World The Leading Hotels of the World Marbella, Spain Hotel\", \"Puente Romano Marbella Leading Hotels Of World The Leading Hotels of the World Marbella, Spain Resort\", \"Puente Romano Marbella Leading Hotels Of World The Leading Hotels of the World Marbella, Spain\", \"Puente Romano Marbella Leading Hotels Of World Hilton Hotel\", \"Puente Romano Marbella Leading Hotels Of World Hilton Resort\", \"Puente Romano Marbella Leading Hotels Of World Hilton\", \"Puente Romano Marbella Leading Hotels Of World Hilton Marbella, Spain Hotel\", \"Puente Romano Marbella Leading Hotels Of World Hilton Marbella, Spain Resort\", \"Puente Romano Marbella Leading Hotels Of World Hilton Marbella, Spain\", \"Puente Romano Marbella - The Leading Hotels of the World Hotel\", \"Puente Romano Marbella - The Leading Hotels of the World Resort\", \"Puente Romano Marbella - The Leading Hotels of the World\", \"Puente Romano Marbella - The Leading Hotels of the World Marbella, Spain Hotel\", \"Puente Romano Marbella - The Leading Hotels of the World Marbella, Spain Resort\", \"Puente Romano Marbella - The Leading Hotels of the World Marbella, Spain\"], \"v\": 3}": {
+    "lat": 36.5036346,
+    "lon": -4.9258688,
+    "formatted_address": "Bulevar Principe Alfonso von Hohenlohe, s/n, Carr. de Cádiz, 177, 29602 Marbella, Málaga, Spain",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJG6w4xiUocw0RpoupGXnp92o",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Bulevar Principe Alfonso von Hohenlohe, s/n, Carr. de Cádiz, 177, 29602 Marbella, Málaga, Spain",
+      "geometry": {
+        "location": {
+          "lat": 36.5036346,
+          "lng": -4.9258688
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 36.5050358802915,
+            "lng": -4.924599169708499
+          },
+          "southwest": {
+            "lat": 36.5023379197085,
+            "lng": -4.927297130291503
+          }
+        }
+      },
+      "name": "Puente Romano Marbella",
+      "place_id": "ChIJG6w4xiUocw0RpoupGXnp92o",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.puenteromano.com/"
+    }
   }
 }
