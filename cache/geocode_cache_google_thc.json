@@ -32462,48 +32462,6 @@
       "website": "https://www.hotelportofino.com/?utm_source=gmb-hotel&utm_medium=organic&utm_campaign=gmb"
     }
   },
-  "{\"brand\": \"Noble House Hotels & Resorts\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Kona Kai San Diego Resort Noble House Hotels & Resorts Hotel\", \"Kona Kai San Diego Resort Noble House Hotels & Resorts Resort\", \"Kona Kai San Diego Resort Noble House Hotels & Resorts\", \"Kona Kai San Diego Resort Noble House Hotels & Resorts San Diego, California US Hotel\", \"Kona Kai San Diego Resort Noble House Hotels & Resorts San Diego, California US Resort\", \"Kona Kai San Diego Resort Noble House Hotels & Resorts San Diego, California US\", \"Kona Kai San Diego Resort Hilton Hotel\", \"Kona Kai San Diego Resort Hilton Resort\", \"Kona Kai San Diego Resort Hilton\", \"Kona Kai San Diego Resort Hilton San Diego, California US Hotel\", \"Kona Kai San Diego Resort Hilton San Diego, California US Resort\", \"Kona Kai San Diego Resort Hilton San Diego, California US\", \"Kona Kai San Diego Resort Hotel\", \"Kona Kai San Diego Resort Resort\", \"Kona Kai San Diego Resort\", \"Kona Kai San Diego Resort San Diego, California US Hotel\", \"Kona Kai San Diego Resort San Diego, California US Resort\", \"Kona Kai San Diego Resort San Diego, California US\"], \"v\": 3}": {
-    "lat": 32.7093498,
-    "lon": -117.2320611,
-    "formatted_address": "1551 Shelter Island Dr, San Diego, CA 92106, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJh9BCkZqr3oARyJuxNCxr0T4",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "1551 Shelter Island Dr, San Diego, CA 92106, USA",
-      "geometry": {
-        "location": {
-          "lat": 32.7093498,
-          "lng": -117.2320611
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 32.7108729302915,
-            "lng": -117.2303009697085
-          },
-          "southwest": {
-            "lat": 32.7081749697085,
-            "lng": -117.2329989302915
-          }
-        }
-      },
-      "name": "Kona Kai San Diego Resort",
-      "place_id": "ChIJh9BCkZqr3oARyJuxNCxr0T4",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.resortkonakai.com/?utm_source=gmb-resort&utm_medium=organic&utm_campaign=gmb"
-    }
-  },
   "{\"brand\": \"Noble House Hotels & Resorts\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Argonaut Hotel Noble House Hotels & Resorts Hotel\", \"Argonaut Hotel Noble House Hotels & Resorts Resort\", \"Argonaut Hotel Noble House Hotels & Resorts\", \"Argonaut Hotel Noble House Hotels & Resorts San Francisco, California US Hotel\", \"Argonaut Hotel Noble House Hotels & Resorts San Francisco, California US Resort\", \"Argonaut Hotel Noble House Hotels & Resorts San Francisco, California US\", \"Argonaut Hotel Hilton Hotel\", \"Argonaut Hotel Hilton Resort\", \"Argonaut Hotel Hilton\", \"Argonaut Hotel Hilton San Francisco, California US Hotel\", \"Argonaut Hotel Hilton San Francisco, California US Resort\", \"Argonaut Hotel Hilton San Francisco, California US\", \"Argonaut Hotel Hotel\", \"Argonaut Hotel Resort\", \"Argonaut Hotel\", \"Argonaut Hotel San Francisco, California US Hotel\", \"Argonaut Hotel San Francisco, California US Resort\", \"Argonaut Hotel San Francisco, California US\"], \"v\": 3}": {
     "lat": 37.8075184,
     "lon": -122.4203909,
@@ -109476,48 +109434,6 @@
       "website": "https://www.hotelportofino.com/?utm_source=gmb-hotel&utm_medium=organic&utm_campaign=gmb"
     }
   },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Kona Kai San Diego Resort\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Kona Kai San Diego Resort Noble House Hotels & Resorts Hotel\", \"Kona Kai San Diego Resort Noble House Hotels & Resorts Resort\", \"Kona Kai San Diego Resort Noble House Hotels & Resorts\", \"Kona Kai San Diego Resort Noble House Hotels & Resorts San Diego, California US Hotel\", \"Kona Kai San Diego Resort Noble House Hotels & Resorts San Diego, California US Resort\", \"Kona Kai San Diego Resort Noble House Hotels & Resorts San Diego, California US\", \"Kona Kai San Diego Resort Hilton Hotel\", \"Kona Kai San Diego Resort Hilton Resort\", \"Kona Kai San Diego Resort Hilton\", \"Kona Kai San Diego Resort Hilton San Diego, California US Hotel\", \"Kona Kai San Diego Resort Hilton San Diego, California US Resort\", \"Kona Kai San Diego Resort Hilton San Diego, California US\", \"Kona Kai San Diego Resort Hotel\", \"Kona Kai San Diego Resort Resort\", \"Kona Kai San Diego Resort\", \"Kona Kai San Diego Resort San Diego, California US Hotel\", \"Kona Kai San Diego Resort San Diego, California US Resort\", \"Kona Kai San Diego Resort San Diego, California US\"], \"v\": 3}": {
-    "lat": 32.7093498,
-    "lon": -117.2320611,
-    "formatted_address": "1551 Shelter Island Dr, San Diego, CA 92106, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJh9BCkZqr3oARyJuxNCxr0T4",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "1551 Shelter Island Dr, San Diego, CA 92106, USA",
-      "geometry": {
-        "location": {
-          "lat": 32.7093498,
-          "lng": -117.2320611
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 32.7108729302915,
-            "lng": -117.2303009697085
-          },
-          "southwest": {
-            "lat": 32.7081749697085,
-            "lng": -117.2329989302915
-          }
-        }
-      },
-      "name": "Kona Kai San Diego Resort",
-      "place_id": "ChIJh9BCkZqr3oARyJuxNCxr0T4",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.resortkonakai.com/?utm_source=gmb-resort&utm_medium=organic&utm_campaign=gmb"
-    }
-  },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Argonaut Hotel\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Argonaut Hotel Noble House Hotels & Resorts Hotel\", \"Argonaut Hotel Noble House Hotels & Resorts Resort\", \"Argonaut Hotel Noble House Hotels & Resorts\", \"Argonaut Hotel Noble House Hotels & Resorts San Francisco, California US Hotel\", \"Argonaut Hotel Noble House Hotels & Resorts San Francisco, California US Resort\", \"Argonaut Hotel Noble House Hotels & Resorts San Francisco, California US\", \"Argonaut Hotel Hilton Hotel\", \"Argonaut Hotel Hilton Resort\", \"Argonaut Hotel Hilton\", \"Argonaut Hotel Hilton San Francisco, California US Hotel\", \"Argonaut Hotel Hilton San Francisco, California US Resort\", \"Argonaut Hotel Hilton San Francisco, California US\", \"Argonaut Hotel Hotel\", \"Argonaut Hotel Resort\", \"Argonaut Hotel\", \"Argonaut Hotel San Francisco, California US Hotel\", \"Argonaut Hotel San Francisco, California US Resort\", \"Argonaut Hotel San Francisco, California US\"], \"v\": 3}": {
     "lat": 37.8075184,
     "lon": -122.4203909,
@@ -134558,7 +134474,6 @@
   "{\"brand\": \"THC\", \"hotel_name\": \"The Montenotte Hotel\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Montenotte Hotel\"], \"v\": 3}": null,
   "{\"brand\": \"THC\", \"hotel_name\": \"The Ned\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Ned\"], \"v\": 3}": null,
   "{\"brand\": \"THC\", \"hotel_name\": \"The Tribune, part of JdV by Hyatt\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Tribune, part of JdV by Hyatt\"], \"v\": 3}": null,
-  "{\"brand\": \"THC\", \"hotel_name\": \"Hard Rock Hotel Maldives - FREE shared speedboat for stays from 01st Mar to 21st Dec 2026\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Hard Rock Hotel Maldives - FREE shared speedboat for stays from 01st Mar to 21st Dec 2026\"], \"v\": 3}": null,
   "{\"brand\": \"THC\", \"hotel_name\": \"The Standard, Maldives, by Hyatt\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Standard, Maldives, by Hyatt\"], \"v\": 3}": null,
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"The Snowpine Lodge\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Snowpine Lodge Hotel\", \"The Snowpine Lodge Resort\", \"The Snowpine Lodge\", \"The Snowpine Lodge Alta, Utah US Hotel\", \"The Snowpine Lodge Alta, Utah US Resort\", \"The Snowpine Lodge Alta, Utah US\"], \"v\": 3}": {
     "lat": 40.5912562,
@@ -136330,48 +136245,6 @@
         "point_of_interest"
       ],
       "website": "https://www.hotelvaldisogno.com/?utm_source=GoogleMyBusiness&utm_medium=KlickWebsite&utm_campaign=GoogleMyBusiness"
-    }
-  },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Hard Rock Hotel Maldives - FREE shared speedboat for stays from 01st Mar to 21st Dec 2026\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Hard Rock Hotel Maldives - FREE shared speedboat for stays from 01st Mar to 21st Dec 2026 Hotel\", \"Hard Rock Hotel Maldives - FREE shared speedboat for stays from 01st Mar to 21st Dec 2026 Resort\", \"Hard Rock Hotel Maldives - FREE shared speedboat for stays from 01st Mar to 21st Dec 2026\", \"Hard Rock Hotel Maldives - FREE shared speedboat for stays from 01st Mar to 21st Dec 2026 Mal\\u00e9, Maldives Hotel\", \"Hard Rock Hotel Maldives - FREE shared speedboat for stays from 01st Mar to 21st Dec 2026 Mal\\u00e9, Maldives Resort\", \"Hard Rock Hotel Maldives - FREE shared speedboat for stays from 01st Mar to 21st Dec 2026 Mal\\u00e9, Maldives\", \"Hard Rock Hotel Maldives Free Shared Speedboat For Stays From 01st Mar To 21st Dec 2026 Hotel\", \"Hard Rock Hotel Maldives Free Shared Speedboat For Stays From 01st Mar To 21st Dec 2026 Resort\", \"Hard Rock Hotel Maldives Free Shared Speedboat For Stays From 01st Mar To 21st Dec 2026\", \"Hard Rock Hotel Maldives Free Shared Speedboat For Stays From 01st Mar To 21st Dec 2026 Mal\\u00e9, Maldives Hotel\", \"Hard Rock Hotel Maldives Free Shared Speedboat For Stays From 01st Mar To 21st Dec 2026 Mal\\u00e9, Maldives Resort\", \"Hard Rock Hotel Maldives Free Shared Speedboat For Stays From 01st Mar To 21st Dec 2026 Mal\\u00e9, Maldives\"], \"v\": 3}": {
-    "lat": 4.1238366,
-    "lon": 73.4726108,
-    "formatted_address": "Akasdhoo, Male 20029, Maldives",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJG_zc2_N9PzsRJHwORNrIbmk",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "Akasdhoo, Male 20029, Maldives",
-      "geometry": {
-        "location": {
-          "lat": 4.1238366,
-          "lng": 73.4726108
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 4.125185580291502,
-            "lng": 73.4739597802915
-          },
-          "southwest": {
-            "lat": 4.122487619708497,
-            "lng": 73.47126181970849
-          }
-        }
-      },
-      "name": "Hard Rock Hotel Maldives",
-      "place_id": "ChIJG_zc2_N9PzsRJHwORNrIbmk",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://hotel.hardrock.com/maldives/?utm_source=organic&utm_medium=gmb&utm_campaign=hardrockmaldives"
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Shade Hotel\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Shade Hotel Hotel\", \"Shade Hotel Resort\", \"Shade Hotel\", \"Shade Hotel Manhattan Beach, California US Hotel\", \"Shade Hotel Manhattan Beach, California US Resort\", \"Shade Hotel Manhattan Beach, California US\"], \"v\": 3}": {
@@ -153270,48 +153143,6 @@
       "website": "https://www.hotelportofino.com/?utm_source=gmb-hotel&utm_medium=organic&utm_campaign=gmb"
     }
   },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Kona Kai San Diego\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Kona Kai San Diego Noble House Hotels & Resorts Hotel\", \"Kona Kai San Diego Noble House Hotels & Resorts Resort\", \"Kona Kai San Diego Noble House Hotels & Resorts\", \"Kona Kai San Diego Noble House Hotels & Resorts San Diego, California US Hotel\", \"Kona Kai San Diego Noble House Hotels & Resorts San Diego, California US Resort\", \"Kona Kai San Diego Noble House Hotels & Resorts San Diego, California US\", \"Kona Kai San Diego Hilton Hotel\", \"Kona Kai San Diego Hilton Resort\", \"Kona Kai San Diego Hilton\", \"Kona Kai San Diego Hilton San Diego, California US Hotel\", \"Kona Kai San Diego Hilton San Diego, California US Resort\", \"Kona Kai San Diego Hilton San Diego, California US\", \"Kona Kai San Diego Hotel\", \"Kona Kai San Diego Resort\", \"Kona Kai San Diego\", \"Kona Kai San Diego San Diego, California US Hotel\", \"Kona Kai San Diego San Diego, California US Resort\", \"Kona Kai San Diego San Diego, California US\"], \"v\": 3}": {
-    "lat": 32.7093498,
-    "lon": -117.2320611,
-    "formatted_address": "1551 Shelter Island Dr, San Diego, CA 92106, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJh9BCkZqr3oARyJuxNCxr0T4",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "1551 Shelter Island Dr, San Diego, CA 92106, USA",
-      "geometry": {
-        "location": {
-          "lat": 32.7093498,
-          "lng": -117.2320611
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 32.7108729302915,
-            "lng": -117.2303009697085
-          },
-          "southwest": {
-            "lat": 32.7081749697085,
-            "lng": -117.2329989302915
-          }
-        }
-      },
-      "name": "Kona Kai San Diego Resort",
-      "place_id": "ChIJh9BCkZqr3oARyJuxNCxr0T4",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.resortkonakai.com/?utm_source=gmb-resort&utm_medium=organic&utm_campaign=gmb"
-    }
-  },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"The Edgewater Hotel\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Edgewater Hotel Noble House Hotels & Resorts Hotel\", \"The Edgewater Hotel Noble House Hotels & Resorts Resort\", \"The Edgewater Hotel Noble House Hotels & Resorts\", \"The Edgewater Hotel Noble House Hotels & Resorts Seattle, Washington US Hotel\", \"The Edgewater Hotel Noble House Hotels & Resorts Seattle, Washington US Resort\", \"The Edgewater Hotel Noble House Hotels & Resorts Seattle, Washington US\", \"The Edgewater Hotel Hilton Hotel\", \"The Edgewater Hotel Hilton Resort\", \"The Edgewater Hotel Hilton\", \"The Edgewater Hotel Hilton Seattle, Washington US Hotel\", \"The Edgewater Hotel Hilton Seattle, Washington US Resort\", \"The Edgewater Hotel Hilton Seattle, Washington US\", \"The Edgewater Hotel Hotel\", \"The Edgewater Hotel Resort\", \"The Edgewater Hotel\", \"The Edgewater Hotel Seattle, Washington US Hotel\", \"The Edgewater Hotel Seattle, Washington US Resort\", \"The Edgewater Hotel Seattle, Washington US\"], \"v\": 3}": {
     "lat": 47.6123593,
     "lon": -122.3522372,
@@ -164612,6 +164443,49 @@
         "point_of_interest"
       ],
       "website": "https://thehoxton.com/london/southwark/?utm_source=google&utm_medium=local&utm_campaign=hotel-thehoxtonsouthwark"
+    }
+  },
+  "{\"brand\": \"THC\", \"hotel_name\": \"Hard Rock Hotel Maldives - FREE shared speedboat for stays between 11 April to 21 December 2027\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Hard Rock Hotel Maldives - FREE shared speedboat for stays between 11 April to 21 December 2027\"], \"v\": 3}": null,
+  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Hard Rock Hotel Maldives - FREE shared speedboat for stays between 11 April to 21 December 2027\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Hard Rock Hotel Maldives - FREE shared speedboat for stays between 11 April to 21 December 2027 Hotel\", \"Hard Rock Hotel Maldives - FREE shared speedboat for stays between 11 April to 21 December 2027 Resort\", \"Hard Rock Hotel Maldives - FREE shared speedboat for stays between 11 April to 21 December 2027\", \"Hard Rock Hotel Maldives - FREE shared speedboat for stays between 11 April to 21 December 2027 Mal\\u00e9, Maldives Hotel\", \"Hard Rock Hotel Maldives - FREE shared speedboat for stays between 11 April to 21 December 2027 Mal\\u00e9, Maldives Resort\", \"Hard Rock Hotel Maldives - FREE shared speedboat for stays between 11 April to 21 December 2027 Mal\\u00e9, Maldives\", \"Hard Rock Hotel Maldives Free Shared Speedboat For Stays Between 11 April To 21 December 2027 Hotel\", \"Hard Rock Hotel Maldives Free Shared Speedboat For Stays Between 11 April To 21 December 2027 Resort\", \"Hard Rock Hotel Maldives Free Shared Speedboat For Stays Between 11 April To 21 December 2027\", \"Hard Rock Hotel Maldives Free Shared Speedboat For Stays Between 11 April To 21 December 2027 Mal\\u00e9, Maldives Hotel\", \"Hard Rock Hotel Maldives Free Shared Speedboat For Stays Between 11 April To 21 December 2027 Mal\\u00e9, Maldives Resort\", \"Hard Rock Hotel Maldives Free Shared Speedboat For Stays Between 11 April To 21 December 2027 Mal\\u00e9, Maldives\"], \"v\": 3}": {
+    "lat": 4.1238366,
+    "lon": 73.4726108,
+    "formatted_address": "Akasdhoo, Male 20029, Maldives",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJG_zc2_N9PzsRJHwORNrIbmk",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Akasdhoo, Male 20029, Maldives",
+      "geometry": {
+        "location": {
+          "lat": 4.1238366,
+          "lng": 73.4726108
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 4.125185580291502,
+            "lng": 73.4739597802915
+          },
+          "southwest": {
+            "lat": 4.122487619708497,
+            "lng": 73.47126181970849
+          }
+        }
+      },
+      "name": "Hard Rock Hotel Maldives",
+      "place_id": "ChIJG_zc2_N9PzsRJHwORNrIbmk",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://hotel.hardrock.com/maldives/?utm_source=organic&utm_medium=gmb&utm_campaign=hardrockmaldives"
     }
   }
 }
