@@ -25007,5 +25007,48 @@
       ],
       "website": "https://www.hilton.com/en/hotels/auhyihi-hilton-abu-dhabi-yas-island/?SEO_id=GMB-EMEA-HI-AUHYIHI"
     }
+  },
+  "{\"brand\": \"Curio Collection by Hilton\", \"hotel_name\": \"Amare Cancun Adults Only All-Inclusive Resort Curio by Hilton\", \"input_format\": \"hilton\", \"provider\": \"google_places_first\", \"queries\": [\"Amare Cancun Adults Only All-Inclusive Resort Curio by Hilton\"], \"v\": 3}": null,
+  "{\"brand\": \"Curio Collection by Hilton\", \"hotel_name\": \"Amare Cancun Adults Only All-Inclusive Resort Curio by Hilton\", \"input_format\": \"hilton\", \"provider\": \"google_places_first\", \"queries\": [\"Amare Cancun Adults Only All-Inclusive Resort Curio by Hilton Curio Collection by Hilton Hotel\", \"Amare Cancun Adults Only All-Inclusive Resort Curio by Hilton Curio Collection by Hilton Resort\", \"Amare Cancun Adults Only All-Inclusive Resort Curio by Hilton Curio Collection by Hilton\", \"Amare Cancun Adults Only All-Inclusive Resort Curio by Hilton Hilton Hotel\", \"Amare Cancun Adults Only All-Inclusive Resort Curio by Hilton Hilton Resort\", \"Amare Cancun Adults Only All-Inclusive Resort Curio by Hilton Hilton\", \"cunaaqq amare cancun adults only all inclusive resort Curio Collection by Hilton Hotel\", \"cunaaqq amare cancun adults only all inclusive resort Curio Collection by Hilton Resort\", \"cunaaqq amare cancun adults only all inclusive resort Curio Collection by Hilton\", \"cunaaqq amare cancun adults only all inclusive resort Hilton Hotel\", \"cunaaqq amare cancun adults only all inclusive resort Hilton Resort\", \"cunaaqq amare cancun adults only all inclusive resort Hilton\", \"Amare Cancun Adults Only All-Inclusive Resort Curio by Hilton Hotel\", \"Amare Cancun Adults Only All-Inclusive Resort Curio by Hilton Resort\", \"Amare Cancun Adults Only All-Inclusive Resort Curio by Hilton\"], \"v\": 3}": {
+    "lat": 21.144223,
+    "lon": -86.78232539999999,
+    "formatted_address": "Blvd. Kukulcan Km. 4.5 MZA 34 LT 3-C, Section C, Kukulcan Boulevard, Zona Hotelera, 77500 Cancún, Q.R., Mexico",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJFTHklHkpTI8RTUYEPBRcva8",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "Blvd. Kukulcan Km. 4.5 MZA 34 LT 3-C, Section C, Kukulcan Boulevard, Zona Hotelera, 77500 Cancún, Q.R., Mexico",
+      "geometry": {
+        "location": {
+          "lat": 21.144223,
+          "lng": -86.78232539999999
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 21.1454225302915,
+            "lng": -86.78090576970848
+          },
+          "southwest": {
+            "lat": 21.1427245697085,
+            "lng": -86.78360373029149
+          }
+        }
+      },
+      "name": "Amare Cancun Adults Only All-Inclusive Resort, Curio by Hilton",
+      "place_id": "ChIJFTHklHkpTI8RTUYEPBRcva8",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest"
+      ],
+      "website": "https://www.hilton.com/en/hotels/cunaaqq-amare-cancun-adults-only-all-inclusive-resort/?SEO_id=GMB-AMER-QQ-CUNAAQQ"
+    }
   }
 }
