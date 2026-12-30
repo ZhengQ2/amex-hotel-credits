@@ -19224,50 +19224,6 @@
       "website": "https://www.fourseasons.com/tunis/?utm_source=google&utm_medium=organicsearch&utm_campaign=tor-tsh-hre-mid-seo-na&utm_content=na-na&utm_term=na"
     }
   },
-  "{\"brand\": \"Four Seasons Hotels and Resorts\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Four Seasons Resort Residences Los Cabos Costa Palmas Four Seasons Hotels and Resorts Hotel\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Four Seasons Hotels and Resorts Resort\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Four Seasons Hotels and Resorts\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX Hotel\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX Resort\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Hilton Hotel\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Hilton Resort\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Hilton\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Hilton La Ribera, Baja California Sur MX Hotel\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Hilton La Ribera, Baja California Sur MX Resort\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Hilton La Ribera, Baja California Sur MX\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Four Seasons Hotels and Resorts Hotel\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Four Seasons Hotels and Resorts Resort\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Four Seasons Hotels and Resorts\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX Hotel\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX Resort\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Hilton Hotel\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Hilton Resort\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Hilton\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Hilton La Ribera, Baja California Sur MX Hotel\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Hilton La Ribera, Baja California Sur MX Resort\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Hilton La Ribera, Baja California Sur MX\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Hotel\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Resort\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas La Ribera, Baja California Sur MX Hotel\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas La Ribera, Baja California Sur MX Resort\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas La Ribera, Baja California Sur MX\"], \"v\": 3}": {
-    "lat": 23.609639,
-    "lon": -109.5899868,
-    "formatted_address": "C. EUREKA S/N, 23570 La Ribera, B.C.S., Mexico",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJYSqAYMN_r4YRthZ8ZeehlUE",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest",
-      "spa"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "C. EUREKA S/N, 23570 La Ribera, B.C.S., Mexico",
-      "geometry": {
-        "location": {
-          "lat": 23.609639,
-          "lng": -109.5899868
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 23.6104969302915,
-            "lng": -109.5895020197085
-          },
-          "southwest": {
-            "lat": 23.6077989697085,
-            "lng": -109.5921999802915
-          }
-        }
-      },
-      "name": "Four Seasons Resort Los Cabos at Costa Palmas",
-      "place_id": "ChIJYSqAYMN_r4YRthZ8ZeehlUE",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest",
-        "spa"
-      ],
-      "website": "https://www.fourseasons.com/loscabos/?utm_source=google&utm_medium=organicsearch&utm_campaign=tor-lcb-hre-mid-seo-na&utm_content=na-na&utm_term=na"
-    }
-  },
   "{\"brand\": \"Four Seasons Hotels and Resorts\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Four Seasons Resort Orlando Walt Disney World Resort Four Seasons Hotels and Resorts Hotel\", \"Four Seasons Resort Orlando Walt Disney World Resort Four Seasons Hotels and Resorts Resort\", \"Four Seasons Resort Orlando Walt Disney World Resort Four Seasons Hotels and Resorts\", \"Four Seasons Resort Orlando Walt Disney World Resort Four Seasons Hotels and Resorts Lake Buena Vista, Florida US Hotel\", \"Four Seasons Resort Orlando Walt Disney World Resort Four Seasons Hotels and Resorts Lake Buena Vista, Florida US Resort\", \"Four Seasons Resort Orlando Walt Disney World Resort Four Seasons Hotels and Resorts Lake Buena Vista, Florida US\", \"Four Seasons Resort Orlando Walt Disney World Resort Hilton Hotel\", \"Four Seasons Resort Orlando Walt Disney World Resort Hilton Resort\", \"Four Seasons Resort Orlando Walt Disney World Resort Hilton\", \"Four Seasons Resort Orlando Walt Disney World Resort Hilton Lake Buena Vista, Florida US Hotel\", \"Four Seasons Resort Orlando Walt Disney World Resort Hilton Lake Buena Vista, Florida US Resort\", \"Four Seasons Resort Orlando Walt Disney World Resort Hilton Lake Buena Vista, Florida US\", \"Four Seasons Resort Orlando at Walt Disney World Resort Four Seasons Hotels and Resorts Hotel\", \"Four Seasons Resort Orlando at Walt Disney World Resort Four Seasons Hotels and Resorts Resort\", \"Four Seasons Resort Orlando at Walt Disney World Resort Four Seasons Hotels and Resorts\", \"Four Seasons Resort Orlando at Walt Disney World Resort Four Seasons Hotels and Resorts Lake Buena Vista, Florida US Hotel\", \"Four Seasons Resort Orlando at Walt Disney World Resort Four Seasons Hotels and Resorts Lake Buena Vista, Florida US Resort\", \"Four Seasons Resort Orlando at Walt Disney World Resort Four Seasons Hotels and Resorts Lake Buena Vista, Florida US\", \"Four Seasons Resort Orlando at Walt Disney World Resort Hilton Hotel\", \"Four Seasons Resort Orlando at Walt Disney World Resort Hilton Resort\", \"Four Seasons Resort Orlando at Walt Disney World Resort Hilton\", \"Four Seasons Resort Orlando at Walt Disney World Resort Hilton Lake Buena Vista, Florida US Hotel\", \"Four Seasons Resort Orlando at Walt Disney World Resort Hilton Lake Buena Vista, Florida US Resort\", \"Four Seasons Resort Orlando at Walt Disney World Resort Hilton Lake Buena Vista, Florida US\", \"Four Seasons Resort Orlando at Walt Disney World Resort Hotel\", \"Four Seasons Resort Orlando at Walt Disney World Resort Resort\", \"Four Seasons Resort Orlando at Walt Disney World Resort\", \"Four Seasons Resort Orlando at Walt Disney World Resort Lake Buena Vista, Florida US Hotel\", \"Four Seasons Resort Orlando at Walt Disney World Resort Lake Buena Vista, Florida US Resort\", \"Four Seasons Resort Orlando at Walt Disney World Resort Lake Buena Vista, Florida US\"], \"v\": 3}": {
     "lat": 28.4020568,
     "lon": -81.545536,
@@ -76421,50 +76377,6 @@
       "website": "https://www.fourseasons.com/tamarindo/?utm_source=google&utm_medium=organicsearch&utm_campaign=tor-tmr-hre-mid-seo-na&utm_content=na-na&utm_term=na"
     }
   },
-  "{\"brand\": \"Four Seasons Hotels and Resorts\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Four Seasons Resort and Residences Los Cabos at Costa Palmas Four Seasons Hotels and Resorts Hotel\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Four Seasons Hotels and Resorts Resort\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Four Seasons Hotels and Resorts\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX Hotel\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX Resort\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Hilton Hotel\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Hilton Resort\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Hilton\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Hilton La Ribera, Baja California Sur MX Hotel\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Hilton La Ribera, Baja California Sur MX Resort\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Hilton La Ribera, Baja California Sur MX\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Four Seasons Hotels and Resorts Hotel\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Four Seasons Hotels and Resorts Resort\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Four Seasons Hotels and Resorts\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX Hotel\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX Resort\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Hilton Hotel\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Hilton Resort\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Hilton\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Hilton La Ribera, Baja California Sur MX Hotel\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Hilton La Ribera, Baja California Sur MX Resort\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Hilton La Ribera, Baja California Sur MX\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Hotel\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Resort\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas La Ribera, Baja California Sur MX Hotel\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas La Ribera, Baja California Sur MX Resort\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas La Ribera, Baja California Sur MX\"], \"v\": 3}": {
-    "lat": 23.609639,
-    "lon": -109.5899868,
-    "formatted_address": "C. EUREKA S/N, 23570 La Ribera, B.C.S., Mexico",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJYSqAYMN_r4YRthZ8ZeehlUE",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest",
-      "spa"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "C. EUREKA S/N, 23570 La Ribera, B.C.S., Mexico",
-      "geometry": {
-        "location": {
-          "lat": 23.609639,
-          "lng": -109.5899868
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 23.6104969302915,
-            "lng": -109.5895020197085
-          },
-          "southwest": {
-            "lat": 23.6077989697085,
-            "lng": -109.5921999802915
-          }
-        }
-      },
-      "name": "Four Seasons Resort Los Cabos at Costa Palmas",
-      "place_id": "ChIJYSqAYMN_r4YRthZ8ZeehlUE",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest",
-        "spa"
-      ],
-      "website": "https://www.fourseasons.com/loscabos/?utm_source=google&utm_medium=organicsearch&utm_campaign=tor-lcb-hre-mid-seo-na&utm_content=na-na&utm_term=na"
-    }
-  },
   "{\"brand\": \"Four Seasons Hotels and Resorts\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Four Seasons Resort Orlando at Walt Disney World Resort Four Seasons Hotels and Resorts Hotel\", \"Four Seasons Resort Orlando at Walt Disney World Resort Four Seasons Hotels and Resorts Resort\", \"Four Seasons Resort Orlando at Walt Disney World Resort Four Seasons Hotels and Resorts\", \"Four Seasons Resort Orlando at Walt Disney World Resort Four Seasons Hotels and Resorts Lake Buena Vista, Florida US Hotel\", \"Four Seasons Resort Orlando at Walt Disney World Resort Four Seasons Hotels and Resorts Lake Buena Vista, Florida US Resort\", \"Four Seasons Resort Orlando at Walt Disney World Resort Four Seasons Hotels and Resorts Lake Buena Vista, Florida US\", \"Four Seasons Resort Orlando at Walt Disney World Resort Hilton Hotel\", \"Four Seasons Resort Orlando at Walt Disney World Resort Hilton Resort\", \"Four Seasons Resort Orlando at Walt Disney World Resort Hilton\", \"Four Seasons Resort Orlando at Walt Disney World Resort Hilton Lake Buena Vista, Florida US Hotel\", \"Four Seasons Resort Orlando at Walt Disney World Resort Hilton Lake Buena Vista, Florida US Resort\", \"Four Seasons Resort Orlando at Walt Disney World Resort Hilton Lake Buena Vista, Florida US\", \"Four Seasons Resort Orlando Walt Disney World Resort Four Seasons Hotels and Resorts Hotel\", \"Four Seasons Resort Orlando Walt Disney World Resort Four Seasons Hotels and Resorts Resort\", \"Four Seasons Resort Orlando Walt Disney World Resort Four Seasons Hotels and Resorts\", \"Four Seasons Resort Orlando Walt Disney World Resort Four Seasons Hotels and Resorts Lake Buena Vista, Florida US Hotel\", \"Four Seasons Resort Orlando Walt Disney World Resort Four Seasons Hotels and Resorts Lake Buena Vista, Florida US Resort\", \"Four Seasons Resort Orlando Walt Disney World Resort Four Seasons Hotels and Resorts Lake Buena Vista, Florida US\", \"Four Seasons Resort Orlando Walt Disney World Resort Hilton Hotel\", \"Four Seasons Resort Orlando Walt Disney World Resort Hilton Resort\", \"Four Seasons Resort Orlando Walt Disney World Resort Hilton\", \"Four Seasons Resort Orlando Walt Disney World Resort Hilton Lake Buena Vista, Florida US Hotel\", \"Four Seasons Resort Orlando Walt Disney World Resort Hilton Lake Buena Vista, Florida US Resort\", \"Four Seasons Resort Orlando Walt Disney World Resort Hilton Lake Buena Vista, Florida US\", \"Four Seasons Resort Orlando at Walt Disney World Resort Hotel\", \"Four Seasons Resort Orlando at Walt Disney World Resort Resort\", \"Four Seasons Resort Orlando at Walt Disney World Resort\", \"Four Seasons Resort Orlando at Walt Disney World Resort Lake Buena Vista, Florida US Hotel\", \"Four Seasons Resort Orlando at Walt Disney World Resort Lake Buena Vista, Florida US Resort\", \"Four Seasons Resort Orlando at Walt Disney World Resort Lake Buena Vista, Florida US\"], \"v\": 3}": {
     "lat": 28.4020568,
     "lon": -81.545536,
@@ -128952,50 +128864,6 @@
         "point_of_interest"
       ],
       "website": "https://www.fourseasons.com/tunis/?utm_source=google&utm_medium=organicsearch&utm_campaign=tor-tsh-hre-mid-seo-na&utm_content=na-na&utm_term=na"
-    }
-  },
-  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Four Seasons Resort and Residences Los Cabos at Costa Palmas\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Four Seasons Resort and Residences Los Cabos at Costa Palmas Four Seasons Hotels and Resorts Hotel\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Four Seasons Hotels and Resorts Resort\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Four Seasons Hotels and Resorts\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX Hotel\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX Resort\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Hilton Hotel\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Hilton Resort\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Hilton\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Hilton La Ribera, Baja California Sur MX Hotel\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Hilton La Ribera, Baja California Sur MX Resort\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Hilton La Ribera, Baja California Sur MX\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Four Seasons Hotels and Resorts Hotel\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Four Seasons Hotels and Resorts Resort\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Four Seasons Hotels and Resorts\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX Hotel\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX Resort\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Hilton Hotel\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Hilton Resort\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Hilton\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Hilton La Ribera, Baja California Sur MX Hotel\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Hilton La Ribera, Baja California Sur MX Resort\", \"Four Seasons Resort Residences Los Cabos Costa Palmas Hilton La Ribera, Baja California Sur MX\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Hotel\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas Resort\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas La Ribera, Baja California Sur MX Hotel\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas La Ribera, Baja California Sur MX Resort\", \"Four Seasons Resort and Residences Los Cabos at Costa Palmas La Ribera, Baja California Sur MX\"], \"v\": 3}": {
-    "lat": 23.609639,
-    "lon": -109.5899868,
-    "formatted_address": "C. EUREKA S/N, 23570 La Ribera, B.C.S., Mexico",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJYSqAYMN_r4YRthZ8ZeehlUE",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest",
-      "spa"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "C. EUREKA S/N, 23570 La Ribera, B.C.S., Mexico",
-      "geometry": {
-        "location": {
-          "lat": 23.609639,
-          "lng": -109.5899868
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 23.6104969302915,
-            "lng": -109.5895020197085
-          },
-          "southwest": {
-            "lat": 23.6077989697085,
-            "lng": -109.5921999802915
-          }
-        }
-      },
-      "name": "Four Seasons Resort Los Cabos at Costa Palmas",
-      "place_id": "ChIJYSqAYMN_r4YRthZ8ZeehlUE",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest",
-        "spa"
-      ],
-      "website": "https://www.fourseasons.com/loscabos/?utm_source=google&utm_medium=organicsearch&utm_campaign=tor-lcb-hre-mid-seo-na&utm_content=na-na&utm_term=na"
     }
   },
   "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Four Seasons Resort Orlando at Walt Disney World Resort\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Four Seasons Resort Orlando at Walt Disney World Resort Four Seasons Hotels and Resorts Hotel\", \"Four Seasons Resort Orlando at Walt Disney World Resort Four Seasons Hotels and Resorts Resort\", \"Four Seasons Resort Orlando at Walt Disney World Resort Four Seasons Hotels and Resorts\", \"Four Seasons Resort Orlando at Walt Disney World Resort Four Seasons Hotels and Resorts Lake Buena Vista, Florida US Hotel\", \"Four Seasons Resort Orlando at Walt Disney World Resort Four Seasons Hotels and Resorts Lake Buena Vista, Florida US Resort\", \"Four Seasons Resort Orlando at Walt Disney World Resort Four Seasons Hotels and Resorts Lake Buena Vista, Florida US\", \"Four Seasons Resort Orlando at Walt Disney World Resort Hilton Hotel\", \"Four Seasons Resort Orlando at Walt Disney World Resort Hilton Resort\", \"Four Seasons Resort Orlando at Walt Disney World Resort Hilton\", \"Four Seasons Resort Orlando at Walt Disney World Resort Hilton Lake Buena Vista, Florida US Hotel\", \"Four Seasons Resort Orlando at Walt Disney World Resort Hilton Lake Buena Vista, Florida US Resort\", \"Four Seasons Resort Orlando at Walt Disney World Resort Hilton Lake Buena Vista, Florida US\", \"Four Seasons Resort Orlando Walt Disney World Resort Four Seasons Hotels and Resorts Hotel\", \"Four Seasons Resort Orlando Walt Disney World Resort Four Seasons Hotels and Resorts Resort\", \"Four Seasons Resort Orlando Walt Disney World Resort Four Seasons Hotels and Resorts\", \"Four Seasons Resort Orlando Walt Disney World Resort Four Seasons Hotels and Resorts Lake Buena Vista, Florida US Hotel\", \"Four Seasons Resort Orlando Walt Disney World Resort Four Seasons Hotels and Resorts Lake Buena Vista, Florida US Resort\", \"Four Seasons Resort Orlando Walt Disney World Resort Four Seasons Hotels and Resorts Lake Buena Vista, Florida US\", \"Four Seasons Resort Orlando Walt Disney World Resort Hilton Hotel\", \"Four Seasons Resort Orlando Walt Disney World Resort Hilton Resort\", \"Four Seasons Resort Orlando Walt Disney World Resort Hilton\", \"Four Seasons Resort Orlando Walt Disney World Resort Hilton Lake Buena Vista, Florida US Hotel\", \"Four Seasons Resort Orlando Walt Disney World Resort Hilton Lake Buena Vista, Florida US Resort\", \"Four Seasons Resort Orlando Walt Disney World Resort Hilton Lake Buena Vista, Florida US\", \"Four Seasons Resort Orlando at Walt Disney World Resort Hotel\", \"Four Seasons Resort Orlando at Walt Disney World Resort Resort\", \"Four Seasons Resort Orlando at Walt Disney World Resort\", \"Four Seasons Resort Orlando at Walt Disney World Resort Lake Buena Vista, Florida US Hotel\", \"Four Seasons Resort Orlando at Walt Disney World Resort Lake Buena Vista, Florida US Resort\", \"Four Seasons Resort Orlando at Walt Disney World Resort Lake Buena Vista, Florida US\"], \"v\": 3}": {
@@ -215323,6 +215191,51 @@
         "point_of_interest"
       ],
       "website": "https://www.puenteromano.com/"
+    }
+  },
+  "{\"brand\": \"FHR\", \"hotel_name\": \"Four Seasons Resort East Cape at Costa Palmas\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Four Seasons Resort East Cape at Costa Palmas\"], \"v\": 3}": null,
+  "{\"brand\": \"FINE HOTELS + RESORTS\", \"hotel_name\": \"Four Seasons Resort East Cape at Costa Palmas\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Four Seasons Resort East Cape at Costa Palmas Four Seasons Hotels and Resorts Hotel\", \"Four Seasons Resort East Cape at Costa Palmas Four Seasons Hotels and Resorts Resort\", \"Four Seasons Resort East Cape at Costa Palmas Four Seasons Hotels and Resorts\", \"Four Seasons Resort East Cape at Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX Hotel\", \"Four Seasons Resort East Cape at Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX Resort\", \"Four Seasons Resort East Cape at Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX\", \"Four Seasons Resort East Cape at Costa Palmas Hilton Hotel\", \"Four Seasons Resort East Cape at Costa Palmas Hilton Resort\", \"Four Seasons Resort East Cape at Costa Palmas Hilton\", \"Four Seasons Resort East Cape at Costa Palmas Hilton La Ribera, Baja California Sur MX Hotel\", \"Four Seasons Resort East Cape at Costa Palmas Hilton La Ribera, Baja California Sur MX Resort\", \"Four Seasons Resort East Cape at Costa Palmas Hilton La Ribera, Baja California Sur MX\", \"Four Seasons Resort East Cape Costa Palmas Four Seasons Hotels and Resorts Hotel\", \"Four Seasons Resort East Cape Costa Palmas Four Seasons Hotels and Resorts Resort\", \"Four Seasons Resort East Cape Costa Palmas Four Seasons Hotels and Resorts\", \"Four Seasons Resort East Cape Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX Hotel\", \"Four Seasons Resort East Cape Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX Resort\", \"Four Seasons Resort East Cape Costa Palmas Four Seasons Hotels and Resorts La Ribera, Baja California Sur MX\", \"Four Seasons Resort East Cape Costa Palmas Hilton Hotel\", \"Four Seasons Resort East Cape Costa Palmas Hilton Resort\", \"Four Seasons Resort East Cape Costa Palmas Hilton\", \"Four Seasons Resort East Cape Costa Palmas Hilton La Ribera, Baja California Sur MX Hotel\", \"Four Seasons Resort East Cape Costa Palmas Hilton La Ribera, Baja California Sur MX Resort\", \"Four Seasons Resort East Cape Costa Palmas Hilton La Ribera, Baja California Sur MX\", \"Four Seasons Resort East Cape at Costa Palmas Hotel\", \"Four Seasons Resort East Cape at Costa Palmas Resort\", \"Four Seasons Resort East Cape at Costa Palmas\", \"Four Seasons Resort East Cape at Costa Palmas La Ribera, Baja California Sur MX Hotel\", \"Four Seasons Resort East Cape at Costa Palmas La Ribera, Baja California Sur MX Resort\", \"Four Seasons Resort East Cape at Costa Palmas La Ribera, Baja California Sur MX\"], \"v\": 3}": {
+    "lat": 23.60903,
+    "lon": -109.5889203,
+    "formatted_address": "C. EUREKA S/N, 23570 La Ribera, B.C.S., Mexico",
+    "provider": "google_places",
+    "confidence": "PLACE_DETAILS",
+    "place_id": "ChIJYSqAYMN_r4YRthZ8ZeehlUE",
+    "types": [
+      "establishment",
+      "lodging",
+      "point_of_interest",
+      "spa"
+    ],
+    "partial_match": false,
+    "raw": {
+      "business_status": "OPERATIONAL",
+      "formatted_address": "C. EUREKA S/N, 23570 La Ribera, B.C.S., Mexico",
+      "geometry": {
+        "location": {
+          "lat": 23.60903,
+          "lng": -109.5889203
+        },
+        "viewport": {
+          "northeast": {
+            "lat": 23.6094642802915,
+            "lng": -109.5878948197085
+          },
+          "southwest": {
+            "lat": 23.6067663197085,
+            "lng": -109.5905927802915
+          }
+        }
+      },
+      "name": "Four Seasons Resort East Cape at Costa Palmas",
+      "place_id": "ChIJYSqAYMN_r4YRthZ8ZeehlUE",
+      "types": [
+        "establishment",
+        "lodging",
+        "point_of_interest",
+        "spa"
+      ],
+      "website": "https://www.fourseasons.com/eastcape/?utm_source=google&utm_medium=organicsearch&utm_campaign=tor-lcb-hre-mid-seo-na&utm_content=na-na&utm_term=na"
     }
   }
 }

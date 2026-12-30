@@ -5185,48 +5185,6 @@
       "website": "https://www.nobuhotels.com/palo-alto?utm_source=google-gbp&utm_medium=organic&utm_campaign=gbp"
     }
   },
-  "{\"brand\": \"\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Reef Atlantis Hotel\", \"Reef Atlantis Resort\", \"Reef Atlantis\", \"Reef Atlantis Paradise Island, The Bahamas Hotel\", \"Reef Atlantis Paradise Island, The Bahamas Resort\", \"Reef Atlantis Paradise Island, The Bahamas\", \"The Reef at Atlantis Hotel\", \"The Reef at Atlantis Resort\", \"The Reef at Atlantis\", \"The Reef at Atlantis Paradise Island, The Bahamas Hotel\", \"The Reef at Atlantis Paradise Island, The Bahamas Resort\", \"The Reef at Atlantis Paradise Island, The Bahamas\"], \"v\": 3}": {
-    "lat": 25.0851312,
-    "lon": -77.3284202,
-    "formatted_address": "1 Casino Drive Paradise Island Grand Bahama, The Bahamas",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJWZD66aZ9L4kRQLPJx59sRf8",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "1 Casino Drive Paradise Island Grand Bahama, The Bahamas",
-      "geometry": {
-        "location": {
-          "lat": 25.0851312,
-          "lng": -77.3284202
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 25.08643158029151,
-            "lng": -77.3271289697085
-          },
-          "southwest": {
-            "lat": 25.0837336197085,
-            "lng": -77.3298269302915
-          }
-        }
-      },
-      "name": "The Reef at Atlantis",
-      "place_id": "ChIJWZD66aZ9L4kRQLPJx59sRf8",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "http://www.atlantisbahamas.com/rooms/thereefatlantis?utm_source=google&utm_medium=organic&utm_campaign=GMB"
-    }
-  },
   "{\"brand\": \"\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Hermosa Inn Hotel\", \"The Hermosa Inn Resort\", \"The Hermosa Inn\", \"The Hermosa Inn Paradise Valley, Arizona US Hotel\", \"The Hermosa Inn Paradise Valley, Arizona US Resort\", \"The Hermosa Inn Paradise Valley, Arizona US\"], \"v\": 3}": {
     "lat": 33.5183357,
     "lon": -112.0049045,
@@ -47309,48 +47267,6 @@
       "website": "https://www.reefhouse.com.au/"
     }
   },
-  "{\"brand\": \"\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Reef at Atlantis Hotel\", \"The Reef at Atlantis Resort\", \"The Reef at Atlantis\", \"The Reef at Atlantis Paradise Island, The Bahamas Hotel\", \"The Reef at Atlantis Paradise Island, The Bahamas Resort\", \"The Reef at Atlantis Paradise Island, The Bahamas\", \"Reef Atlantis Hotel\", \"Reef Atlantis Resort\", \"Reef Atlantis\", \"Reef Atlantis Paradise Island, The Bahamas Hotel\", \"Reef Atlantis Paradise Island, The Bahamas Resort\", \"Reef Atlantis Paradise Island, The Bahamas\"], \"v\": 3}": {
-    "lat": 25.0851312,
-    "lon": -77.3284202,
-    "formatted_address": "1 Casino Drive Paradise Island Grand Bahama, The Bahamas",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJWZD66aZ9L4kRQLPJx59sRf8",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "1 Casino Drive Paradise Island Grand Bahama, The Bahamas",
-      "geometry": {
-        "location": {
-          "lat": 25.0851312,
-          "lng": -77.3284202
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 25.08643158029151,
-            "lng": -77.3271289697085
-          },
-          "southwest": {
-            "lat": 25.0837336197085,
-            "lng": -77.3298269302915
-          }
-        }
-      },
-      "name": "The Reef at Atlantis",
-      "place_id": "ChIJWZD66aZ9L4kRQLPJx59sRf8",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "http://www.atlantisbahamas.com/rooms/thereefatlantis?utm_source=google&utm_medium=organic&utm_campaign=GMB"
-    }
-  },
   "{\"brand\": \"\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Le Pavillon Faubourg Saint-Germain Hotel\", \"Le Pavillon Faubourg Saint-Germain Resort\", \"Le Pavillon Faubourg Saint-Germain\", \"Le Pavillon Faubourg Saint-Germain Paris, France Hotel\", \"Le Pavillon Faubourg Saint-Germain Paris, France Resort\", \"Le Pavillon Faubourg Saint-Germain Paris, France\", \"Le Pavillon Faubourg Saint germain Hotel\", \"Le Pavillon Faubourg Saint germain Resort\", \"Le Pavillon Faubourg Saint germain\", \"Le Pavillon Faubourg Saint germain Paris, France Hotel\", \"Le Pavillon Faubourg Saint germain Paris, France Resort\", \"Le Pavillon Faubourg Saint germain Paris, France\"], \"v\": 3}": {
     "lat": 48.8564689,
     "lon": 2.3303746,
@@ -79839,48 +79755,6 @@
         "point_of_interest"
       ],
       "website": "https://www.nobuhotels.com/palo-alto?utm_source=google-gbp&utm_medium=organic&utm_campaign=gbp"
-    }
-  },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"The Reef at Atlantis\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Reef at Atlantis Hotel\", \"The Reef at Atlantis Resort\", \"The Reef at Atlantis\", \"The Reef at Atlantis Paradise Island, The Bahamas Hotel\", \"The Reef at Atlantis Paradise Island, The Bahamas Resort\", \"The Reef at Atlantis Paradise Island, The Bahamas\", \"Reef Atlantis Hotel\", \"Reef Atlantis Resort\", \"Reef Atlantis\", \"Reef Atlantis Paradise Island, The Bahamas Hotel\", \"Reef Atlantis Paradise Island, The Bahamas Resort\", \"Reef Atlantis Paradise Island, The Bahamas\"], \"v\": 3}": {
-    "lat": 25.0851312,
-    "lon": -77.3284202,
-    "formatted_address": "1 Casino Drive Paradise Island Grand Bahama, The Bahamas",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJWZD66aZ9L4kRQLPJx59sRf8",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "1 Casino Drive Paradise Island Grand Bahama, The Bahamas",
-      "geometry": {
-        "location": {
-          "lat": 25.0851312,
-          "lng": -77.3284202
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 25.08643158029151,
-            "lng": -77.3271289697085
-          },
-          "southwest": {
-            "lat": 25.0837336197085,
-            "lng": -77.3298269302915
-          }
-        }
-      },
-      "name": "The Reef at Atlantis",
-      "place_id": "ChIJWZD66aZ9L4kRQLPJx59sRf8",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "http://www.atlantisbahamas.com/rooms/thereefatlantis?utm_source=google&utm_medium=organic&utm_campaign=GMB"
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"The Hermosa Inn\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"The Hermosa Inn Hotel\", \"The Hermosa Inn Resort\", \"The Hermosa Inn\", \"The Hermosa Inn Paradise Valley, Arizona US Hotel\", \"The Hermosa Inn Paradise Valley, Arizona US Resort\", \"The Hermosa Inn Paradise Valley, Arizona US\"], \"v\": 3}": {
@@ -123452,7 +123326,6 @@
     }
   },
   "{\"brand\": \"THC\", \"hotel_name\": \"Omni La Costa Resort & Spa\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Omni La Costa Resort & Spa\"], \"v\": 3}": null,
-  "{\"brand\": \"THC\", \"hotel_name\": \"Romer House Waikiki\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Romer House Waikiki\"], \"v\": 3}": null,
   "{\"brand\": \"THC\", \"hotel_name\": \"Sonesta Resort Hilton Head Island\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Sonesta Resort Hilton Head Island\"], \"v\": 3}": null,
   "{\"brand\": \"THC\", \"hotel_name\": \"Sonesta White Plains Downtown\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Sonesta White Plains Downtown\"], \"v\": 3}": null,
   "{\"brand\": \"THC\", \"hotel_name\": \"Sunseeker Resort Florida Gulf Coast, Curio by Hilton\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Sunseeker Resort Florida Gulf Coast, Curio by Hilton\"], \"v\": 3}": null,
@@ -123496,48 +123369,6 @@
         "point_of_interest"
       ],
       "website": "https://hiltonheadresort.sonesta.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb"
-    }
-  },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Romer House Waikiki\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Romer House Waikiki Hotel\", \"Romer House Waikiki Resort\", \"Romer House Waikiki\", \"Romer House Waikiki Honolulu, Hawaii US Hotel\", \"Romer House Waikiki Honolulu, Hawaii US Resort\", \"Romer House Waikiki Honolulu, Hawaii US\"], \"v\": 3}": {
-    "lat": 21.279337,
-    "lon": -157.8251503,
-    "formatted_address": "415 Nāhua St, Honolulu, HI 96815, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJ1TgMTbNzAHwRSu7Dfmtuhx8",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "415 Nāhua St, Honolulu, HI 96815, USA",
-      "geometry": {
-        "location": {
-          "lat": 21.279337,
-          "lng": -157.8251503
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 21.2807349302915,
-            "lng": -157.8238711197085
-          },
-          "southwest": {
-            "lat": 21.2780369697085,
-            "lng": -157.8265690802915
-          }
-        }
-      },
-      "name": "Romer House Waikiki",
-      "place_id": "ChIJ1TgMTbNzAHwRSu7Dfmtuhx8",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.romerhotels.com/romer-house-waikiki"
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Sonesta White Plains Downtown\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Sonesta White Plains Downtown Hotel\", \"Sonesta White Plains Downtown Resort\", \"Sonesta White Plains Downtown\", \"Sonesta White Plains Downtown White Plains, New York US Hotel\", \"Sonesta White Plains Downtown White Plains, New York US Resort\", \"Sonesta White Plains Downtown White Plains, New York US\"], \"v\": 3}": {
