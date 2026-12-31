@@ -11015,48 +11015,6 @@
       "website": "https://www.riverhouse.com/"
     }
   },
-  "{\"brand\": \"Benchmark Resorts and Hotels\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Black Rock Mountain Resort Benchmark Resorts and Hotels Hotel\", \"Black Rock Mountain Resort Benchmark Resorts and Hotels Resort\", \"Black Rock Mountain Resort Benchmark Resorts and Hotels\", \"Black Rock Mountain Resort Benchmark Resorts and Hotels Heber City, Utah US Hotel\", \"Black Rock Mountain Resort Benchmark Resorts and Hotels Heber City, Utah US Resort\", \"Black Rock Mountain Resort Benchmark Resorts and Hotels Heber City, Utah US\", \"Black Rock Mountain Resort Hilton Hotel\", \"Black Rock Mountain Resort Hilton Resort\", \"Black Rock Mountain Resort Hilton\", \"Black Rock Mountain Resort Hilton Heber City, Utah US Hotel\", \"Black Rock Mountain Resort Hilton Heber City, Utah US Resort\", \"Black Rock Mountain Resort Hilton Heber City, Utah US\", \"Black Rock Mountain Resort Hotel\", \"Black Rock Mountain Resort Resort\", \"Black Rock Mountain Resort\", \"Black Rock Mountain Resort Heber City, Utah US Hotel\", \"Black Rock Mountain Resort Heber City, Utah US Resort\", \"Black Rock Mountain Resort Heber City, Utah US\"], \"v\": 3}": {
-    "lat": 36.1555791,
-    "lon": -115.3320097,
-    "formatted_address": "11011 W Charleston Blvd, Las Vegas, NV 89135, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJPyboc06-yIAR_JCJkTTID9M",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "11011 W Charleston Blvd, Las Vegas, NV 89135, USA",
-      "geometry": {
-        "location": {
-          "lat": 36.1555791,
-          "lng": -115.3320097
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 36.1569820302915,
-            "lng": -115.3307245697085
-          },
-          "southwest": {
-            "lat": 36.1542840697085,
-            "lng": -115.3334225302915
-          }
-        }
-      },
-      "name": "Red Rock Casino Resort and Spa",
-      "place_id": "ChIJPyboc06-yIAR_JCJkTTID9M",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.redrockresort.com/"
-    }
-  },
   "{\"brand\": \"Benchmark Resorts and Hotels\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Wayfinder Waikiki Benchmark Resorts and Hotels Hotel\", \"Wayfinder Waikiki Benchmark Resorts and Hotels Resort\", \"Wayfinder Waikiki Benchmark Resorts and Hotels\", \"Wayfinder Waikiki Benchmark Resorts and Hotels Honolulu, Hawaii US Hotel\", \"Wayfinder Waikiki Benchmark Resorts and Hotels Honolulu, Hawaii US Resort\", \"Wayfinder Waikiki Benchmark Resorts and Hotels Honolulu, Hawaii US\", \"Wayfinder Waikiki Hilton Hotel\", \"Wayfinder Waikiki Hilton Resort\", \"Wayfinder Waikiki Hilton\", \"Wayfinder Waikiki Hilton Honolulu, Hawaii US Hotel\", \"Wayfinder Waikiki Hilton Honolulu, Hawaii US Resort\", \"Wayfinder Waikiki Hilton Honolulu, Hawaii US\", \"Wayfinder Waikiki Hotel\", \"Wayfinder Waikiki Resort\", \"Wayfinder Waikiki\", \"Wayfinder Waikiki Honolulu, Hawaii US Hotel\", \"Wayfinder Waikiki Honolulu, Hawaii US Resort\", \"Wayfinder Waikiki Honolulu, Hawaii US\"], \"v\": 3}": {
     "lat": 21.2788077,
     "lon": -157.8232377,
@@ -27917,48 +27875,6 @@
         "point_of_interest"
       ],
       "website": "https://www.loewshotels.com/hollywood-hotel"
-    }
-  },
-  "{\"brand\": \"Loews Hotels\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Loews Miami Beach Hotel Loews Hotels Hotel\", \"Loews Miami Beach Hotel Loews Hotels Resort\", \"Loews Miami Beach Hotel Loews Hotels\", \"Loews Miami Beach Hotel Loews Hotels Miami Beach, Florida US Hotel\", \"Loews Miami Beach Hotel Loews Hotels Miami Beach, Florida US Resort\", \"Loews Miami Beach Hotel Loews Hotels Miami Beach, Florida US\", \"Loews Miami Beach Hotel Hilton Hotel\", \"Loews Miami Beach Hotel Hilton Resort\", \"Loews Miami Beach Hotel Hilton\", \"Loews Miami Beach Hotel Hilton Miami Beach, Florida US Hotel\", \"Loews Miami Beach Hotel Hilton Miami Beach, Florida US Resort\", \"Loews Miami Beach Hotel Hilton Miami Beach, Florida US\", \"Loews Miami Beach Hotel Hotel\", \"Loews Miami Beach Hotel Resort\", \"Loews Miami Beach Hotel\", \"Loews Miami Beach Hotel Miami Beach, Florida US Hotel\", \"Loews Miami Beach Hotel Miami Beach, Florida US Resort\", \"Loews Miami Beach Hotel Miami Beach, Florida US\"], \"v\": 3}": {
-    "lat": 25.7891661,
-    "lon": -80.12969079999999,
-    "formatted_address": "1601 Collins Ave, Miami Beach, FL 33139, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJ31A585q02YgRtlqXCm80yAY",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "1601 Collins Ave, Miami Beach, FL 33139, USA",
-      "geometry": {
-        "location": {
-          "lat": 25.7891661,
-          "lng": -80.12969079999999
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 25.7907677802915,
-            "lng": -80.12862776970849
-          },
-          "southwest": {
-            "lat": 25.7880698197085,
-            "lng": -80.1313257302915
-          }
-        }
-      },
-      "name": "Loews Miami Beach Hotel",
-      "place_id": "ChIJ31A585q02YgRtlqXCm80yAY",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.loewshotels.com/miami-beach"
     }
   },
   "{\"brand\": \"Loews Hotels\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Loews New Orleans Loews Hotels Hotel\", \"Loews New Orleans Loews Hotels Resort\", \"Loews New Orleans Loews Hotels\", \"Loews New Orleans Loews Hotels New Orleans, Louisiana US Hotel\", \"Loews New Orleans Loews Hotels New Orleans, Louisiana US Resort\", \"Loews New Orleans Loews Hotels New Orleans, Louisiana US\", \"Loews New Orleans Hilton Hotel\", \"Loews New Orleans Hilton Resort\", \"Loews New Orleans Hilton\", \"Loews New Orleans Hilton New Orleans, Louisiana US Hotel\", \"Loews New Orleans Hilton New Orleans, Louisiana US Resort\", \"Loews New Orleans Hilton New Orleans, Louisiana US\", \"Loews New Orleans Hotel\", \"Loews New Orleans Resort\", \"Loews New Orleans\", \"Loews New Orleans New Orleans, Louisiana US Hotel\", \"Loews New Orleans New Orleans, Louisiana US Resort\", \"Loews New Orleans New Orleans, Louisiana US\"], \"v\": 3}": {
@@ -86153,48 +86069,6 @@
       "website": "https://www.riverhouse.com/"
     }
   },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Black Rock Mountain Resort\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Black Rock Mountain Resort Benchmark Resorts and Hotels Hotel\", \"Black Rock Mountain Resort Benchmark Resorts and Hotels Resort\", \"Black Rock Mountain Resort Benchmark Resorts and Hotels\", \"Black Rock Mountain Resort Benchmark Resorts and Hotels Heber City, Utah US Hotel\", \"Black Rock Mountain Resort Benchmark Resorts and Hotels Heber City, Utah US Resort\", \"Black Rock Mountain Resort Benchmark Resorts and Hotels Heber City, Utah US\", \"Black Rock Mountain Resort Hilton Hotel\", \"Black Rock Mountain Resort Hilton Resort\", \"Black Rock Mountain Resort Hilton\", \"Black Rock Mountain Resort Hilton Heber City, Utah US Hotel\", \"Black Rock Mountain Resort Hilton Heber City, Utah US Resort\", \"Black Rock Mountain Resort Hilton Heber City, Utah US\", \"Black Rock Mountain Resort Hotel\", \"Black Rock Mountain Resort Resort\", \"Black Rock Mountain Resort\", \"Black Rock Mountain Resort Heber City, Utah US Hotel\", \"Black Rock Mountain Resort Heber City, Utah US Resort\", \"Black Rock Mountain Resort Heber City, Utah US\"], \"v\": 3}": {
-    "lat": 40.6768258,
-    "lon": -111.4293688,
-    "formatted_address": "909 W Peace Tree Trail., Heber City, UT 84032, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJRcUMr_0TUocRmhI0Ezz0hcI",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "909 W Peace Tree Trail., Heber City, UT 84032, USA",
-      "geometry": {
-        "location": {
-          "lat": 40.6768258,
-          "lng": -111.4293688
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 40.6784199302915,
-            "lng": -111.4280920697085
-          },
-          "southwest": {
-            "lat": 40.6757219697085,
-            "lng": -111.4307900302915
-          }
-        }
-      },
-      "name": "Black Rock Mountain Resort",
-      "place_id": "ChIJRcUMr_0TUocRmhI0Ezz0hcI",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.blackrockmountainresort.com/"
-    }
-  },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Wayfinder Waikiki\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Wayfinder Waikiki Benchmark Resorts and Hotels Hotel\", \"Wayfinder Waikiki Benchmark Resorts and Hotels Resort\", \"Wayfinder Waikiki Benchmark Resorts and Hotels\", \"Wayfinder Waikiki Benchmark Resorts and Hotels Honolulu, Hawaii US Hotel\", \"Wayfinder Waikiki Benchmark Resorts and Hotels Honolulu, Hawaii US Resort\", \"Wayfinder Waikiki Benchmark Resorts and Hotels Honolulu, Hawaii US\", \"Wayfinder Waikiki Hilton Hotel\", \"Wayfinder Waikiki Hilton Resort\", \"Wayfinder Waikiki Hilton\", \"Wayfinder Waikiki Hilton Honolulu, Hawaii US Hotel\", \"Wayfinder Waikiki Hilton Honolulu, Hawaii US Resort\", \"Wayfinder Waikiki Hilton Honolulu, Hawaii US\", \"Wayfinder Waikiki Hotel\", \"Wayfinder Waikiki Resort\", \"Wayfinder Waikiki\", \"Wayfinder Waikiki Honolulu, Hawaii US Hotel\", \"Wayfinder Waikiki Honolulu, Hawaii US Resort\", \"Wayfinder Waikiki Honolulu, Hawaii US\"], \"v\": 3}": {
     "lat": 21.2788077,
     "lon": -157.8232377,
@@ -104555,48 +104429,6 @@
         "point_of_interest"
       ],
       "website": "https://www.loewshotels.com/hollywood-hotel"
-    }
-  },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Loews Miami Beach Hotel\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Loews Miami Beach Hotel Loews Hotels Hotel\", \"Loews Miami Beach Hotel Loews Hotels Resort\", \"Loews Miami Beach Hotel Loews Hotels\", \"Loews Miami Beach Hotel Loews Hotels Miami Beach, Florida US Hotel\", \"Loews Miami Beach Hotel Loews Hotels Miami Beach, Florida US Resort\", \"Loews Miami Beach Hotel Loews Hotels Miami Beach, Florida US\", \"Loews Miami Beach Hotel Hilton Hotel\", \"Loews Miami Beach Hotel Hilton Resort\", \"Loews Miami Beach Hotel Hilton\", \"Loews Miami Beach Hotel Hilton Miami Beach, Florida US Hotel\", \"Loews Miami Beach Hotel Hilton Miami Beach, Florida US Resort\", \"Loews Miami Beach Hotel Hilton Miami Beach, Florida US\", \"Loews Miami Beach Hotel Hotel\", \"Loews Miami Beach Hotel Resort\", \"Loews Miami Beach Hotel\", \"Loews Miami Beach Hotel Miami Beach, Florida US Hotel\", \"Loews Miami Beach Hotel Miami Beach, Florida US Resort\", \"Loews Miami Beach Hotel Miami Beach, Florida US\"], \"v\": 3}": {
-    "lat": 25.7891661,
-    "lon": -80.12969079999999,
-    "formatted_address": "1601 Collins Ave, Miami Beach, FL 33139, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJ31A585q02YgRtlqXCm80yAY",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "1601 Collins Ave, Miami Beach, FL 33139, USA",
-      "geometry": {
-        "location": {
-          "lat": 25.7891661,
-          "lng": -80.12969079999999
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 25.7907677802915,
-            "lng": -80.12862776970849
-          },
-          "southwest": {
-            "lat": 25.7880698197085,
-            "lng": -80.1313257302915
-          }
-        }
-      },
-      "name": "Loews Miami Beach Hotel",
-      "place_id": "ChIJ31A585q02YgRtlqXCm80yAY",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.loewshotels.com/miami-beach"
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Loews New Orleans\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Loews New Orleans Loews Hotels Hotel\", \"Loews New Orleans Loews Hotels Resort\", \"Loews New Orleans Loews Hotels\", \"Loews New Orleans Loews Hotels New Orleans, Louisiana US Hotel\", \"Loews New Orleans Loews Hotels New Orleans, Louisiana US Resort\", \"Loews New Orleans Loews Hotels New Orleans, Louisiana US\", \"Loews New Orleans Hilton Hotel\", \"Loews New Orleans Hilton Resort\", \"Loews New Orleans Hilton\", \"Loews New Orleans Hilton New Orleans, Louisiana US Hotel\", \"Loews New Orleans Hilton New Orleans, Louisiana US Resort\", \"Loews New Orleans Hilton New Orleans, Louisiana US\", \"Loews New Orleans Hotel\", \"Loews New Orleans Resort\", \"Loews New Orleans\", \"Loews New Orleans New Orleans, Louisiana US Hotel\", \"Loews New Orleans New Orleans, Louisiana US Resort\", \"Loews New Orleans New Orleans, Louisiana US\"], \"v\": 3}": {
@@ -149722,48 +149554,6 @@
         "point_of_interest"
       ],
       "website": "https://www.loewshotels.com/chicago-downtown"
-    }
-  },
-  "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Loews Miami Beach Hotel - South Beach\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Loews Miami Beach Hotel - South Beach Loews Hotels Hotel\", \"Loews Miami Beach Hotel - South Beach Loews Hotels Resort\", \"Loews Miami Beach Hotel - South Beach Loews Hotels\", \"Loews Miami Beach Hotel - South Beach Loews Hotels Miami Beach, Florida US Hotel\", \"Loews Miami Beach Hotel - South Beach Loews Hotels Miami Beach, Florida US Resort\", \"Loews Miami Beach Hotel - South Beach Loews Hotels Miami Beach, Florida US\", \"Loews Miami Beach Hotel - South Beach Hilton Hotel\", \"Loews Miami Beach Hotel - South Beach Hilton Resort\", \"Loews Miami Beach Hotel - South Beach Hilton\", \"Loews Miami Beach Hotel - South Beach Hilton Miami Beach, Florida US Hotel\", \"Loews Miami Beach Hotel - South Beach Hilton Miami Beach, Florida US Resort\", \"Loews Miami Beach Hotel - South Beach Hilton Miami Beach, Florida US\", \"Loews Miami Beach Hotel South Beach Loews Hotels Hotel\", \"Loews Miami Beach Hotel South Beach Loews Hotels Resort\", \"Loews Miami Beach Hotel South Beach Loews Hotels\", \"Loews Miami Beach Hotel South Beach Loews Hotels Miami Beach, Florida US Hotel\", \"Loews Miami Beach Hotel South Beach Loews Hotels Miami Beach, Florida US Resort\", \"Loews Miami Beach Hotel South Beach Loews Hotels Miami Beach, Florida US\", \"Loews Miami Beach Hotel South Beach Hilton Hotel\", \"Loews Miami Beach Hotel South Beach Hilton Resort\", \"Loews Miami Beach Hotel South Beach Hilton\", \"Loews Miami Beach Hotel South Beach Hilton Miami Beach, Florida US Hotel\", \"Loews Miami Beach Hotel South Beach Hilton Miami Beach, Florida US Resort\", \"Loews Miami Beach Hotel South Beach Hilton Miami Beach, Florida US\", \"Loews Miami Beach Hotel - South Beach Hotel\", \"Loews Miami Beach Hotel - South Beach Resort\", \"Loews Miami Beach Hotel - South Beach\", \"Loews Miami Beach Hotel - South Beach Miami Beach, Florida US Hotel\", \"Loews Miami Beach Hotel - South Beach Miami Beach, Florida US Resort\", \"Loews Miami Beach Hotel - South Beach Miami Beach, Florida US\"], \"v\": 3}": {
-    "lat": 25.7891661,
-    "lon": -80.12969079999999,
-    "formatted_address": "1601 Collins Ave, Miami Beach, FL 33139, USA",
-    "provider": "google_places",
-    "confidence": "PLACE_DETAILS",
-    "place_id": "ChIJ31A585q02YgRtlqXCm80yAY",
-    "types": [
-      "establishment",
-      "lodging",
-      "point_of_interest"
-    ],
-    "partial_match": false,
-    "raw": {
-      "business_status": "OPERATIONAL",
-      "formatted_address": "1601 Collins Ave, Miami Beach, FL 33139, USA",
-      "geometry": {
-        "location": {
-          "lat": 25.7891661,
-          "lng": -80.12969079999999
-        },
-        "viewport": {
-          "northeast": {
-            "lat": 25.7907677802915,
-            "lng": -80.12862776970849
-          },
-          "southwest": {
-            "lat": 25.7880698197085,
-            "lng": -80.1313257302915
-          }
-        }
-      },
-      "name": "Loews Miami Beach Hotel",
-      "place_id": "ChIJ31A585q02YgRtlqXCm80yAY",
-      "types": [
-        "establishment",
-        "lodging",
-        "point_of_interest"
-      ],
-      "website": "https://www.loewshotels.com/miami-beach"
     }
   },
   "{\"brand\": \"THE HOTEL COLLECTION\", \"hotel_name\": \"Loews New Orleans Hotel\", \"input_format\": \"fhrthc\", \"provider\": \"google_places_first\", \"queries\": [\"Loews New Orleans Hotel Loews Hotels Hotel\", \"Loews New Orleans Hotel Loews Hotels Resort\", \"Loews New Orleans Hotel Loews Hotels\", \"Loews New Orleans Hotel Loews Hotels New Orleans, Louisiana US Hotel\", \"Loews New Orleans Hotel Loews Hotels New Orleans, Louisiana US Resort\", \"Loews New Orleans Hotel Loews Hotels New Orleans, Louisiana US\", \"Loews New Orleans Hotel Hilton Hotel\", \"Loews New Orleans Hotel Hilton Resort\", \"Loews New Orleans Hotel Hilton\", \"Loews New Orleans Hotel Hilton New Orleans, Louisiana US Hotel\", \"Loews New Orleans Hotel Hilton New Orleans, Louisiana US Resort\", \"Loews New Orleans Hotel Hilton New Orleans, Louisiana US\", \"Loews New Orleans Hotel Hotel\", \"Loews New Orleans Hotel Resort\", \"Loews New Orleans Hotel\", \"Loews New Orleans Hotel New Orleans, Louisiana US Hotel\", \"Loews New Orleans Hotel New Orleans, Louisiana US Resort\", \"Loews New Orleans Hotel New Orleans, Louisiana US\"], \"v\": 3}": {
